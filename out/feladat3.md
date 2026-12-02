@@ -1,945 +1,215 @@
+# 03 – Reguláris kifejezések: grep -P, perl, sed
+
+## 1. Assembly azonosítók kinyerése (bacteria_metadata.tsv)
+```bash
+grep -oP 'GC[AF]_\d+\.\d' samples_files/bacteria_metadata.tsv | wc -l
+grep -oP 'GC[AF]_\d+\.\d' samples_files/bacteria_metadata.tsv | head -n 5
+```
+```text
+Darabszám: 80
 GCF_015775755.1
 GCF_052692855.1
 GCF_054990245.1
 GCF_003369775.1
 GCF_019857545.1
-GCF_046529505.1
-GCF_054130225.1
-GCF_059759415.1
-GCF_038561965.1
-GCF_025790205.1
-GCF_005890115.1
-GCF_015571655.1
-GCF_019428585.1
-GCF_030013365.1
-GCF_056836495.1
-GCF_060446345.1
-GCF_003074015.1
-GCF_035594245.1
-GCF_046838465.1
-GCF_054112705.1
-GCF_061429295.1
-GCF_001874625.1
-GCF_002220575.1
-GCF_024347775.1
-GCF_047782705.1
-GCF_023572985.1
-GCF_037889345.1
-GCF_019665805.1
-GCF_050780055.1
-GCF_056895335.1
-GCF_049393735.1
-GCF_050481105.1
-GCF_016415545.1
-GCF_050516535.1
-GCF_013267475.1
-GCF_052120915.1
-GCF_052077675.1
-GCF_004103535.1
-GCF_045037735.1
-GCF_016027155.1
-GCF_048399145.1
-GCF_058134635.1
-GCF_058114865.1
-GCF_052835345.1
-GCF_977011365.1
-GCF_051053165.1
-GCF_004208675.1
-GCF_045348485.1
-GCF_001704215.1
-GCF_988233935.1
-GCF_982397865.1
-GCF_014170855.1
-GCF_024266585.1
-GCF_045162685.1
-GCF_987216405.1
-GCF_987216485.1
-GCF_045288205.1
-GCF_062042907.1
-GCF_003718015.1
-GCF_988236265.1
-GCF_016454345.1
-GCF_943846705.1
-GCF_003671935.1
-GCF_050408025.1
-GCF_056155475.1
-GCF_900637335.1
-GCF_037478035.1
-GCF_027923905.1
-GCF_051940895.1
-GCF_054817665.1
-GCF_001278845.1
-GCF_018582665.1
-GCF_011064265.1
-GCF_048568235.1
-GCF_030413675.1
-GCF_003113095.2
-GCF_001634365.1
-GCF_001632845.1
-GCF_045830615.1
-GCF_001037585.2
-80
-80
+```
+
+## 2. BioSample azonosítók (SAMN + számok)
+```bash
+grep -oP 'SAMN\d+' samples_files/bacteria_metadata.tsv | head -n 5
+```
+```text
 SAMN16960798
 SAMN51178262
 SAMN27009147
 SAMN09469677
 SAMN19950568
-SAMN35326216
-SAMN48953770
-SAMN60884622
-SAMN38397049
-SAMN28833726
-SAMN11841626
-SAMN16304229
-SAMN20339877
-SAMN32549645
-SAMN51436572
-SAMN61455102
-SAMN07291519
-SAMN38771719
-SAMN46041272
-SAMN53378783
-SAMN51863657
-SAMN05734415
-SAMN06164065
-SAMN45893784
-SAMN28552832
-SAMN21582340
-SAMN20571400
-SAMN48403491
-SAMN57226596
-SAMN47122674
-SAMN44727019
-SAMN17038105
-SAMN48425533
-SAMN11056495
-SAMN50488500
-SAMN50441398
-SAMN10754103
-SAMN44656737
-SAMN13450434
-SAMN37828895
-SAMN60441138
-SAMN60532524
-SAMN50601851
-SAMN39617666
-SAMN10829699
-SAMN41387892
-SAMN05333720
-SAMN29428044
-SAMN24016335
-SAMN38451788
-SAMN63280399
-SAMN09320544
-SAMN14504718
-SAMN10176941
-SAMN48373674
-SAMN50713128
-SAMN16112608
-SAMN50187270
-SAMN54730410
-SAMN04009745
-SAMN18214881
-SAMN06718532
-SAMN47220721
-SAMN36189170
-SAMN08939785
-SAMN04498477
-SAMN03795182
-SAMN44847190
-SAMN03280170
+```
+
+## 3. Törzsek nevei (strain= nélkül)
+```bash
+grep -oP 'strain=\K[^\t]+' samples_files/bacteria_metadata.tsv | head -n 5
+```
+```text
 DK1622::pDPO-Mxn116-Pvan-Tpase
 CBUSCCJ0003
 CCONP8I1-2
 Y31
 SRRSH1120
-101901100740-1
-M1C123
-EG13
-KC
-10239
-BE104
-Res13-Lact-PER02-33
-M45
-ETEC4068
-CH427
-MEW
-AR376
-KP89_L16_06.23_ST307_OXA181
-Kpn-A85
-XM876
-DM1
-RB151
-UMH11
-KAM643
-LSR007
-11245
-KCOM3182
-wAlbB-Q
-IL-067N
-T14-24
-NM-7
-C8810
-Dallas 154_1
-BS5582
-FDAARGOS_780
-25-H8
-BDS9
-SRCM103517
-FJYA24
-FDAARGOS_904
-DY55bre
-UFLA CH8
-LBR228
-Lm_271
-K51TAT086
-94127-941004-D318b
-B15
-KLA3
-H903
-JF-4C-27
-24AR27669
-WP3-W18-ESBL-06
-DD13
-NBC_01002
-CIX2353
-CIX4481
-FF29-001BS
-OP-FW29-A8
-343076_217103
-LAC-D-77
-CVM 24374
-BTI
-SE-3
-MEI3B-1023
-NCTC11818
-B60
-N-3
-GZ8-6
-DL12
-F0588
-1839
-Sr18
-FACHB-709
-YKX
-S07-348
-OLGA172
-BSL-9
-NF1a
-BIDMC108
-101901100740-1
-10239
-11245
-1839
-24AR27669
-25-H8
-343076_217103
-94127-941004-D318b
-AR376
-B15
-B60
-BDS9
-BE104
-BIDMC108
-BS5582
-BSL-9
-BTI
-C8810
-CBUSCCJ0003
-CCONP8I1-2
-CH427
-CIX2353
-CIX4481
-CVM 24374
-DD13
-DK1622::pDPO-Mxn116-Pvan-Tpase
-DL12
-DM1
-DY55bre
-Dallas 154_1
-EG13
-ETEC4068
-F0588
-FACHB-709
-FDAARGOS_780
-FDAARGOS_904
-FF29-001BS
-FJYA24
-GZ8-6
-H903
-IL-067N
-JF-4C-27
-K51TAT086
-KAM643
-KC
-KCOM3182
-KLA3
-KP89_L16_06.23_ST307_OXA181
-Kpn-A85
-LAC-D-77
-LBR228
-LSR007
-Lm_271
-M1C123
-M45
-MEI3B-1023
-MEW
-N-3
-NBC_01002
-NCTC11818
-NF1a
-NM-7
-OLGA172
-OP-FW29-A8
-RB151
-Res13-Lact-PER02-33
-S07-348
-SE-3
-SRCM103517
-SRRSH1120
-Sr18
-T14-24
-UFLA CH8
-UMH11
-WP3-W18-ESBL-06
-XM876
-Y31
-YKX
-wAlbB-Q
+```
+
+## 4. Faj neve és genomméret tabulátorral elválasztva
+```bash
+perl -ne 'print "$1\t$2\n" if /\t([A-Z][a-z]+ [a-z]+).*?\t(\d{6,})\t/' samples_files/bacteria_metadata.tsv | head -n 5
+```
+```text
 Myxococcus xanthus	9201039
 Campylobacter jejuni	1839591
 Campylobacter concisus	1842718
 Pseudomonas aeruginosa	6831076
 Pseudomonas aeruginosa	7109827
-Pseudomonas aeruginosa	6393271
-Pseudomonas aeruginosa	6435873
-Pseudomonas aeruginosa	6404589
-Stutzerimonas stutzeri	4813886
-Neisseria gonorrhoeae	2227886
-Escherichia coli	4775122
-Escherichia coli	5116488
-Escherichia coli	5185411
-Escherichia coli	5105505
-Escherichia coli	5123312
-Escherichia coli	5178036
-Klebsiella pneumoniae	5675659
-Klebsiella pneumoniae	5694589
-Klebsiella pneumoniae	5841127
-Klebsiella pneumoniae	5820455
-Klebsiella pneumoniae	5650082
-Providencia rettgeri	4889093
-Serratia marcescens	5221717
-Aeromonas caviae	4856972
-Glaesserella parasuis	2295183
-Pasteurella multocida	2280310
-Fusobacterium nucleatum	2038899
-Wolbachia pipientis	1484007
-Staphylococcus aureus	2859851
-Streptococcus dysgalactiae	2338762
-Streptococcus equinus	1904306
-Enterococcus faecalis	3076926
-Enterococcus faecium	2994328
-Bacillus amyloliquefaciens	3954400
-Bacillus cereus	5642349
-Priestia megaterium	5776132
-Bacillus mycoides	5851241
-Bacillus subtilis	4215632
-Bacillus subtilis	4165304
-Clostridium perfringens	3360860
-Levilactobacillus brevis	2708612
-Lactiplantibacillus plantarum	3352306
-Ligilactobacillus salivarius	2036095
-Listeria monocytogenes	2914963
-Mycobacterium tuberculosis	4441557
-Mycoplasma leachii	1149979
-Brucella melitensis	3311846
-Taylorella equigenitalis	1667855
-Bordetella holmesii	3694378
-Eubacterium ventriosum	2758039
-Acinetobacter junii	3403302
-Klebsiella ornithinolytica	6346089
-Xanthomonas sacchari	4889028
-Streptomyces canus	12157638
-Xanthomonas oryzae	4704061
-Xanthomonas oryzae	4768212
-Klebsiella pneumoniae	5750033
-Stenotrophomonas hibiscicola	4415238
-Salmonella enterica	4775784
-Limosilactobacillus mucosae	2030089
-Salmonella enterica	4964909
-Pseudomonas sp	4226837
-Buchnera aphidicola	642929
-Enterobacter hormaechei	4718749
-Enterobacter hormaechei	5247711
-Bifidobacterium longum	2385160
-Mycetohabitans endofungorum	3610257
-Massilia varians	5575375
-Bacillus velezensis	3983798
-Bacillus safensis	3787914
-Actinomyces sp	3836419
-Cytobacillus gottheilii	4584688
-Flavobacterium sp	3799679
-Anabaena sp	7214617
-Pectobacterium aroidearum	4930000
-Edwardsiella piscicida	3887760
-Paraburkholderia phytofirmans	8574890
-Ectothiorhodospira sp	3550080
-Pseudomonas helleri	5638943
-Citrobacter sp	5627653
+```
+
+## 5. Időbélyegek és óra:perc:másodperc kinyerése (nextflow.log)
+```bash
+grep -oP '^[A-Z][a-z]{2}-\d{2} \d{2}:\d{2}:\d{2}\.\d{3}' samples_files/nextflow.log | head -n 3
+grep -oP '^[A-Z][a-z]{2}-\d{2} \K\d{2}:\d{2}:\d{2}' samples_files/nextflow.log | head -n 3
+```
+```text
+--- Teljes időbélyeg ---
 Mar-12 09:14:03.025
 Mar-12 09:14:03.114
 Mar-12 09:14:03.654
-Mar-12 09:14:07.104
-Mar-12 09:14:08.238
-Mar-12 09:14:12.828
-Mar-12 09:14:15.980
-Mar-12 09:14:18.826
-Mar-12 09:14:23.643
-Mar-12 09:14:24.791
-Mar-12 09:14:27.854
-Mar-12 09:14:32.546
-Mar-12 09:14:36.692
-Mar-12 09:14:38.786
-Mar-12 09:14:41.935
-Mar-12 09:14:45.658
-Mar-12 09:14:49.517
-Mar-12 09:14:50.224
-Mar-12 09:14:56.696
-Mar-12 09:14:58.633
-Mar-12 09:15:01.011
-Mar-12 09:15:02.161
-Mar-12 09:15:07.891
-Mar-12 09:15:07.965
-Mar-12 09:15:10.552
-Mar-12 09:15:14.951
-Mar-12 09:15:15.580
-Mar-12 09:15:17.969
-Mar-12 09:15:22.706
-Mar-12 09:15:27.253
-Mar-12 09:15:28.646
-Mar-12 09:15:33.685
-Mar-12 09:15:37.194
-Mar-12 09:15:39.296
-Mar-12 09:15:41.055
-Mar-12 09:15:47.882
-Mar-12 09:15:51.473
-Mar-12 09:15:57.856
-Mar-12 09:16:01.218
-Mar-12 09:16:01.794
-Mar-12 09:16:05.802
-Mar-12 09:16:06.044
-Mar-12 09:16:07.640
-Mar-12 09:16:07.991
-Mar-12 09:16:08.514
-Mar-12 09:16:09.691
-Mar-12 09:16:14.469
-Mar-12 09:16:14.673
-Mar-12 09:16:16.205
-Mar-12 09:16:20.244
-Mar-12 09:16:22.464
-Mar-12 09:16:23.958
-Mar-12 09:16:28.271
-Mar-12 09:16:30.230
-Mar-12 09:16:31.853
-Mar-12 09:16:31.976
-Mar-12 09:16:37.899
-Mar-12 09:16:39.689
-Mar-12 09:16:40.734
-Mar-12 09:16:42.059
-Mar-12 09:16:43.111
-Mar-12 09:17:10.562
-Mar-12 09:17:16.135
-Mar-12 09:17:19.941
-Mar-12 09:17:22.803
-Mar-12 09:17:24.074
-Mar-12 09:17:43.096
-Mar-12 09:18:01.781
-Mar-12 09:18:18.271
-Mar-12 09:18:28.351
-Mar-12 09:19:27.969
-Mar-12 09:19:38.597
-Mar-12 09:19:44.497
-Mar-12 09:20:08.137
-Mar-12 09:20:42.746
-Mar-12 09:21:25.371
-Mar-12 09:21:26.885
-Mar-12 09:22:10.060
-Mar-12 09:22:19.696
-Mar-12 09:22:31.432
-Mar-12 09:23:41.255
-Mar-12 09:23:56.015
-Mar-12 09:23:56.992
-Mar-12 09:24:05.556
-Mar-12 09:24:49.141
-Mar-12 09:24:49.521
-Mar-12 09:24:59.373
-Mar-12 09:26:05.890
-Mar-12 09:28:06.882
-Mar-12 09:28:06.500
-[8c/7d6277]
-[d8/1045d1]
-[d6/70dd97]
-[d8/ae3550]
-[31/b7cc25]
-[c1/28587f]
-[62/239cbb]
-[33/c29fe7]
-[88/248ede]
-[8a/707166]
-[a1/cd6578]
-[6c/ff9b3d]
-[86/db5bad]
-[38/4e4137]
-[ef/80b959]
-[88/ae2b7a]
-[86/5b7842]
-[65/4e40f2]
+--- Óra:perc:másodperc ---
+09:14:03
+09:14:03
+09:14:03
+```
+
+## 6. Task hash azonosítók [xx/yyyyyy] (nextflow.log)
+```bash
+grep -oP '\[[0-9a-f]{2}/[0-9a-f]{6}\]' samples_files/nextflow.log | sort -u | head -n 5
+```
+```text
 [00/a5f7c8]
-[9d/7a997e]
-[23/4063ae]
-[d8/6c70d0]
-[bf/e04ea7]
-[75/70c055]
-[a9/24476a]
-[f2/7c6a22]
-[d8/d27bff]
-[1f/ce2460]
-[e5/47c5f9]
-[32/19e6b6]
-[79/5526ba]
-[c2/011a82]
-[f9/4f4187]
-[a0/1d44c4]
-[29/5f2473]
-[7e/145904]
-[85/6894a9]
-[99/ea1956]
-[33/25826d]
-[7d/bd32a7]
 [04/99482b]
-[4f/8b7139]
+[1f/ce2460]
+[23/4063ae]
+[29/5f2473]
+```
+
+## 7. Hibás folyamatok nevei (Error executing process)
+```bash
+grep -oP "Error executing process > '\K[^']+" samples_files/nextflow.log
+```
+```text
 PROKKA (sample06)
 SPADES (sample03)
+```
+
+## 8. Kilépési kódok (exit status)
+```bash
+grep -oP 'terminated with an error exit status \(\K\d+' samples_files/nextflow.log
+```
+```text
 1
 137
+```
+Magyarázat: A `137` a `SPADES (sample03)` memóriatúllépéséhez (OOM), az `1` pedig a `PROKKA (sample06)` hibájához tartozik.
+
+## 9. Dátumok átalakítása NN.HH.ÉÉÉÉ alakra (első 3 sor)
+```bash
+perl -pe 's/(\d{4})-(\d\d)-(\d\d)/$3.$2.$1/' samples_files/bacteria_metadata.tsv | head -n 3
+```
+```text
 assembly_accession	biosample	organism_name	infraspecific_name	assembly_level	seq_rel_date	genome_size	gc_percent	asm_submitter
 GCF_015775755.1	SAMN16960798	Myxococcus xanthus	strain=DK1622::pDPO-Mxn116-Pvan-Tpase	Complete Genome	07.12.2020	9201039	69.000000	Helmholtz Institute for Pharmaceutical Research Saarland
 GCF_052692855.1	SAMN51178262	Campylobacter jejuni	strain=CBUSCCJ0003	Complete Genome	17.09.2025	1839591	30.000000	Chungbuk National University
-GCF_054990245.1	SAMN27009147	Campylobacter concisus	strain=CCONP8I1-2	Complete Genome	12.02.2026	1842718	39.500000	University of Bern
-GCF_003369775.1	SAMN09469677	Pseudomonas aeruginosa	strain=Y31	Complete Genome	10.08.2018	6831076	66.000000	Yonsei University College of Medicine
-GCF_019857545.1	SAMN19950568	Pseudomonas aeruginosa	strain=SRRSH1120	Complete Genome	02.09.2021	7109827	65.500000	Sir Run Run Shaw Hospital, Zhejiang University
-GCF_046529505.1	SAMN35326216	Pseudomonas aeruginosa	strain=101901100740-1	Complete Genome	07.01.2025	6393271	66.500000	KU Leuven
-GCF_054130225.1	SAMN48953770	Pseudomonas aeruginosa	strain=M1C123	Complete Genome	22.12.2025	6435873	66.500000	Telethon Kids Institute
-GCF_059759415.1	SAMN60884622	Pseudomonas aeruginosa	strain=EG13	Complete Genome	03.08.2026	6404589	66.500000	volcani institute
-GCF_038561965.1	SAMN38397049	Stutzerimonas stutzeri	strain=KC	Complete Genome	27.04.2024	4813886	61.500000	Karlsruhe Institute of Technology
-GCF_025790205.1	SAMN28833726	Neisseria gonorrhoeae	strain=10239	Complete Genome	21.10.2022	2227886	52.500000	Engelhardt Institute of Molecular Biology, Russian Academy of Sciences,
-GCF_005890115.1	SAMN11841626	Escherichia coli	strain=BE104	Complete Genome	30.05.2019	4775122	51.000000	New England Biolabs
-GCF_015571655.1	SAMN16304229	Escherichia coli	strain=Res13-Lact-PER02-33	Complete Genome	18.11.2020	5116488	50.500000	Government of Canada
-GCF_019428585.1	SAMN20339877	Escherichia coli	strain=M45	Complete Genome	31.07.2021	5185411	51.000000	University of Veterinary Sciences Brno
-GCF_030013365.1	SAMN32549645	Escherichia coli	strain=ETEC4068	Complete Genome	15.05.2023	5105505	50.500000	Universiteit Gent
-GCF_056836495.1	SAMN51436572	Escherichia coli	strain=CH427	Complete Genome	22.04.2026	5123312	51.000000	Uppsala University
-GCF_060446345.1	SAMN61455102	Escherichia coli	strain=MEW	Complete Genome	26.08.2026	5178036	50.500000	Warsaw University of Life Sciences-SGGW
-GCF_003074015.1	SAMN07291519	Klebsiella pneumoniae	strain=AR376	Complete Genome	30.04.2018	5675659	57.000000	FDA/CDC
-GCF_035594245.1	SAMN38771719	Klebsiella pneumoniae	strain=KP89_L16_06.23_ST307_OXA181	Complete Genome	11.01.2024	5694589	57.000000	United Kingdom Health Security Agency
-GCF_046838465.1	SAMN46041272	Klebsiella pneumoniae	strain=Kpn-A85	Complete Genome	21.01.2025	5841127	57.000000	Capital Institute of Pediatrics
-GCF_054112705.1	SAMN53378783	Klebsiella pneumoniae	strain=XM876	Complete Genome	21.12.2025	5820455	57.000000	The First Affiliated Hospital, Zhejiang University School of Medicine
-GCF_061429295.1	SAMN51863657	Klebsiella pneumoniae	strain=DM1	Complete Genome	20.09.2026	5650082	57.000000	US Food and Drug Administration
-GCF_001874625.1	SAMN05734415	Providencia rettgeri	strain=RB151	Complete Genome	10.11.2016	4889093	40.500000	University of Technology Sydney
-GCF_002220575.1	SAMN06164065	Serratia marcescens	strain=UMH11	Complete Genome	18.07.2017	5221717	59.500000	University of Michigan
-GCF_024347775.1	SAMD00446296	Aeromonas caviae	strain=KAM643	Complete Genome	06.07.2022	4856972	61.000000	Microbiology Allied Health Sciences, Kitasato university
-GCF_047782705.1	SAMN45893784	Glaesserella parasuis	strain=LSR007	Complete Genome	16.02.2025	2295183	40.000000	Laboratorios veterinarios Lasser
-GCF_023572985.1	SAMN28552832	Pasteurella multocida	strain=11245	Complete Genome	29.05.2022	2280310	40.500000	Iowa State University
-GCF_037889345.1	SAMN21582340	Fusobacterium nucleatum	strain=KCOM3182	Complete Genome	27.03.2024	2038899	27.000000	Forsyth Institute
-GCF_019665805.1	SAMN20571400	Wolbachia pipientis	strain=wAlbB-Q	Complete Genome	18.08.2021	1484007	34.500000	The University of Melbourne
-GCF_050780055.1	SAMN48403491	Staphylococcus aureus	strain=IL-067N	Complete Genome	05.06.2025	2859851	33.000000	University of Muenster
-GCF_056895335.1	SAMN57226596	Streptococcus dysgalactiae	strain=T14-24	Complete Genome	26.04.2026	2338762	39.500000	USDA
-GCF_049393735.1	SAMN47122674	Streptococcus equinus	strain=NM-7	Complete Genome	09.04.2025	1904306	37.500000	Chinese Academy of Sciences
-GCF_050481105.1	SAMN44727019	Enterococcus faecalis	strain=C8810	Complete Genome	20.05.2025	3076926	37.500000	UTHealth School of Public Health
-GCF_016415545.1	SAMN17038105	Enterococcus faecium	strain=Dallas 154_1	Complete Genome	28.12.2020	2994328	38.000000	None
-GCF_050516535.1	SAMN48425533	Bacillus amyloliquefaciens	strain=BS5582	Complete Genome	22.05.2025	3954400	46.000000	Jiangnan University
-GCF_013267475.1	SAMN11056495	Bacillus cereus	strain=FDAARGOS_780	Complete Genome	04.06.2020	5642349	35.500000	US Food and Drug Administration
-GCF_052120915.1	SAMN50488500	Priestia megaterium	strain=25-H8	Complete Genome	19.08.2025	5776132	38.000000	University of Copenhagen
-GCF_052077675.1	SAMN50441398	Bacillus mycoides	strain=BDS9	Complete Genome	17.08.2025	5851241	35.500000	Marine Biological Laboratory
-GCF_004103535.1	SAMN10754103	Bacillus subtilis	strain=SRCM103517	Complete Genome	23.01.2019	4215632	43.500000	Microbial Institute for Fermentation Industry
-GCF_045037735.1	SAMN44656737	Bacillus subtilis	strain=FJYA24	Complete Genome	19.11.2024	4165304	43.500000	Institute of animal husbandry and veterinary medicine
-GCF_016027155.1	SAMN13450434	Clostridium perfringens	strain=FDAARGOS_904	Complete Genome	14.12.2020	3360860	28.500000	US Food and Drug Administration
-GCF_048399145.1	SAMN37828895	Levilactobacillus brevis	strain=DY55bre	Complete Genome	05.03.2025	2708612	45.500000	Erciyes University
-GCF_058134635.1	SAMN60441138	Lactiplantibacillus plantarum	strain=UFLA CH8	Complete Genome	09.06.2026	3352306	44.500000	University of Copenhagen
-GCF_058114865.1	SAMN60532524	Ligilactobacillus salivarius	strain=LBR228	Complete Genome	09.06.2026	2036095	33.000000	Chulalongkorn University
-GCF_052835345.1	SAMN50601851	Listeria monocytogenes	strain=Lm_271	Complete Genome	25.09.2025	2914963	38.000000	Justus Liebig University Giessen
-GCF_977011365.1	SAMEA120393852	Mycobacterium tuberculosis	strain=K51TAT086	Complete Genome	01.01.2026	4441557	65.500000	the seqafrica consortium
-GCF_051053165.1	SAMN39617666	Mycoplasma leachii	strain=94127-941004-D318b	Complete Genome	25.06.2025	1149979	23.500000	University of Bern
-GCF_004208675.1	SAMN10829699	Brucella melitensis	strain=B15	Complete Genome	17.02.2019	3311846	57.000000	The First Affiliated Hospital, School of Medicine, Zhejiang University
-GCF_045348485.1	SAMN41387892	Taylorella equigenitalis	strain=KLA3	Complete Genome	22.05.2024	1667855	37.500000	Masaryk University
-GCF_001704215.1	SAMN05333720	Bordetella holmesii	strain=H903	Complete Genome	12.08.2016	3694378	62.500000	Centers for Disease Control and Prevention
-GCF_988233935.1	SAMEA123409887	Eubacterium ventriosum	strain=JF-4C-27	Complete Genome	05.09.2026	2758039	34.500000	BGI-Research
-GCF_982397865.1	SAMEA121799049	Acinetobacter junii	strain=24AR27669	Complete Genome	09.04.2026	3403302	39.000000	Friedrich-Loeffler-Institut
-GCF_014170855.1	SAMD00194412	Klebsiella ornithinolytica	strain=WP3-W18-ESBL-06	Complete Genome	21.07.2020	6346089	55.000000	Laboratory of Bacterial Genomics, Pathogen Genomics Center, National Institute of Infectious Diseases
-GCF_024266585.1	SAMN29428044	Xanthomonas sacchari	strain=DD13	Complete Genome	14.07.2022	4889028	69.500000	Guangxi university
-GCF_045162685.1	SAMN24016335	Streptomyces canus	strain=NBC_01002	Complete Genome	23.01.2024	12157638	70.000000	Technical University of Denmark
-GCF_987216405.1	SAMEA120392835	Xanthomonas oryzae pv. oryzae	strain=CIX2353	Complete Genome	03.08.2026	4704061	64.000000	Institut de Recherche pour le Developpement
-GCF_987216485.1	SAMEA120392860	Xanthomonas oryzae pv. oryzae	strain=CIX4481	Complete Genome	03.08.2026	4768212	64.000000	Institut de Recherche pour le Developpement
-GCF_045288205.1	SAMN38451788	Klebsiella pneumoniae subsp. pneumoniae	strain=FF29-001BS	Complete Genome	20.12.2023	5750033	57.000000	University of Bergen
-GCF_062042907.1	SAMN63280399	Stenotrophomonas hibiscicola	strain=OP-FW29-A8	Complete Genome	16.10.2026	4415238	66.500000	Queen's University
-GCF_003718015.1	SAMN09320544	Salmonella enterica subsp. enterica serovar Typhi	strain=343076_217103	Complete Genome	07.11.2018	4775784	52.000000	LNCC
-GCF_988236265.1	SAMEA123409970	Limosilactobacillus mucosae	strain=LAC-D-77	Complete Genome	05.09.2026	2030089	46.500000	BGI-Research
-GCF_016454345.1	SAMN14504718	Salmonella enterica subsp. enterica serovar Newport	strain=CVM 24374	Complete Genome	31.12.2020	4964909	52.000000	FDA-CVM
-GCF_943846705.1	SAMEA110055893	uncultured Pseudomonas sp.	na	Complete Genome	25.09.2022	4226837	59.500000	Max Planck Institute for Marine Microbiology
-GCF_003671935.1	SAMN10176941	Buchnera aphidicola (Rhopalosiphum maidis)	strain=BTI	Complete Genome	22.10.2018	642929	25.500000	Cornell University
-GCF_050408025.1	SAMN48373674	Enterobacter hormaechei	strain=SE-3	Complete Genome	17.05.2025	4718749	55.500000	Northwest University
-GCF_056155475.1	SAMN50713128	Enterobacter hormaechei	strain=MEI3B-1023	Complete Genome	20.03.2026	5247711	54.500000	University of Bern
-GCF_900637335.1	SAMEA4412687	Bifidobacterium longum	strain=NCTC11818	Complete Genome	20.12.2018	2385160	60.500000	SC
-GCF_037478035.1	SAMN16112608	Mycetohabitans endofungorum	strain=B60	Complete Genome	23.03.2024	3610257	61.000000	Cornell University
-GCF_027923905.1	SAMD00554157	Massilia varians	strain=N-3	Complete Genome	09.11.2022	5575375	65.500000	Shibaura institute of technology
-GCF_051940895.1	SAMN50187270	Bacillus velezensis	strain=GZ8-6	Complete Genome	12.08.2025	3983798	46.500000	Guizhou University
-GCF_054817665.1	SAMN54730410	Bacillus safensis	strain=DL12	Complete Genome	29.01.2026	3787914	41.500000	Dalian Nationalities University
-GCF_001278845.1	SAMN04009745	Actinomyces sp. oral taxon 414	strain=F0588	Complete Genome	04.09.2015	3836419	72.000000	The Forsyth Institute
-GCF_018582665.1	SAMN18214881	Cytobacillus gottheilii	strain=1839	Complete Genome	28.05.2021	4584688	39.000000	A.V. Zhirmunsky National Scientific Center of Marine Biology
-GCF_011064265.1	SAMN06718532	Flavobacterium sp. Sr18	strain=Sr18	Complete Genome	04.03.2020	3799679	34.500000	Institute of Microbiology, Chinese Academy of Sciences
-GCF_048568235.1	SAMN47220721	Anabaena sp. FACHB-709	strain=FACHB-709	Complete Genome	13.03.2025	7214617	41.500000	Central China Normal University
-GCF_030413675.1	SAMN36189170	Pectobacterium aroidearum	strain=YKX	Complete Genome	10.07.2023	4930000	52.000000	Qujing Normal University
-GCF_003113095.2	SAMN08939785	Edwardsiella piscicida	strain=S07-348	Complete Genome	15.10.2021	3887760	59.500000	Mississippi State University
-GCF_001634365.1	SAMN04498477	Paraburkholderia phytofirmans OLGA172	strain=OLGA172	Complete Genome	29.04.2016	8574890	61.000000	University of Toronto Scarborough
-GCF_001632845.1	SAMN03795182	Ectothiorhodospira sp. BSL-9	strain=BSL-9	Complete Genome	27.04.2016	3550080	63.000000	University of California Santa Cruz
-GCF_045830615.1	SAMN44847190	Pseudomonas helleri	strain=NF1a	Complete Genome	09.12.2024	5638943	58.000000	The Independent Schools Foundation Academy
-GCF_001037585.2	SAMN03280170	Citrobacter sp. BIDMC108	strain=BIDMC108	Complete Genome	27.04.2021	5627653	51.500000	Broad Institute
+```
+
+## 10. Szervezetnév rövidítése (Escherichia coli -> E. coli)
+```bash
+perl -F'\t' -lane 'if ($. > 1) { $F[2] =~ s/^([A-Z])[a-z]+/$1./; } print join("\t", @F)' samples_files/bacteria_metadata.tsv | head -n 4
+```
+```text
 assembly_accession	biosample	organism_name	infraspecific_name	assembly_level	seq_rel_date	genome_size	gc_percent	asm_submitter
 GCF_015775755.1	SAMN16960798	M. xanthus	strain=DK1622::pDPO-Mxn116-Pvan-Tpase	Complete Genome	2020-12-07	9201039	69.000000	Helmholtz Institute for Pharmaceutical Research Saarland
 GCF_052692855.1	SAMN51178262	C. jejuni	strain=CBUSCCJ0003	Complete Genome	2025-09-17	1839591	30.000000	Chungbuk National University
 GCF_054990245.1	SAMN27009147	C. concisus	strain=CCONP8I1-2	Complete Genome	2026-02-12	1842718	39.500000	University of Bern
-GCF_003369775.1	SAMN09469677	P. aeruginosa	strain=Y31	Complete Genome	2018-08-10	6831076	66.000000	Yonsei University College of Medicine
-GCF_019857545.1	SAMN19950568	P. aeruginosa	strain=SRRSH1120	Complete Genome	2021-09-02	7109827	65.500000	Sir Run Run Shaw Hospital, Zhejiang University
-GCF_046529505.1	SAMN35326216	P. aeruginosa	strain=101901100740-1	Complete Genome	2025-01-07	6393271	66.500000	KU Leuven
-GCF_054130225.1	SAMN48953770	P. aeruginosa	strain=M1C123	Complete Genome	2025-12-22	6435873	66.500000	Telethon Kids Institute
-GCF_059759415.1	SAMN60884622	P. aeruginosa	strain=EG13	Complete Genome	2026-08-03	6404589	66.500000	volcani institute
-GCF_038561965.1	SAMN38397049	S. stutzeri	strain=KC	Complete Genome	2024-04-27	4813886	61.500000	Karlsruhe Institute of Technology
-GCF_025790205.1	SAMN28833726	N. gonorrhoeae	strain=10239	Complete Genome	2022-10-21	2227886	52.500000	Engelhardt Institute of Molecular Biology, Russian Academy of Sciences,
-GCF_005890115.1	SAMN11841626	E. coli	strain=BE104	Complete Genome	2019-05-30	4775122	51.000000	New England Biolabs
-GCF_015571655.1	SAMN16304229	E. coli	strain=Res13-Lact-PER02-33	Complete Genome	2020-11-18	5116488	50.500000	Government of Canada
-GCF_019428585.1	SAMN20339877	E. coli	strain=M45	Complete Genome	2021-07-31	5185411	51.000000	University of Veterinary Sciences Brno
-GCF_030013365.1	SAMN32549645	E. coli	strain=ETEC4068	Complete Genome	2023-05-15	5105505	50.500000	Universiteit Gent
-GCF_056836495.1	SAMN51436572	E. coli	strain=CH427	Complete Genome	2026-04-22	5123312	51.000000	Uppsala University
-GCF_060446345.1	SAMN61455102	E. coli	strain=MEW	Complete Genome	2026-08-26	5178036	50.500000	Warsaw University of Life Sciences-SGGW
-GCF_003074015.1	SAMN07291519	K. pneumoniae	strain=AR376	Complete Genome	2018-04-30	5675659	57.000000	FDA/CDC
-GCF_035594245.1	SAMN38771719	K. pneumoniae	strain=KP89_L16_06.23_ST307_OXA181	Complete Genome	2024-01-11	5694589	57.000000	United Kingdom Health Security Agency
-GCF_046838465.1	SAMN46041272	K. pneumoniae	strain=Kpn-A85	Complete Genome	2025-01-21	5841127	57.000000	Capital Institute of Pediatrics
-GCF_054112705.1	SAMN53378783	K. pneumoniae	strain=XM876	Complete Genome	2025-12-21	5820455	57.000000	The First Affiliated Hospital, Zhejiang University School of Medicine
-GCF_061429295.1	SAMN51863657	K. pneumoniae	strain=DM1	Complete Genome	2026-09-20	5650082	57.000000	US Food and Drug Administration
-GCF_001874625.1	SAMN05734415	P. rettgeri	strain=RB151	Complete Genome	2016-11-10	4889093	40.500000	University of Technology Sydney
-GCF_002220575.1	SAMN06164065	S. marcescens	strain=UMH11	Complete Genome	2017-07-18	5221717	59.500000	University of Michigan
-GCF_024347775.1	SAMD00446296	A. caviae	strain=KAM643	Complete Genome	2022-07-06	4856972	61.000000	Microbiology Allied Health Sciences, Kitasato university
-GCF_047782705.1	SAMN45893784	G. parasuis	strain=LSR007	Complete Genome	2025-02-16	2295183	40.000000	Laboratorios veterinarios Lasser
-GCF_023572985.1	SAMN28552832	P. multocida	strain=11245	Complete Genome	2022-05-29	2280310	40.500000	Iowa State University
-GCF_037889345.1	SAMN21582340	F. nucleatum	strain=KCOM3182	Complete Genome	2024-03-27	2038899	27.000000	Forsyth Institute
-GCF_019665805.1	SAMN20571400	W. pipientis	strain=wAlbB-Q	Complete Genome	2021-08-18	1484007	34.500000	The University of Melbourne
-GCF_050780055.1	SAMN48403491	S. aureus	strain=IL-067N	Complete Genome	2025-06-05	2859851	33.000000	University of Muenster
-GCF_056895335.1	SAMN57226596	S. dysgalactiae	strain=T14-24	Complete Genome	2026-04-26	2338762	39.500000	USDA
-GCF_049393735.1	SAMN47122674	S. equinus	strain=NM-7	Complete Genome	2025-04-09	1904306	37.500000	Chinese Academy of Sciences
-GCF_050481105.1	SAMN44727019	E. faecalis	strain=C8810	Complete Genome	2025-05-20	3076926	37.500000	UTHealth School of Public Health
-GCF_016415545.1	SAMN17038105	E. faecium	strain=Dallas 154_1	Complete Genome	2020-12-28	2994328	38.000000	None
-GCF_050516535.1	SAMN48425533	B. amyloliquefaciens	strain=BS5582	Complete Genome	2025-05-22	3954400	46.000000	Jiangnan University
-GCF_013267475.1	SAMN11056495	B. cereus	strain=FDAARGOS_780	Complete Genome	2020-06-04	5642349	35.500000	US Food and Drug Administration
-GCF_052120915.1	SAMN50488500	P. megaterium	strain=25-H8	Complete Genome	2025-08-19	5776132	38.000000	University of Copenhagen
-GCF_052077675.1	SAMN50441398	B. mycoides	strain=BDS9	Complete Genome	2025-08-17	5851241	35.500000	Marine Biological Laboratory
-GCF_004103535.1	SAMN10754103	B. subtilis	strain=SRCM103517	Complete Genome	2019-01-23	4215632	43.500000	Microbial Institute for Fermentation Industry
-GCF_045037735.1	SAMN44656737	B. subtilis	strain=FJYA24	Complete Genome	2024-11-19	4165304	43.500000	Institute of animal husbandry and veterinary medicine
-GCF_016027155.1	SAMN13450434	C. perfringens	strain=FDAARGOS_904	Complete Genome	2020-12-14	3360860	28.500000	US Food and Drug Administration
-GCF_048399145.1	SAMN37828895	L. brevis	strain=DY55bre	Complete Genome	2025-03-05	2708612	45.500000	Erciyes University
-GCF_058134635.1	SAMN60441138	L. plantarum	strain=UFLA CH8	Complete Genome	2026-06-09	3352306	44.500000	University of Copenhagen
-GCF_058114865.1	SAMN60532524	L. salivarius	strain=LBR228	Complete Genome	2026-06-09	2036095	33.000000	Chulalongkorn University
-GCF_052835345.1	SAMN50601851	L. monocytogenes	strain=Lm_271	Complete Genome	2025-09-25	2914963	38.000000	Justus Liebig University Giessen
-GCF_977011365.1	SAMEA120393852	M. tuberculosis	strain=K51TAT086	Complete Genome	2026-01-01	4441557	65.500000	the seqafrica consortium
-GCF_051053165.1	SAMN39617666	M. leachii	strain=94127-941004-D318b	Complete Genome	2025-06-25	1149979	23.500000	University of Bern
-GCF_004208675.1	SAMN10829699	B. melitensis	strain=B15	Complete Genome	2019-02-17	3311846	57.000000	The First Affiliated Hospital, School of Medicine, Zhejiang University
-GCF_045348485.1	SAMN41387892	T. equigenitalis	strain=KLA3	Complete Genome	2024-05-22	1667855	37.500000	Masaryk University
-GCF_001704215.1	SAMN05333720	B. holmesii	strain=H903	Complete Genome	2016-08-12	3694378	62.500000	Centers for Disease Control and Prevention
-GCF_988233935.1	SAMEA123409887	E. ventriosum	strain=JF-4C-27	Complete Genome	2026-09-05	2758039	34.500000	BGI-Research
-GCF_982397865.1	SAMEA121799049	A. junii	strain=24AR27669	Complete Genome	2026-04-09	3403302	39.000000	Friedrich-Loeffler-Institut
-GCF_014170855.1	SAMD00194412	K. ornithinolytica	strain=WP3-W18-ESBL-06	Complete Genome	2020-07-21	6346089	55.000000	Laboratory of Bacterial Genomics, Pathogen Genomics Center, National Institute of Infectious Diseases
-GCF_024266585.1	SAMN29428044	X. sacchari	strain=DD13	Complete Genome	2022-07-14	4889028	69.500000	Guangxi university
-GCF_045162685.1	SAMN24016335	S. canus	strain=NBC_01002	Complete Genome	2024-01-23	12157638	70.000000	Technical University of Denmark
-GCF_987216405.1	SAMEA120392835	X. oryzae pv. oryzae	strain=CIX2353	Complete Genome	2026-08-03	4704061	64.000000	Institut de Recherche pour le Developpement
-GCF_987216485.1	SAMEA120392860	X. oryzae pv. oryzae	strain=CIX4481	Complete Genome	2026-08-03	4768212	64.000000	Institut de Recherche pour le Developpement
-GCF_045288205.1	SAMN38451788	K. pneumoniae subsp. pneumoniae	strain=FF29-001BS	Complete Genome	2023-12-20	5750033	57.000000	University of Bergen
-GCF_062042907.1	SAMN63280399	S. hibiscicola	strain=OP-FW29-A8	Complete Genome	2026-10-16	4415238	66.500000	Queen's University
-GCF_003718015.1	SAMN09320544	S. enterica subsp. enterica serovar Typhi	strain=343076_217103	Complete Genome	2018-11-07	4775784	52.000000	LNCC
-GCF_988236265.1	SAMEA123409970	L. mucosae	strain=LAC-D-77	Complete Genome	2026-09-05	2030089	46.500000	BGI-Research
-GCF_016454345.1	SAMN14504718	S. enterica subsp. enterica serovar Newport	strain=CVM 24374	Complete Genome	2020-12-31	4964909	52.000000	FDA-CVM
-GCF_943846705.1	SAMEA110055893	uncultured P. sp.	na	Complete Genome	2022-09-25	4226837	59.500000	Max Planck Institute for Marine Microbiology
-GCF_003671935.1	SAMN10176941	B. aphidicola (R. maidis)	strain=BTI	Complete Genome	2018-10-22	642929	25.500000	Cornell University
-GCF_050408025.1	SAMN48373674	E. hormaechei	strain=SE-3	Complete Genome	2025-05-17	4718749	55.500000	Northwest University
-GCF_056155475.1	SAMN50713128	E. hormaechei	strain=MEI3B-1023	Complete Genome	2026-03-20	5247711	54.500000	University of Bern
-GCF_900637335.1	SAMEA4412687	B. longum	strain=NCTC11818	Complete Genome	2018-12-20	2385160	60.500000	SC
-GCF_037478035.1	SAMN16112608	M. endofungorum	strain=B60	Complete Genome	2024-03-23	3610257	61.000000	Cornell University
-GCF_027923905.1	SAMD00554157	M. varians	strain=N-3	Complete Genome	2022-11-09	5575375	65.500000	Shibaura institute of technology
-GCF_051940895.1	SAMN50187270	B. velezensis	strain=GZ8-6	Complete Genome	2025-08-12	3983798	46.500000	Guizhou University
-GCF_054817665.1	SAMN54730410	B. safensis	strain=DL12	Complete Genome	2026-01-29	3787914	41.500000	Dalian Nationalities University
-GCF_001278845.1	SAMN04009745	A. sp. oral taxon 414	strain=F0588	Complete Genome	2015-09-04	3836419	72.000000	The Forsyth Institute
-GCF_018582665.1	SAMN18214881	C. gottheilii	strain=1839	Complete Genome	2021-05-28	4584688	39.000000	A.V. Zhirmunsky National Scientific Center of Marine Biology
-GCF_011064265.1	SAMN06718532	F. sp. Sr18	strain=Sr18	Complete Genome	2020-03-04	3799679	34.500000	Institute of Microbiology, Chinese Academy of Sciences
-GCF_048568235.1	SAMN47220721	A. sp. FACHB-709	strain=FACHB-709	Complete Genome	2025-03-13	7214617	41.500000	Central China Normal University
-GCF_030413675.1	SAMN36189170	P. aroidearum	strain=YKX	Complete Genome	2023-07-10	4930000	52.000000	Qujing Normal University
-GCF_003113095.2	SAMN08939785	E. piscicida	strain=S07-348	Complete Genome	2021-10-15	3887760	59.500000	Mississippi State University
-GCF_001634365.1	SAMN04498477	P. phytofirmans OLGA172	strain=OLGA172	Complete Genome	2016-04-29	8574890	61.000000	University of Toronto Scarborough
-GCF_001632845.1	SAMN03795182	E. sp. BSL-9	strain=BSL-9	Complete Genome	2016-04-27	3550080	63.000000	University of California Santa Cruz
-GCF_045830615.1	SAMN44847190	P. helleri	strain=NF1a	Complete Genome	2024-12-09	5638943	58.000000	The Independent Schools Foundation Academy
-GCF_001037585.2	SAMN03280170	C. sp. BIDMC108	strain=BIDMC108	Complete Genome	2021-04-27	5627653	51.500000	Broad Institute
+```
+
+## 11. strain= előtag cseréje zárójeles törzsnévre
+```bash
+perl -pe 's/strain=([^\t]+)/($1)/g' samples_files/bacteria_metadata.tsv | head -n 3
+```
+```text
 assembly_accession	biosample	organism_name	infraspecific_name	assembly_level	seq_rel_date	genome_size	gc_percent	asm_submitter
 GCF_015775755.1	SAMN16960798	Myxococcus xanthus	(DK1622::pDPO-Mxn116-Pvan-Tpase)	Complete Genome	2020-12-07	9201039	69.000000	Helmholtz Institute for Pharmaceutical Research Saarland
 GCF_052692855.1	SAMN51178262	Campylobacter jejuni	(CBUSCCJ0003)	Complete Genome	2025-09-17	1839591	30.000000	Chungbuk National University
-GCF_054990245.1	SAMN27009147	Campylobacter concisus	(CCONP8I1-2)	Complete Genome	2026-02-12	1842718	39.500000	University of Bern
-GCF_003369775.1	SAMN09469677	Pseudomonas aeruginosa	(Y31)	Complete Genome	2018-08-10	6831076	66.000000	Yonsei University College of Medicine
-GCF_019857545.1	SAMN19950568	Pseudomonas aeruginosa	(SRRSH1120)	Complete Genome	2021-09-02	7109827	65.500000	Sir Run Run Shaw Hospital, Zhejiang University
-GCF_046529505.1	SAMN35326216	Pseudomonas aeruginosa	(101901100740-1)	Complete Genome	2025-01-07	6393271	66.500000	KU Leuven
-GCF_054130225.1	SAMN48953770	Pseudomonas aeruginosa	(M1C123)	Complete Genome	2025-12-22	6435873	66.500000	Telethon Kids Institute
-GCF_059759415.1	SAMN60884622	Pseudomonas aeruginosa	(EG13)	Complete Genome	2026-08-03	6404589	66.500000	volcani institute
-GCF_038561965.1	SAMN38397049	Stutzerimonas stutzeri	(KC)	Complete Genome	2024-04-27	4813886	61.500000	Karlsruhe Institute of Technology
-GCF_025790205.1	SAMN28833726	Neisseria gonorrhoeae	(10239)	Complete Genome	2022-10-21	2227886	52.500000	Engelhardt Institute of Molecular Biology, Russian Academy of Sciences,
-GCF_005890115.1	SAMN11841626	Escherichia coli	(BE104)	Complete Genome	2019-05-30	4775122	51.000000	New England Biolabs
-GCF_015571655.1	SAMN16304229	Escherichia coli	(Res13-Lact-PER02-33)	Complete Genome	2020-11-18	5116488	50.500000	Government of Canada
-GCF_019428585.1	SAMN20339877	Escherichia coli	(M45)	Complete Genome	2021-07-31	5185411	51.000000	University of Veterinary Sciences Brno
-GCF_030013365.1	SAMN32549645	Escherichia coli	(ETEC4068)	Complete Genome	2023-05-15	5105505	50.500000	Universiteit Gent
-GCF_056836495.1	SAMN51436572	Escherichia coli	(CH427)	Complete Genome	2026-04-22	5123312	51.000000	Uppsala University
-GCF_060446345.1	SAMN61455102	Escherichia coli	(MEW)	Complete Genome	2026-08-26	5178036	50.500000	Warsaw University of Life Sciences-SGGW
-GCF_003074015.1	SAMN07291519	Klebsiella pneumoniae	(AR376)	Complete Genome	2018-04-30	5675659	57.000000	FDA/CDC
-GCF_035594245.1	SAMN38771719	Klebsiella pneumoniae	(KP89_L16_06.23_ST307_OXA181)	Complete Genome	2024-01-11	5694589	57.000000	United Kingdom Health Security Agency
-GCF_046838465.1	SAMN46041272	Klebsiella pneumoniae	(Kpn-A85)	Complete Genome	2025-01-21	5841127	57.000000	Capital Institute of Pediatrics
-GCF_054112705.1	SAMN53378783	Klebsiella pneumoniae	(XM876)	Complete Genome	2025-12-21	5820455	57.000000	The First Affiliated Hospital, Zhejiang University School of Medicine
-GCF_061429295.1	SAMN51863657	Klebsiella pneumoniae	(DM1)	Complete Genome	2026-09-20	5650082	57.000000	US Food and Drug Administration
-GCF_001874625.1	SAMN05734415	Providencia rettgeri	(RB151)	Complete Genome	2016-11-10	4889093	40.500000	University of Technology Sydney
-GCF_002220575.1	SAMN06164065	Serratia marcescens	(UMH11)	Complete Genome	2017-07-18	5221717	59.500000	University of Michigan
-GCF_024347775.1	SAMD00446296	Aeromonas caviae	(KAM643)	Complete Genome	2022-07-06	4856972	61.000000	Microbiology Allied Health Sciences, Kitasato university
-GCF_047782705.1	SAMN45893784	Glaesserella parasuis	(LSR007)	Complete Genome	2025-02-16	2295183	40.000000	Laboratorios veterinarios Lasser
-GCF_023572985.1	SAMN28552832	Pasteurella multocida	(11245)	Complete Genome	2022-05-29	2280310	40.500000	Iowa State University
-GCF_037889345.1	SAMN21582340	Fusobacterium nucleatum	(KCOM3182)	Complete Genome	2024-03-27	2038899	27.000000	Forsyth Institute
-GCF_019665805.1	SAMN20571400	Wolbachia pipientis	(wAlbB-Q)	Complete Genome	2021-08-18	1484007	34.500000	The University of Melbourne
-GCF_050780055.1	SAMN48403491	Staphylococcus aureus	(IL-067N)	Complete Genome	2025-06-05	2859851	33.000000	University of Muenster
-GCF_056895335.1	SAMN57226596	Streptococcus dysgalactiae	(T14-24)	Complete Genome	2026-04-26	2338762	39.500000	USDA
-GCF_049393735.1	SAMN47122674	Streptococcus equinus	(NM-7)	Complete Genome	2025-04-09	1904306	37.500000	Chinese Academy of Sciences
-GCF_050481105.1	SAMN44727019	Enterococcus faecalis	(C8810)	Complete Genome	2025-05-20	3076926	37.500000	UTHealth School of Public Health
-GCF_016415545.1	SAMN17038105	Enterococcus faecium	(Dallas 154_1)	Complete Genome	2020-12-28	2994328	38.000000	None
-GCF_050516535.1	SAMN48425533	Bacillus amyloliquefaciens	(BS5582)	Complete Genome	2025-05-22	3954400	46.000000	Jiangnan University
-GCF_013267475.1	SAMN11056495	Bacillus cereus	(FDAARGOS_780)	Complete Genome	2020-06-04	5642349	35.500000	US Food and Drug Administration
-GCF_052120915.1	SAMN50488500	Priestia megaterium	(25-H8)	Complete Genome	2025-08-19	5776132	38.000000	University of Copenhagen
-GCF_052077675.1	SAMN50441398	Bacillus mycoides	(BDS9)	Complete Genome	2025-08-17	5851241	35.500000	Marine Biological Laboratory
-GCF_004103535.1	SAMN10754103	Bacillus subtilis	(SRCM103517)	Complete Genome	2019-01-23	4215632	43.500000	Microbial Institute for Fermentation Industry
-GCF_045037735.1	SAMN44656737	Bacillus subtilis	(FJYA24)	Complete Genome	2024-11-19	4165304	43.500000	Institute of animal husbandry and veterinary medicine
-GCF_016027155.1	SAMN13450434	Clostridium perfringens	(FDAARGOS_904)	Complete Genome	2020-12-14	3360860	28.500000	US Food and Drug Administration
-GCF_048399145.1	SAMN37828895	Levilactobacillus brevis	(DY55bre)	Complete Genome	2025-03-05	2708612	45.500000	Erciyes University
-GCF_058134635.1	SAMN60441138	Lactiplantibacillus plantarum	(UFLA CH8)	Complete Genome	2026-06-09	3352306	44.500000	University of Copenhagen
-GCF_058114865.1	SAMN60532524	Ligilactobacillus salivarius	(LBR228)	Complete Genome	2026-06-09	2036095	33.000000	Chulalongkorn University
-GCF_052835345.1	SAMN50601851	Listeria monocytogenes	(Lm_271)	Complete Genome	2025-09-25	2914963	38.000000	Justus Liebig University Giessen
-GCF_977011365.1	SAMEA120393852	Mycobacterium tuberculosis	(K51TAT086)	Complete Genome	2026-01-01	4441557	65.500000	the seqafrica consortium
-GCF_051053165.1	SAMN39617666	Mycoplasma leachii	(94127-941004-D318b)	Complete Genome	2025-06-25	1149979	23.500000	University of Bern
-GCF_004208675.1	SAMN10829699	Brucella melitensis	(B15)	Complete Genome	2019-02-17	3311846	57.000000	The First Affiliated Hospital, School of Medicine, Zhejiang University
-GCF_045348485.1	SAMN41387892	Taylorella equigenitalis	(KLA3)	Complete Genome	2024-05-22	1667855	37.500000	Masaryk University
-GCF_001704215.1	SAMN05333720	Bordetella holmesii	(H903)	Complete Genome	2016-08-12	3694378	62.500000	Centers for Disease Control and Prevention
-GCF_988233935.1	SAMEA123409887	Eubacterium ventriosum	(JF-4C-27)	Complete Genome	2026-09-05	2758039	34.500000	BGI-Research
-GCF_982397865.1	SAMEA121799049	Acinetobacter junii	(24AR27669)	Complete Genome	2026-04-09	3403302	39.000000	Friedrich-Loeffler-Institut
-GCF_014170855.1	SAMD00194412	Klebsiella ornithinolytica	(WP3-W18-ESBL-06)	Complete Genome	2020-07-21	6346089	55.000000	Laboratory of Bacterial Genomics, Pathogen Genomics Center, National Institute of Infectious Diseases
-GCF_024266585.1	SAMN29428044	Xanthomonas sacchari	(DD13)	Complete Genome	2022-07-14	4889028	69.500000	Guangxi university
-GCF_045162685.1	SAMN24016335	Streptomyces canus	(NBC_01002)	Complete Genome	2024-01-23	12157638	70.000000	Technical University of Denmark
-GCF_987216405.1	SAMEA120392835	Xanthomonas oryzae pv. oryzae	(CIX2353)	Complete Genome	2026-08-03	4704061	64.000000	Institut de Recherche pour le Developpement
-GCF_987216485.1	SAMEA120392860	Xanthomonas oryzae pv. oryzae	(CIX4481)	Complete Genome	2026-08-03	4768212	64.000000	Institut de Recherche pour le Developpement
-GCF_045288205.1	SAMN38451788	Klebsiella pneumoniae subsp. pneumoniae	(FF29-001BS)	Complete Genome	2023-12-20	5750033	57.000000	University of Bergen
-GCF_062042907.1	SAMN63280399	Stenotrophomonas hibiscicola	(OP-FW29-A8)	Complete Genome	2026-10-16	4415238	66.500000	Queen's University
-GCF_003718015.1	SAMN09320544	Salmonella enterica subsp. enterica serovar Typhi	(343076_217103)	Complete Genome	2018-11-07	4775784	52.000000	LNCC
-GCF_988236265.1	SAMEA123409970	Limosilactobacillus mucosae	(LAC-D-77)	Complete Genome	2026-09-05	2030089	46.500000	BGI-Research
-GCF_016454345.1	SAMN14504718	Salmonella enterica subsp. enterica serovar Newport	(CVM 24374)	Complete Genome	2020-12-31	4964909	52.000000	FDA-CVM
-GCF_943846705.1	SAMEA110055893	uncultured Pseudomonas sp.	na	Complete Genome	2022-09-25	4226837	59.500000	Max Planck Institute for Marine Microbiology
-GCF_003671935.1	SAMN10176941	Buchnera aphidicola (Rhopalosiphum maidis)	(BTI)	Complete Genome	2018-10-22	642929	25.500000	Cornell University
-GCF_050408025.1	SAMN48373674	Enterobacter hormaechei	(SE-3)	Complete Genome	2025-05-17	4718749	55.500000	Northwest University
-GCF_056155475.1	SAMN50713128	Enterobacter hormaechei	(MEI3B-1023)	Complete Genome	2026-03-20	5247711	54.500000	University of Bern
-GCF_900637335.1	SAMEA4412687	Bifidobacterium longum	(NCTC11818)	Complete Genome	2018-12-20	2385160	60.500000	SC
-GCF_037478035.1	SAMN16112608	Mycetohabitans endofungorum	(B60)	Complete Genome	2024-03-23	3610257	61.000000	Cornell University
-GCF_027923905.1	SAMD00554157	Massilia varians	(N-3)	Complete Genome	2022-11-09	5575375	65.500000	Shibaura institute of technology
-GCF_051940895.1	SAMN50187270	Bacillus velezensis	(GZ8-6)	Complete Genome	2025-08-12	3983798	46.500000	Guizhou University
-GCF_054817665.1	SAMN54730410	Bacillus safensis	(DL12)	Complete Genome	2026-01-29	3787914	41.500000	Dalian Nationalities University
-GCF_001278845.1	SAMN04009745	Actinomyces sp. oral taxon 414	(F0588)	Complete Genome	2015-09-04	3836419	72.000000	The Forsyth Institute
-GCF_018582665.1	SAMN18214881	Cytobacillus gottheilii	(1839)	Complete Genome	2021-05-28	4584688	39.000000	A.V. Zhirmunsky National Scientific Center of Marine Biology
-GCF_011064265.1	SAMN06718532	Flavobacterium sp. Sr18	(Sr18)	Complete Genome	2020-03-04	3799679	34.500000	Institute of Microbiology, Chinese Academy of Sciences
-GCF_048568235.1	SAMN47220721	Anabaena sp. FACHB-709	(FACHB-709)	Complete Genome	2025-03-13	7214617	41.500000	Central China Normal University
-GCF_030413675.1	SAMN36189170	Pectobacterium aroidearum	(YKX)	Complete Genome	2023-07-10	4930000	52.000000	Qujing Normal University
-GCF_003113095.2	SAMN08939785	Edwardsiella piscicida	(S07-348)	Complete Genome	2021-10-15	3887760	59.500000	Mississippi State University
-GCF_001634365.1	SAMN04498477	Paraburkholderia phytofirmans OLGA172	(OLGA172)	Complete Genome	2016-04-29	8574890	61.000000	University of Toronto Scarborough
-GCF_001632845.1	SAMN03795182	Ectothiorhodospira sp. BSL-9	(BSL-9)	Complete Genome	2016-04-27	3550080	63.000000	University of California Santa Cruz
-GCF_045830615.1	SAMN44847190	Pseudomonas helleri	(NF1a)	Complete Genome	2024-12-09	5638943	58.000000	The Independent Schools Foundation Academy
-GCF_001037585.2	SAMN03280170	Citrobacter sp. BIDMC108	(BIDMC108)	Complete Genome	2021-04-27	5627653	51.500000	Broad Institute
-assembly_accession	biosample	organism_name	infraspecific_name	assembly_level	seq_rel_date	genome_size	gc_percent	asm_submitter
-GCF_015775755.1	SAMN16960798	Myxococcus xanthus	(DK1622::pDPO-Mxn116-Pvan-Tpase)	Complete Genome	2020-12-07	9201039	69.000000	Helmholtz Institute for Pharmaceutical Research Saarland
-GCF_052692855.1	SAMN51178262	Campylobacter jejuni	(CBUSCCJ0003)	Complete Genome	2025-09-17	1839591	30.000000	Chungbuk National University
-GCF_054990245.1	SAMN27009147	Campylobacter concisus	(CCONP8I1-2)	Complete Genome	2026-02-12	1842718	39.500000	University of Bern
-GCF_003369775.1	SAMN09469677	Pseudomonas aeruginosa	(Y31)	Complete Genome	2018-08-10	6831076	66.000000	Yonsei University College of Medicine
-GCF_019857545.1	SAMN19950568	Pseudomonas aeruginosa	(SRRSH1120)	Complete Genome	2021-09-02	7109827	65.500000	Sir Run Run Shaw Hospital, Zhejiang University
-GCF_046529505.1	SAMN35326216	Pseudomonas aeruginosa	(101901100740-1)	Complete Genome	2025-01-07	6393271	66.500000	KU Leuven
-GCF_054130225.1	SAMN48953770	Pseudomonas aeruginosa	(M1C123)	Complete Genome	2025-12-22	6435873	66.500000	Telethon Kids Institute
-GCF_059759415.1	SAMN60884622	Pseudomonas aeruginosa	(EG13)	Complete Genome	2026-08-03	6404589	66.500000	volcani institute
-GCF_038561965.1	SAMN38397049	Stutzerimonas stutzeri	(KC)	Complete Genome	2024-04-27	4813886	61.500000	Karlsruhe Institute of Technology
-GCF_025790205.1	SAMN28833726	Neisseria gonorrhoeae	(10239)	Complete Genome	2022-10-21	2227886	52.500000	Engelhardt Institute of Molecular Biology, Russian Academy of Sciences,
-GCF_005890115.1	SAMN11841626	Escherichia coli	(BE104)	Complete Genome	2019-05-30	4775122	51.000000	New England Biolabs
-GCF_015571655.1	SAMN16304229	Escherichia coli	(Res13-Lact-PER02-33)	Complete Genome	2020-11-18	5116488	50.500000	Government of Canada
-GCF_019428585.1	SAMN20339877	Escherichia coli	(M45)	Complete Genome	2021-07-31	5185411	51.000000	University of Veterinary Sciences Brno
-GCF_030013365.1	SAMN32549645	Escherichia coli	(ETEC4068)	Complete Genome	2023-05-15	5105505	50.500000	Universiteit Gent
-GCF_056836495.1	SAMN51436572	Escherichia coli	(CH427)	Complete Genome	2026-04-22	5123312	51.000000	Uppsala University
-GCF_060446345.1	SAMN61455102	Escherichia coli	(MEW)	Complete Genome	2026-08-26	5178036	50.500000	Warsaw University of Life Sciences-SGGW
-GCF_003074015.1	SAMN07291519	Klebsiella pneumoniae	(AR376)	Complete Genome	2018-04-30	5675659	57.000000	FDA/CDC
-GCF_035594245.1	SAMN38771719	Klebsiella pneumoniae	(KP89_L16_06.23_ST307_OXA181)	Complete Genome	2024-01-11	5694589	57.000000	United Kingdom Health Security Agency
-GCF_046838465.1	SAMN46041272	Klebsiella pneumoniae	(Kpn-A85)	Complete Genome	2025-01-21	5841127	57.000000	Capital Institute of Pediatrics
-GCF_054112705.1	SAMN53378783	Klebsiella pneumoniae	(XM876)	Complete Genome	2025-12-21	5820455	57.000000	The First Affiliated Hospital, Zhejiang University School of Medicine
-GCF_061429295.1	SAMN51863657	Klebsiella pneumoniae	(DM1)	Complete Genome	2026-09-20	5650082	57.000000	US Food and Drug Administration
-GCF_001874625.1	SAMN05734415	Providencia rettgeri	(RB151)	Complete Genome	2016-11-10	4889093	40.500000	University of Technology Sydney
-GCF_002220575.1	SAMN06164065	Serratia marcescens	(UMH11)	Complete Genome	2017-07-18	5221717	59.500000	University of Michigan
-GCF_024347775.1	SAMD00446296	Aeromonas caviae	(KAM643)	Complete Genome	2022-07-06	4856972	61.000000	Microbiology Allied Health Sciences, Kitasato university
-GCF_047782705.1	SAMN45893784	Glaesserella parasuis	(LSR007)	Complete Genome	2025-02-16	2295183	40.000000	Laboratorios veterinarios Lasser
-GCF_023572985.1	SAMN28552832	Pasteurella multocida	(11245)	Complete Genome	2022-05-29	2280310	40.500000	Iowa State University
-GCF_037889345.1	SAMN21582340	Fusobacterium nucleatum	(KCOM3182)	Complete Genome	2024-03-27	2038899	27.000000	Forsyth Institute
-GCF_019665805.1	SAMN20571400	Wolbachia pipientis	(wAlbB-Q)	Complete Genome	2021-08-18	1484007	34.500000	The University of Melbourne
-GCF_050780055.1	SAMN48403491	Staphylococcus aureus	(IL-067N)	Complete Genome	2025-06-05	2859851	33.000000	University of Muenster
-GCF_056895335.1	SAMN57226596	Streptococcus dysgalactiae	(T14-24)	Complete Genome	2026-04-26	2338762	39.500000	USDA
-GCF_049393735.1	SAMN47122674	Streptococcus equinus	(NM-7)	Complete Genome	2025-04-09	1904306	37.500000	Chinese Academy of Sciences
-GCF_050481105.1	SAMN44727019	Enterococcus faecalis	(C8810)	Complete Genome	2025-05-20	3076926	37.500000	UTHealth School of Public Health
-GCF_016415545.1	SAMN17038105	Enterococcus faecium	(Dallas 154_1)	Complete Genome	2020-12-28	2994328	38.000000	None
-GCF_050516535.1	SAMN48425533	Bacillus amyloliquefaciens	(BS5582)	Complete Genome	2025-05-22	3954400	46.000000	Jiangnan University
-GCF_013267475.1	SAMN11056495	Bacillus cereus	(FDAARGOS_780)	Complete Genome	2020-06-04	5642349	35.500000	US Food and Drug Administration
-GCF_052120915.1	SAMN50488500	Priestia megaterium	(25-H8)	Complete Genome	2025-08-19	5776132	38.000000	University of Copenhagen
-GCF_052077675.1	SAMN50441398	Bacillus mycoides	(BDS9)	Complete Genome	2025-08-17	5851241	35.500000	Marine Biological Laboratory
-GCF_004103535.1	SAMN10754103	Bacillus subtilis	(SRCM103517)	Complete Genome	2019-01-23	4215632	43.500000	Microbial Institute for Fermentation Industry
-GCF_045037735.1	SAMN44656737	Bacillus subtilis	(FJYA24)	Complete Genome	2024-11-19	4165304	43.500000	Institute of animal husbandry and veterinary medicine
-GCF_016027155.1	SAMN13450434	Clostridium perfringens	(FDAARGOS_904)	Complete Genome	2020-12-14	3360860	28.500000	US Food and Drug Administration
-GCF_048399145.1	SAMN37828895	Levilactobacillus brevis	(DY55bre)	Complete Genome	2025-03-05	2708612	45.500000	Erciyes University
-GCF_058134635.1	SAMN60441138	Lactiplantibacillus plantarum	(UFLA CH8)	Complete Genome	2026-06-09	3352306	44.500000	University of Copenhagen
-GCF_058114865.1	SAMN60532524	Ligilactobacillus salivarius	(LBR228)	Complete Genome	2026-06-09	2036095	33.000000	Chulalongkorn University
-GCF_052835345.1	SAMN50601851	Listeria monocytogenes	(Lm_271)	Complete Genome	2025-09-25	2914963	38.000000	Justus Liebig University Giessen
-GCF_977011365.1	SAMEA120393852	Mycobacterium tuberculosis	(K51TAT086)	Complete Genome	2026-01-01	4441557	65.500000	the seqafrica consortium
-GCF_051053165.1	SAMN39617666	Mycoplasma leachii	(94127-941004-D318b)	Complete Genome	2025-06-25	1149979	23.500000	University of Bern
-GCF_004208675.1	SAMN10829699	Brucella melitensis	(B15)	Complete Genome	2019-02-17	3311846	57.000000	The First Affiliated Hospital, School of Medicine, Zhejiang University
-GCF_045348485.1	SAMN41387892	Taylorella equigenitalis	(KLA3)	Complete Genome	2024-05-22	1667855	37.500000	Masaryk University
-GCF_001704215.1	SAMN05333720	Bordetella holmesii	(H903)	Complete Genome	2016-08-12	3694378	62.500000	Centers for Disease Control and Prevention
-GCF_988233935.1	SAMEA123409887	Eubacterium ventriosum	(JF-4C-27)	Complete Genome	2026-09-05	2758039	34.500000	BGI-Research
-GCF_982397865.1	SAMEA121799049	Acinetobacter junii	(24AR27669)	Complete Genome	2026-04-09	3403302	39.000000	Friedrich-Loeffler-Institut
-GCF_014170855.1	SAMD00194412	Klebsiella ornithinolytica	(WP3-W18-ESBL-06)	Complete Genome	2020-07-21	6346089	55.000000	Laboratory of Bacterial Genomics, Pathogen Genomics Center, National Institute of Infectious Diseases
-GCF_024266585.1	SAMN29428044	Xanthomonas sacchari	(DD13)	Complete Genome	2022-07-14	4889028	69.500000	Guangxi university
-GCF_045162685.1	SAMN24016335	Streptomyces canus	(NBC_01002)	Complete Genome	2024-01-23	12157638	70.000000	Technical University of Denmark
-GCF_987216405.1	SAMEA120392835	Xanthomonas oryzae pv. oryzae	(CIX2353)	Complete Genome	2026-08-03	4704061	64.000000	Institut de Recherche pour le Developpement
-GCF_987216485.1	SAMEA120392860	Xanthomonas oryzae pv. oryzae	(CIX4481)	Complete Genome	2026-08-03	4768212	64.000000	Institut de Recherche pour le Developpement
-GCF_045288205.1	SAMN38451788	Klebsiella pneumoniae subsp. pneumoniae	(FF29-001BS)	Complete Genome	2023-12-20	5750033	57.000000	University of Bergen
-GCF_062042907.1	SAMN63280399	Stenotrophomonas hibiscicola	(OP-FW29-A8)	Complete Genome	2026-10-16	4415238	66.500000	Queen's University
-GCF_003718015.1	SAMN09320544	Salmonella enterica subsp. enterica serovar Typhi	(343076_217103)	Complete Genome	2018-11-07	4775784	52.000000	LNCC
-GCF_988236265.1	SAMEA123409970	Limosilactobacillus mucosae	(LAC-D-77)	Complete Genome	2026-09-05	2030089	46.500000	BGI-Research
-GCF_016454345.1	SAMN14504718	Salmonella enterica subsp. enterica serovar Newport	(CVM 24374)	Complete Genome	2020-12-31	4964909	52.000000	FDA-CVM
-GCF_943846705.1	SAMEA110055893	uncultured Pseudomonas sp.	na	Complete Genome	2022-09-25	4226837	59.500000	Max Planck Institute for Marine Microbiology
-GCF_003671935.1	SAMN10176941	Buchnera aphidicola (Rhopalosiphum maidis)	(BTI)	Complete Genome	2018-10-22	642929	25.500000	Cornell University
-GCF_050408025.1	SAMN48373674	Enterobacter hormaechei	(SE-3)	Complete Genome	2025-05-17	4718749	55.500000	Northwest University
-GCF_056155475.1	SAMN50713128	Enterobacter hormaechei	(MEI3B-1023)	Complete Genome	2026-03-20	5247711	54.500000	University of Bern
-GCF_900637335.1	SAMEA4412687	Bifidobacterium longum	(NCTC11818)	Complete Genome	2018-12-20	2385160	60.500000	SC
-GCF_037478035.1	SAMN16112608	Mycetohabitans endofungorum	(B60)	Complete Genome	2024-03-23	3610257	61.000000	Cornell University
-GCF_027923905.1	SAMD00554157	Massilia varians	(N-3)	Complete Genome	2022-11-09	5575375	65.500000	Shibaura institute of technology
-GCF_051940895.1	SAMN50187270	Bacillus velezensis	(GZ8-6)	Complete Genome	2025-08-12	3983798	46.500000	Guizhou University
-GCF_054817665.1	SAMN54730410	Bacillus safensis	(DL12)	Complete Genome	2026-01-29	3787914	41.500000	Dalian Nationalities University
-GCF_001278845.1	SAMN04009745	Actinomyces sp. oral taxon 414	(F0588)	Complete Genome	2015-09-04	3836419	72.000000	The Forsyth Institute
-GCF_018582665.1	SAMN18214881	Cytobacillus gottheilii	(1839)	Complete Genome	2021-05-28	4584688	39.000000	A.V. Zhirmunsky National Scientific Center of Marine Biology
-GCF_011064265.1	SAMN06718532	Flavobacterium sp. Sr18	(Sr18)	Complete Genome	2020-03-04	3799679	34.500000	Institute of Microbiology, Chinese Academy of Sciences
-GCF_048568235.1	SAMN47220721	Anabaena sp. FACHB-709	(FACHB-709)	Complete Genome	2025-03-13	7214617	41.500000	Central China Normal University
-GCF_030413675.1	SAMN36189170	Pectobacterium aroidearum	(YKX)	Complete Genome	2023-07-10	4930000	52.000000	Qujing Normal University
-GCF_003113095.2	SAMN08939785	Edwardsiella piscicida	(S07-348)	Complete Genome	2021-10-15	3887760	59.500000	Mississippi State University
-GCF_001634365.1	SAMN04498477	Paraburkholderia phytofirmans OLGA172	(OLGA172)	Complete Genome	2016-04-29	8574890	61.000000	University of Toronto Scarborough
-GCF_001632845.1	SAMN03795182	Ectothiorhodospira sp. BSL-9	(BSL-9)	Complete Genome	2016-04-27	3550080	63.000000	University of California Santa Cruz
-GCF_045830615.1	SAMN44847190	Pseudomonas helleri	(NF1a)	Complete Genome	2024-12-09	5638943	58.000000	The Independent Schools Foundation Academy
-GCF_001037585.2	SAMN03280170	Citrobacter sp. BIDMC108	(BIDMC108)	Complete Genome	2021-04-27	5627653	51.500000	Broad Institute
-Mar-12 09:14:03.025 [main] INFO  nextflow.Session - Session UUID: 7c1d2e9a-55b0-4a1f-9d3c-0e8a41b2c6aa
-Mar-12 09:14:03.114 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providing []
-Mar-12 09:14:03.654 [main] INFO  nextflow.cli.CmdRun - Launching `main.nf` [amazing_curie] DSL2 - revision: 3f9a1c2b
+```
+
+## 12. sampleNN cseréje S_NN-re (nextflow.log minta)
+```bash
+perl -pe 's/sample(\d+)/S_$1/g' samples_files/nextflow.log | grep 'S_' | head -n 4
+```
+```text
 Mar-12 09:14:07.104 [Task submitter] INFO  nextflow.Session - [8c/7d6277] Submitted process > FASTQC (S_01)
 Mar-12 09:14:08.238 [Task submitter] INFO  nextflow.Session - [d8/1045d1] Submitted process > FASTP (S_01)
 Mar-12 09:14:12.828 [Task submitter] INFO  nextflow.Session - [d6/70dd97] Submitted process > SPADES (S_01)
 Mar-12 09:14:15.980 [Task submitter] INFO  nextflow.Session - [d8/ae3550] Submitted process > PROKKA (S_01)
-Mar-12 09:14:18.826 [Task submitter] INFO  nextflow.Session - [31/b7cc25] Submitted process > AMRFINDER (S_01)
-Mar-12 09:14:23.643 [Task submitter] INFO  nextflow.Session - [c1/28587f] Submitted process > FASTQC (S_02)
-Mar-12 09:14:24.791 [Task submitter] INFO  nextflow.Session - [62/239cbb] Submitted process > FASTP (S_02)
-Mar-12 09:14:27.854 [Task submitter] INFO  nextflow.Session - [33/c29fe7] Submitted process > SPADES (S_02)
-Mar-12 09:14:32.546 [Task submitter] INFO  nextflow.Session - [88/248ede] Submitted process > PROKKA (S_02)
-Mar-12 09:14:36.692 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 1; name: FASTQC (S_01); status: COMPLETED; exit: 0]
-Mar-12 09:14:38.786 [Task submitter] INFO  nextflow.Session - [8a/707166] Submitted process > AMRFINDER (S_02)
-Mar-12 09:14:41.935 [Task submitter] INFO  nextflow.Session - [a1/cd6578] Submitted process > FASTQC (S_03)
-Mar-12 09:14:45.658 [Task submitter] INFO  nextflow.Session - [6c/ff9b3d] Submitted process > FASTP (S_03)
-Mar-12 09:14:49.517 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 2; name: FASTP (S_01); status: COMPLETED; exit: 0]
-Mar-12 09:14:50.224 [Task submitter] INFO  nextflow.Session - [86/db5bad] Submitted process > SPADES (S_03)
-Mar-12 09:14:56.696 [Task submitter] INFO  nextflow.Session - [38/4e4137] Submitted process > SPADES (S_03) (retry 1)
-Mar-12 09:14:58.633 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 6; name: FASTQC (S_02); status: COMPLETED; exit: 0]
-Mar-12 09:15:01.011 [Task submitter] INFO  nextflow.Session - [ef/80b959] Submitted process > PROKKA (S_03)
-Mar-12 09:15:02.161 [Task submitter] INFO  nextflow.Session - [88/ae2b7a] Submitted process > AMRFINDER (S_03)
-Mar-12 09:15:07.891 [Task submitter] INFO  nextflow.Session - [86/5b7842] Submitted process > FASTQC (S_04)
-Mar-12 09:15:07.965 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 11; name: FASTQC (S_03); status: COMPLETED; exit: 0]
-Mar-12 09:15:10.552 [Task submitter] INFO  nextflow.Session - [65/4e40f2] Submitted process > FASTP (S_04)
-Mar-12 09:15:14.951 [Task submitter] INFO  nextflow.Session - [00/a5f7c8] Submitted process > SPADES (S_04)
-Mar-12 09:15:15.580 [Task submitter] INFO  nextflow.Session - [9d/7a997e] Submitted process > PROKKA (S_04)
-Mar-12 09:15:17.969 [Task submitter] INFO  nextflow.Session - [23/4063ae] Submitted process > AMRFINDER (S_04)
-Mar-12 09:15:22.706 [Task submitter] INFO  nextflow.Session - [d8/6c70d0] Submitted process > FASTQC (S_05)
-Mar-12 09:15:27.253 [Task submitter] INFO  nextflow.Session - [bf/e04ea7] Submitted process > FASTP (S_05)
-Mar-12 09:15:28.646 [Task submitter] INFO  nextflow.Session - [75/70c055] Submitted process > SPADES (S_05)
-Mar-12 09:15:33.685 [Task submitter] INFO  nextflow.Session - [a9/24476a] Submitted process > PROKKA (S_05)
-Mar-12 09:15:37.194 [Task submitter] INFO  nextflow.Session - [f2/7c6a22] Submitted process > AMRFINDER (S_05)
-Mar-12 09:15:39.296 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 7; name: FASTP (S_02); status: COMPLETED; exit: 0]
-Mar-12 09:15:41.055 [Task submitter] INFO  nextflow.Session - [d8/d27bff] Submitted process > FASTQC (S_06)
-Mar-12 09:15:47.882 [Task submitter] INFO  nextflow.Session - [1f/ce2460] Submitted process > FASTP (S_06)
-Mar-12 09:15:51.473 [Task submitter] INFO  nextflow.Session - [e5/47c5f9] Submitted process > SPADES (S_06)
-Mar-12 09:15:57.856 [Task submitter] INFO  nextflow.Session - [32/19e6b6] Submitted process > PROKKA (S_06)
-Mar-12 09:16:01.218 [Task submitter] INFO  nextflow.Session - [79/5526ba] Submitted process > PROKKA (S_06) (retry 1)
-Mar-12 09:16:01.794 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 10; name: AMRFINDER (S_02); status: COMPLETED; exit: 0]
-Mar-12 09:16:05.802 [Task submitter] INFO  nextflow.Session - [c2/011a82] Submitted process > AMRFINDER (S_06)
-Mar-12 09:16:06.044 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 5; name: AMRFINDER (S_01); status: COMPLETED; exit: 0]
-Mar-12 09:16:07.640 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 17; name: FASTQC (S_04); status: COMPLETED; exit: 0]
-Mar-12 09:16:07.991 [Task submitter] INFO  nextflow.Session - [f9/4f4187] Submitted process > FASTQC (S_07)
-Mar-12 09:16:08.514 [Task submitter] INFO  nextflow.Session - [a0/1d44c4] Submitted process > FASTP (S_07)
-Mar-12 09:16:09.691 [Task submitter] INFO  nextflow.Session - [29/5f2473] Submitted process > SPADES (S_07)
-Mar-12 09:16:14.469 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 12; name: FASTP (S_03); status: COMPLETED; exit: 0]
-Mar-12 09:16:14.673 [Task submitter] INFO  nextflow.Session - [7e/145904] Submitted process > PROKKA (S_07)
-Mar-12 09:16:16.205 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 22; name: FASTQC (S_05); status: COMPLETED; exit: 0]
-Mar-12 09:16:20.244 [Task submitter] INFO  nextflow.Session - [85/6894a9] Submitted process > AMRFINDER (S_07)
-Mar-12 09:16:22.464 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 16; name: AMRFINDER (S_03); status: COMPLETED; exit: 0]
-Mar-12 09:16:23.958 [Task submitter] INFO  nextflow.Session - [99/ea1956] Submitted process > FASTQC (S_08)
-Mar-12 09:16:28.271 [Task submitter] INFO  nextflow.Session - [33/25826d] Submitted process > FASTP (S_08)
-Mar-12 09:16:30.230 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 23; name: FASTP (S_05); status: COMPLETED; exit: 0]
-Mar-12 09:16:31.853 [Task submitter] INFO  nextflow.Session - [7d/bd32a7] Submitted process > SPADES (S_08)
-Mar-12 09:16:31.976 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 18; name: FASTP (S_04); status: COMPLETED; exit: 0]
-Mar-12 09:16:37.899 [Task submitter] INFO  nextflow.Session - [04/99482b] Submitted process > PROKKA (S_08)
-Mar-12 09:16:39.689 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 27; name: FASTQC (S_06); status: COMPLETED; exit: 0]
-Mar-12 09:16:40.734 [Task submitter] INFO  nextflow.Session - [4f/8b7139] Submitted process > AMRFINDER (S_08)
-Mar-12 09:16:42.059 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 33; name: FASTQC (S_07); status: COMPLETED; exit: 0]
-Mar-12 09:16:43.111 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 28; name: FASTP (S_06); status: COMPLETED; exit: 0]
-Mar-12 09:17:10.562 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 21; name: AMRFINDER (S_04); status: COMPLETED; exit: 0]
-Mar-12 09:17:16.135 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 39; name: FASTP (S_08); status: COMPLETED; exit: 0]
-Mar-12 09:17:19.941 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 34; name: FASTP (S_07); status: COMPLETED; exit: 0]
-Mar-12 09:17:22.803 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 32; name: AMRFINDER (S_06); status: COMPLETED; exit: 0]
-Mar-12 09:17:24.074 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 38; name: FASTQC (S_08); status: COMPLETED; exit: 0]
-Mar-12 09:17:43.096 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 26; name: AMRFINDER (S_05); status: COMPLETED; exit: 0]
-Mar-12 09:18:01.781 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 4; name: PROKKA (S_01); status: COMPLETED; exit: 0]
-Mar-12 09:18:18.271 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 37; name: AMRFINDER (S_07); status: COMPLETED; exit: 0]
-Mar-12 09:18:28.351 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 42; name: AMRFINDER (S_08); status: COMPLETED; exit: 0]
-Mar-12 09:19:27.969 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 20; name: PROKKA (S_04); status: COMPLETED; exit: 0]
-Mar-12 09:19:38.597 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 36; name: PROKKA (S_07); status: COMPLETED; exit: 0]
-Mar-12 09:19:44.497 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 25; name: PROKKA (S_05); status: COMPLETED; exit: 0]
-Mar-12 09:20:08.137 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 41; name: PROKKA (S_08); status: COMPLETED; exit: 0]
-Mar-12 09:20:42.746 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 9; name: PROKKA (S_02); status: COMPLETED; exit: 0]
-Mar-12 09:21:25.371 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 19; name: SPADES (S_04); status: COMPLETED; exit: 0]
-Mar-12 09:21:26.885 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 31; name: PROKKA (S_06) (retry 1); status: COMPLETED; exit: 0]
-Mar-12 09:22:10.060 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 24; name: SPADES (S_05); status: COMPLETED; exit: 0]
-Mar-12 09:22:19.696 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 15; name: PROKKA (S_03); status: COMPLETED; exit: 0]
-Mar-12 09:22:31.432 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 14; name: SPADES (S_03) (retry 1); status: COMPLETED; exit: 0]
-Mar-12 09:23:41.255 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 29; name: SPADES (S_06); status: COMPLETED; exit: 0]
-Mar-12 09:23:56.015 [Task monitor] ERROR nextflow.processor.TaskProcessor - Error executing process > 'PROKKA (S_06)' Caused by: Process `PROKKA (S_06)` terminated with an error exit status (1)
-Mar-12 09:23:56.992 [Task monitor] WARN  nextflow.processor.TaskProcessor - Process `PROKKA (S_06)` failed, retrying (attempt 2)
-Mar-12 09:24:05.556 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 40; name: SPADES (S_08); status: COMPLETED; exit: 0]
-Mar-12 09:24:49.141 [Task monitor] ERROR nextflow.processor.TaskProcessor - Error executing process > 'SPADES (S_03)' Caused by: Process `SPADES (S_03)` terminated with an error exit status (137)
-Mar-12 09:24:49.521 [Task monitor] WARN  nextflow.processor.TaskProcessor - Process `SPADES (S_03)` failed, retrying (attempt 2)
-Mar-12 09:24:59.373 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 8; name: SPADES (S_02); status: COMPLETED; exit: 0]
-Mar-12 09:26:05.890 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 3; name: SPADES (S_01); status: COMPLETED; exit: 0]
-Mar-12 09:28:06.882 [Task monitor] DEBUG nextflow.processor.TaskProcessor - Task completed > TaskHandler[id: 35; name: SPADES (S_07); status: COMPLETED; exit: 0]
-Mar-12 09:28:06.500 [main] INFO  nextflow.Session - Execution complete -- Goodbye
+```
+
+## 13. Kapcsolók és paraméterek az első sorból (nextflow.real.log)
+```bash
+head -n 1 samples_files/nextflow.real.log | grep -oP '\-\-?\w+[\w-]*'
+```
+```text
+-16
 -with-report
 -with-timeline
 -with-dag
 -with-trace
 --runDirectory
+-resume
 --outDir
+```
+
+## 14. Nextflow verziószáma (nextflow.real.log)
+```bash
+grep -oP 'version \K\d+\.\d+\.\d+' samples_files/nextflow.real.log | head -n 1
+```
+```text
+24.10.5
+```
+
+## 15. Submitted process folyamatnevek zárójeles sorszám nélkül
+```bash
+grep -oP 'Submitted process > \K[^(\s]+' samples_files/nextflow.real.log | sort -u
+```
+```text
+linkBaktaDb
+linkDemux
+linkPlatonDb
+mongoQuery
+```
+
+## 16. Abszolút elérési utak könyvtáranként (nextflow.real.log)
+```bash
+grep -oP '(?<=\s)/[\w./-]+' samples_files/nextflow.real.log | sed -E 's|^/([^/]+/[^/]+).*|\1|' | sort | uniq -c | sort -rn
+```
+```text
+     41 home/user
+      6 mnt/data
+```
+
+## 17. Workflow process names szétbontása és darabszáma
+```bash
+perl -ne 'if (/Workflow process names \[dsl2\]: (.+)/) { @p = split /, /, $1; print scalar(@p), " folyamat:\n"; print "$_\n" for @p }' samples_files/nextflow.real.log | head -n 10
+```
+```text
+41 folyamat:
+runAntiCS
+runDnaApler
+linkPlatonDb
+runAbricateSum
+runMeFinder
+runKraken2ChrPls
+runPlaton
+runRacon
+runStaphScan
+```
+
+## 18. SLURM jobId azonosítók és kapcsolódó folyamatok
+```bash
+grep -B 1 -oP 'jobId: \K\d+' samples_files/nextflow.real.log
+```
+```text
+253085
+253086
+253087
+253085
+253088
+```
+
+## 19. Többsoros blokkok kezelése a valódi naplóban
+Magyarázat: A valódi `nextflow.real.log` fájlban a hibaüzenet (`Error executing process > '...'`) és az `exit status` külön sorokban vagy több sorral lejjebb található, ezért soronkénti `grep` helyett többsoros illesztésre van szükség (pl. `perl -0777 -ne` vagy `grep -Pzo` módosítóval, ahol a `/s` kapcsolóval a pont `.` az újsor karakterre is illeszkedik).
