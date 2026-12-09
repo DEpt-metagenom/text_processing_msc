@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal Cancer",
+ "cancer_type": "Colorectal Cancer",
+ "biomarkers": ["Microsatellite Instability (MSI)", "DNA mismatch repair protein MutL homolog 1 (MLH1)"],
+ "main_finding": "Patients with MSI-high had better overall survival (OS) and disease-free survival (DFS) than those with microsatellite stability (MSS)."
+}

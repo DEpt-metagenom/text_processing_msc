@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal Cancer",
+ "cancer_type": "Colorectal Cancer",
+ "biomarkers": ["chromosome instability (CIN)", "microsatellite instability (MSI)", "CpG island methylator phenotype (CIMP)"],
+ "main_finding": "The review introduces major pathways involved in the initiation and progression of colorectal tumorgenesis, including chromosome instability, microsatellite instability, and the CpG island methylator phenotype, and discusses the latest non-invasive fecal screening test kits for the detection of CRC."
+}

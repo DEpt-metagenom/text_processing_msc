@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "Colorectal cancer",
+  "biomarkers": ["microsatellite instability"],
+  "main_finding": "The integration of targeted treatments with conventional cytotoxic drugs has expanded the treatment of metastatic disease resulting in incremental survival gains."
+}

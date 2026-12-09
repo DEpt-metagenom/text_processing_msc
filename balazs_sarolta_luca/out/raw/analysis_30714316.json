@@ -1,0 +1,12 @@
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "Colorectal cancer",
+  "biomarkers": [
+    "BRCA1",
+    "BRCA2",
+    "ATM",
+    "Mismatch repair",
+    "Homologous recombination"
+  ],
+  "main_finding": "Systematic identification of alterations in DNA repair genes could provide new therapeutic opportunities for colorectal cancer (CRC), including the use of inhibitors of poly(ADP)-ribose polymerase, ATR and CHK1 inhibitors, and DNA repair-targeting therapies such as thiopurines."
+}

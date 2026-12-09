@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "colorectal cancer",
+  "biomarkers": ["microsatellite instability"],
+  "main_finding": "An immune response to the neoantigen-rich tumor may have contributed to the spontaneous regression of the metastasis."
+}

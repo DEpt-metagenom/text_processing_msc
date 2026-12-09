@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "Colorectal cancer",
+  "biomarkers": ["TP53"],
+  "main_finding": "p53 (TP53) gene mutations are associated with worse survival for patients treated with chemotherapy, and different p53 mutations may be associated with different clinical features including prognosis and response to therapy."
+}

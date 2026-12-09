@@ -1,0 +1,12 @@
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": null,
+  "biomarkers": [
+    "Fusobacterium nucleatum",
+    "KRAS mutation",
+    "BRAF mutation",
+    "MLH1 promoter hypermethylation",
+    "CpG island hypermethylation"
+  ],
+  "main_finding": "Increasing Fusobacterium nucleatum (Fn) load during and/or after adenomacarcinoma transition might promote sessile serrated pathway (SSP) but not KRAS-driven colorectal carcinogenesis. Alternatively, Fn preferentially colonizes colorectal cancers with SSP and KRAS mutations but can expand more in colorectal cancers with SSP."
+}

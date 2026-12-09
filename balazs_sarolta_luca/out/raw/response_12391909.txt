@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal Cancer",
+  "cancer_type": "Colorectal carcinoma",
+  "biomarkers": ["APC", "p53", "microsatellite instability"],
+  "main_finding": "Emerging evidence indicates that some MSI tumors may develop from certain hyperplastic polyps via a 'serrated adenoma' (termed the 'serrated pathway')."
+}

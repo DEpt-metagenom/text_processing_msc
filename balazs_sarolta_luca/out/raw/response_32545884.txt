@@ -1,0 +1,12 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal Cancer",
+  "cancer_type": "Colorectal Cancer",
+  "biomarkers": [
+    "BRAF",
+    "KRAS",
+    "consensus molecular subtypes (CMS)",
+    "microsatellite instability (MSI)"
+  ],
+  "main_finding": "The presence of a BRAF mutation in a subgroup of colon cancer patients results in morphological, clinical, and therapeutic characteristics that differ from patients without this genetic alteration."
+}

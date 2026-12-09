@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": "colorectal cancer",
+ "biomarkers": [],
+ "main_finding": "The study discusses the appropriate adjuvant and neoadjuvant therapies for colorectal cancer, including the use of oxaliplatin-fluoropyrimidine combinations and the exclusion of VEGF- or EGFR-antibodies in adjuvant therapy."
+}

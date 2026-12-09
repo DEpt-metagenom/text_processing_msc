@@ -1,0 +1,12 @@
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "primary colorectal cancers",
+  "biomarkers": [
+    "HER2",
+    "KRAS",
+    "NRAS",
+    "BRAF",
+    "TP53"
+  ],
+  "main_finding": "HER2 amplified CRCs are mutually exclusive of MSI and harbor less frequent KRAS/NRAS/BRAF mutations but frequent TP53 mutations."
+}

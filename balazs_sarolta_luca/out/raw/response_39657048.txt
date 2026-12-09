@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": "colorectal cancer",
+ "biomarkers": ["dMMR", "MSI-H"],
+ "main_finding": "The use of immune checkpoint inhibitors in metastatic and locally advanced colorectal cancer, particularly in patients with microsatellite-unstable tumors, has shown promising results."
+}

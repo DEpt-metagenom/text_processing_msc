@@ -1,0 +1,9 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Lynch syndrome and endometrial cancer",
+  "cancer_type": "endometrial cancer",
+  "biomarkers": [
+    "mismatch-repair gene mutations"
+  ],
+  "main_finding": "The evidence is sufficient to warrant the testing of all endometrial cancers for Lynch syndrome as well."
+}

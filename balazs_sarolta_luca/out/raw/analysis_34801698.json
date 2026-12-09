@@ -1,0 +1,8 @@
+{
+  "topic": "Colon cancer",
+  "cancer_type": "colorectal cancer",
+  "biomarkers": [
+    "microsatellite instability (MSI)"
+  ],
+  "main_finding": "The presence of microsatellite instability (MSI) in resected MSI colorectal cancer (RCRC) results in a better prognosis and may benefit from adjuvant chemotherapy, with potential for immunotherapy as an alternative in the adjuvant setting."
+}

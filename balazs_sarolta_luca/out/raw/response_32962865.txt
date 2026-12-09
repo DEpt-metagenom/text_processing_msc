@@ -1,0 +1,12 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal Cancer",
+  "cancer_type": "Colorectal carcinoma (CRC)",
+  "biomarkers": [
+    "chromosomal instability",
+    "microsatellite instability",
+    "epigenetic instability",
+    "CpG island methylator phenotype"
+  ],
+  "main_finding": "Review of the four consensus molecular subtypes of CRC, their mechanisms, molecular characterization, clinical features, and prognosis."
+}

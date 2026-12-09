@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": "colorectal carcinoma",
+ "biomarkers": ["Fusobacterium nucleatum"],
+ "main_finding": "The amount of Fusobacterium nucleatum DNA in colorectal cancer tissue is associated with shorter survival, potentially serving as a prognostic biomarker."
+}

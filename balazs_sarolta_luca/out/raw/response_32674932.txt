@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": "Colorectal cancer",
+ "biomarkers": ["BRAFV600E mutation", "sporadic microsatellite instability (MSI)"],
+ "main_finding": "The BRAFV600E mutation is associated with a frequent MSI status in metastatic colorectal cancer, and immunotherapy is very effective in MSI metastatic CRC."
+}

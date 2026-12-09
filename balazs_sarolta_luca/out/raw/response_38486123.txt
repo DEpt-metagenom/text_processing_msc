@@ -1,0 +1,17 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": "colon cancer",
+ "biomarkers": [
+ "neutrophils",
+ "phagocytosis",
+ "antimicrobial response",
+ "glycolytic profile",
+ "metabolic proteins",
+ "angiogenesis",
+ "extracellular matrix",
+ "focal adhesion",
+ "complement activation"
+],
+ "main_finding": "DIA proteomics revealed new features for each colon cancer CMS subtype, providing valuable insights into potential therapeutic targets for colorectal cancer subtypes in the future."
+}

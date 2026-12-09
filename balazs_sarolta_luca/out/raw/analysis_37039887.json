@@ -1,0 +1,9 @@
+{
+  "topic": "Checkpoint inhibitors in colorectal carcinoma",
+  "cancer_type": "colorectal carcinoma",
+  "biomarkers": [
+    "high microsatellite instability (MSI-H)",
+    "deficient mismatch repair system (dMMR)"
+  ],
+  "main_finding": "Checkpoint inhibitors are the first-choice palliative treatment in patients with MSI-H/dMMR colorectal carcinoma and have replaced chemotherapy as the first option for neoadjuvant treatment of MSI-H/dMMR rectal and colon cancers."
+}

@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Muir-Torre syndrome and colorectal cancer",
+  "cancer_type": "colorectal cancer",
+  "biomarkers": [],
+  "main_finding": "Management of recurrent colorectal cancer in a patient with Muir-Torre syndrome"
+}

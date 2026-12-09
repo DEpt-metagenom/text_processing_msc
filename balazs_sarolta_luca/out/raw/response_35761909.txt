@@ -1,0 +1,10 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colon Cancer",
+  "cancer_type": "dMMR/MSI-H colon cancer",
+  "biomarkers": [
+    "dMMR",
+    "MSI-H"
+  ],
+  "main_finding": "The use of immune checkpoint inhibitors (ICI) for organ preservation in select patients with dMMR/MSI-H colon cancer who cannot undergo standard colon surgery can achieve complete remission."
+}
