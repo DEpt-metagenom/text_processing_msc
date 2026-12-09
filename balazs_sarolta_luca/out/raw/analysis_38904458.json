@@ -1,0 +1,9 @@
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "colorectal cancer",
+  "biomarkers": [
+    "microsatellite instability (MSI)",
+    "mismatch repair (MMR)"
+  ],
+  "main_finding": "The expression of MMR is related to age, tumor diameter, tumor location, and tumor differentiation, but not to gender, lymphovascular and perineural invasion, lymph node metastasis, TNM stage, or P53 expression. The consistency between IHC and PCR was 96.6%"
+}

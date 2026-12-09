@@ -1,0 +1,9 @@
+{
+  "topic": "Lynch syndrome",
+  "cancer_type": "colon cancer",
+  "biomarkers": [
+    "microsatellite instability",
+    "mutation of hMSH2 gene"
+  ],
+  "main_finding": "Lynch syndrome is associated with a higher risk of extracolonic malignancies, particularly endometrial cancer, and has specific biomolecular features such as microsatellite instability."
+}

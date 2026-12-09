@@ -1,0 +1,11 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal Cancer",
+ "cancer_type": "Colorectal Cancer",
+ "biomarkers": [
+ "microsatellite instability",
+ "immunogenic neopeptide antigens",
+ "tetranucleotide repeats"
+ ],
+ "main_finding": "Patients with MSI colorectal cancers tend to have poorly differentiated tumors with mucinous features that are located in the right colon, and are more resistant to 5-fluorouracil-based adjuvant chemotherapy but may be responsive to PD-1 immune checkpoint blockade."
+}

@@ -1,0 +1,11 @@
+--- 1. próbálkozás ---
+{
+    "topic": "Colorectal cancer",
+    "cancer_type": "colorectal cancer",
+    "biomarkers": [
+        "TGFβRII",
+        "BAX",
+        "MLH1"
+    ],
+    "main_finding": "The MSI phenotype is an extremely useful marker for population-based screening programs that aim to identify individuals and families with the hereditary cancer condition known as Lynch syndrome."
+}

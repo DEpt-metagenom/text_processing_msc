@@ -1,0 +1,9 @@
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "Colorectal cancer",
+  "biomarkers": [
+    "MLH1 gene",
+    "CpG island methylator phenotype"
+  ],
+  "main_finding": "Discovery of microsatellite instability (MSI) in colorectal tumors has increased awareness of the diversity of colorectal cancers and implications for specialized management of patients."
+}

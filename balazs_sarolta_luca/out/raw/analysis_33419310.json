@@ -1,0 +1,9 @@
+{
+  "topic": "Colorectal Cancer",
+  "cancer_type": "Colorectal Cancer",
+  "biomarkers": [
+    "microsatellite instability",
+    "microsatellite stable"
+  ],
+  "main_finding": "Discussion of main mechanisms of immunosuppression in CRC and the need for further research to improve treatment efficacy"
+}

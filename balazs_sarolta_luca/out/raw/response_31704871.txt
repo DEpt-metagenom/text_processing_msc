@@ -1,0 +1,12 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal Cancer",
+ "cancer_type": "Colorectal Carcinoma",
+ "biomarkers": [
+ "KRAS",
+ "BRAF",
+ "NRAS",
+ "Mismatch Repair Protein"
+ ],
+ "main_finding": "MSI positive CRCs in the Greek population are more often right-sided, metastasis-free, KRAS wild type, and BRAF mutated"
+}

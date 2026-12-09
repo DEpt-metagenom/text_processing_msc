@@ -1,0 +1,11 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "Colorectal adenocarcinoma",
+  "biomarkers": [
+    "BRAF gene mutations",
+    "excess CpG island methylation",
+    "microsatellite instability"
+  ],
+  "main_finding": "The identification of serrated neoplasia as a distinct pathway of colorectal carcinogenesis, which accounts for approximately 10% to 15% of sporadic colorectal adenocarcinomas, and the associated distinct histopathological, molecular, and epigenetic features of these lesions."
+}

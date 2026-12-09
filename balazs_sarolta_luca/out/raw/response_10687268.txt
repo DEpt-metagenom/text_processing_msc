@@ -1,0 +1,18 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Lynch syndrome",
+  "cancer_type": ["colon cancer", "endometrial cancer"],
+  "biomarkers": ["microsatellite instability", "hMSH2 gene"],
+  "main_finding": "Lynch syndrome tumours have better survival compared to sporadic colorectal cancer."
+}
+
+--- 1. próbálkozás hibája ---
+A(z) cancer_type mezőnek szövegnek vagy null-nak kell lennie.
+
+--- 2. próbálkozás ---
+{
+  "topic": "Lynch syndrome",
+  "cancer_type": "colon cancer",
+  "biomarkers": ["microsatellite instability", "mutation of hMSH2 gene"],
+  "main_finding": "Lynch syndrome is associated with a higher risk of extracolonic malignancies, particularly endometrial cancer, and has specific biomolecular features such as microsatellite instability."
+}

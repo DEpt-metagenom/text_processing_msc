@@ -1,0 +1,13 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal neoplasia",
+ "cancer_type": "Colorectal adenocarcinomas",
+ "biomarkers": [
+ "BRAF mutations",
+ "hypermethylation",
+ "MHL1 promoter",
+ "DNA mismatch repair",
+ "microsatellite instability (MSI)"
+ ],
+ "main_finding": "The emergence of the 'serrated pathway' in colorectal neoplasia, with key elements including age, sex, location, precursor lesions with serrations, and specific molecular alterations such as BRAF mutations, hypermethylation, and dysfunctional DNA mismatch repair leading to MSI."
+}

@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": null,
+ "biomarkers": ["microbiota", "genetic features", "microsatellite instability", "chromosomal instability", "CpG island methylator phenotype"],
+ "main_finding": "The heterogeneity of colon cancer is influenced by the interaction of gut microbiota, genetic features of cancer cells, and the immunological composition of the tumour microenvironment, which collectively affect the sensitivity to therapy, including immunotherapy."
+}

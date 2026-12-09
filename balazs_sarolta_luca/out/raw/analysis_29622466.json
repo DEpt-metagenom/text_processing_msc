@@ -1,0 +1,16 @@
+{
+  "topic": "Gastrointestinal Adenocarcinomas",
+  "cancer_type": null,
+  "biomarkers": [
+    "hypermutation",
+    "chromosomal instability",
+    "genomic doubling",
+    "CpG island methylator phenotype",
+    "mutations in POLE",
+    "mutations in MLH1",
+    "mutations in KRAS",
+    "mutations in SOX9",
+    "mutations in PCBP1"
+  ],
+  "main_finding": "Identification of distinct molecular characteristics and biomarkers in gastrointestinal tract adenocarcinomas, including hypermutated and chromosomal unstable tumors, and genome stable tumors enriched in DNA hypermethylation and specific mutations."
+}

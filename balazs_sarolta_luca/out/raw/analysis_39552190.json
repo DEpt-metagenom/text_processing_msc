@@ -1,0 +1,10 @@
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "colorectal cancer",
+  "biomarkers": [
+    "ctDNA",
+    "MRD",
+    "dMMR/MSI-H"
+  ],
+  "main_finding": "Plasma ctDNA offers a window of opportunity to gauge the efficacy of oxaliplatin-based adjuvant chemotherapy to clear microscopic disease in resected, dMMR/MSI-H stage III colon cancer."
+}

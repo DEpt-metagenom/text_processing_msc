@@ -1,0 +1,16 @@
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "Colorectal adenocarcinoma",
+  "biomarkers": [
+    "AXIN2",
+    "ETV4",
+    "RNF43",
+    "COL11A1",
+    "COMP",
+    "INHBA",
+    "SPP1",
+    "MMP3",
+    "TLR2"
+  ],
+  "main_finding": "The differential expression distribution of AXIN2, ETV4, and RNF43 among tumor and immune cells suggests more than one pathological subset in the MSI-H subgroup of early-stage colorectal adenocarcinoma in the Indian population."
+}

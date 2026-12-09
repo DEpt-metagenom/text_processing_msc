@@ -1,0 +1,10 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal Cancer",
+  "cancer_type": "Colorectal carcinoma",
+  "biomarkers": [
+    "one-step nucleic acid amplification",
+    "epigenetic inactivation of endothelin 2 and endothelin 3"
+  ],
+  "main_finding": "Molecular screening approaches in colorectal cancer using stool DNA are under investigation."
+}

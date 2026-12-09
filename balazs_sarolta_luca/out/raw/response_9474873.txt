@@ -1,0 +1,13 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Endometrial cancer",
+  "cancer_type": "Endometrial carcinoma",
+  "biomarkers": [
+    "Ki-ras codon 12 mutations",
+    "microsatellite instability",
+    "p53",
+    "c-erb B-2",
+    "allelic loss on chromosome 17q"
+  ],
+  "main_finding": "Molecular mechanisms in endometrial carcinoma are different from those in colorectal carcinomas, and uterine papillary serous carcinomas share several molecular alterations with ovarian carcinomas."
+}

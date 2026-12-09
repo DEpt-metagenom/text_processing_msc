@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": "Colorectal cancer",
+ "biomarkers": ["APC", "MYH", "mismatch repair genes"],
+ "main_finding": "Hereditary colon cancer syndromes, such as familial adenomatous polyposis and Lynch syndrome, are characterized by early onset of colorectal cancer and increased risk of other cancers like endometrium, ovary, and other organs."
+}

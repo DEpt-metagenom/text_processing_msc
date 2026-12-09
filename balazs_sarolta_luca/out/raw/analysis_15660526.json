@@ -1,0 +1,10 @@
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "Colorectal cancer",
+  "biomarkers": [
+    "MLH1",
+    "MSH2",
+    "MSH6"
+  ],
+  "main_finding": "12% of consecutive colorectal cancers have high microsatellite instability and that, of this 12%, 25% have detectable mutations of MLH1, MSH2, or MSH6."
+}

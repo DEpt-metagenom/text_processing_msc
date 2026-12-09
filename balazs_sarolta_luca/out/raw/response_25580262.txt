@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": "Colorectal cancer",
+ "biomarkers": ["KRAS", "NRAS", "MSI-H"],
+ "main_finding": "Recent efforts have focused on the molecular classification of colorectal cancer with the purpose of establishing molecularly defined subgroups."
+}

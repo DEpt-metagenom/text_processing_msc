@@ -1,0 +1,135 @@
+﻿category,value,count
+topic,Colorectal cancer,28
+topic,Colorectal Cancer,11
+topic,Gastrointestinal Adenocarcinomas,1
+topic,Hereditary colon cancer,1
+topic,Colorectal cancer and immunotherapy,1
+topic,Lynch syndrome and endometrial cancer,1
+topic,Endometrial cancer,1
+topic,Muir-Torre syndrome and colorectal cancer,1
+topic,Colon cancer,1
+topic,Checkpoint inhibitors in colorectal carcinoma,1
+topic,Colorectal neoplasia,1
+topic,Lynch syndrome,1
+topic,Colon Cancer,1
+cancer_type,Colorectal cancer,12
+cancer_type,colorectal cancer,10
+cancer_type,Colorectal Cancer,7
+cancer_type,Colorectal carcinoma,3
+cancer_type,colorectal carcinoma,2
+cancer_type,Colorectal adenocarcinoma,2
+cancer_type,colon cancer,2
+cancer_type,Colorectal carcinoma (CRC),1
+cancer_type,endometrial cancer,1
+cancer_type,Endometrial carcinoma,1
+cancer_type,Microsatellite instability-high (MSI-H) advanced colorectal cancer,1
+cancer_type,primary colorectal cancers,1
+cancer_type,Colorectal adenocarcinomas,1
+cancer_type,dMMR/MSI-H colon cancer,1
+cancer_type,Colorectal Carcinoma,1
+cancer_type,Left-sided colorectal cancer,1
+biomarker,microsatellite instability,12
+biomarker,microsatellite instability (MSI),5
+biomarker,CpG island methylator phenotype,4
+biomarker,KRAS,4
+biomarker,chromosomal instability,3
+biomarker,MSI-H,3
+biomarker,BRAF,3
+biomarker,NRAS,3
+biomarker,Fusobacterium nucleatum,2
+biomarker,dMMR,2
+biomarker,APC,2
+biomarker,MLH1,2
+biomarker,p53,2
+biomarker,TP53,2
+biomarker,MLH1 gene,1
+biomarker,MLH1 silencing,1
+biomarker,somatic mismatch-repair gene,1
+biomarker,polymerase ε (POLE) mutations,1
+biomarker,ARID1A,1
+biomarker,SOX9,1
+biomarker,FAM123B,1
+biomarker,ERBB2,1
+biomarker,IGF2,1
+biomarker,MYC-directed transcriptional activation and repression,1
+biomarker,POLE,1
+biomarker,POLD1,1
+biomarker,hypermutation,1
+biomarker,genomic doubling,1
+biomarker,mutations in POLE,1
+biomarker,mutations in MLH1,1
+biomarker,mutations in KRAS,1
+biomarker,mutations in SOX9,1
+biomarker,mutations in PCBP1,1
+biomarker,epigenetic instability,1
+biomarker,microsatellite stable,1
+biomarker,BRAF gene mutations,1
+biomarker,excess CpG island methylation,1
+biomarker,MYH,1
+biomarker,mismatch repair genes,1
+biomarker,neutrophils,1
+biomarker,phagocytosis,1
+biomarker,antimicrobial response,1
+biomarker,glycolytic profile,1
+biomarker,metabolic proteins,1
+biomarker,angiogenesis,1
+biomarker,extracellular matrix,1
+biomarker,focal adhesion,1
+biomarker,complement activation,1
+biomarker,one-step nucleic acid amplification,1
+biomarker,epigenetic inactivation of endothelin 2 and endothelin 3,1
+biomarker,Microsatellite Instability (MSI),1
+biomarker,DNA mismatch repair protein MutL homolog 1 (MLH1),1
+biomarker,DNA mismatch repair (MMR) genes,1
+biomarker,mismatch repair (MMR),1
+biomarker,BRCA1,1
+biomarker,BRCA2,1
+biomarker,ATM,1
+biomarker,Mismatch repair,1
+biomarker,Homologous recombination,1
+biomarker,microsatellite instability-high (MSI-H),1
+biomarker,tumor mutation burden,1
+biomarker,TGFβRII,1
+biomarker,BAX,1
+biomarker,AXIN2,1
+biomarker,ETV4,1
+biomarker,RNF43,1
+biomarker,COL11A1,1
+biomarker,COMP,1
+biomarker,INHBA,1
+biomarker,SPP1,1
+biomarker,MMP3,1
+biomarker,TLR2,1
+biomarker,mismatch-repair gene mutations,1
+biomarker,BRAFV600E mutation,1
+biomarker,sporadic microsatellite instability (MSI),1
+biomarker,microbiota,1
+biomarker,genetic features,1
+biomarker,Ki-ras codon 12 mutations,1
+biomarker,c-erb B-2,1
+biomarker,allelic loss on chromosome 17q,1
+biomarker,consensus molecular subtypes (CMS),1
+biomarker,ctDNA,1
+biomarker,MRD,1
+biomarker,dMMR/MSI-H,1
+biomarker,chromosome instability (CIN),1
+biomarker,CpG island methylator phenotype (CIMP),1
+biomarker,MSH2,1
+biomarker,MSH6,1
+biomarker,KRAS mutation,1
+biomarker,BRAF mutation,1
+biomarker,MLH1 promoter hypermethylation,1
+biomarker,CpG island hypermethylation,1
+biomarker,immunogenic neopeptide antigens,1
+biomarker,tetranucleotide repeats,1
+biomarker,high microsatellite instability (MSI-H),1
+biomarker,deficient mismatch repair system (dMMR),1
+biomarker,HER2,1
+biomarker,BRAF mutations,1
+biomarker,hypermethylation,1
+biomarker,MHL1 promoter,1
+biomarker,DNA mismatch repair,1
+biomarker,mutation of hMSH2 gene,1
+biomarker,Mismatch Repair Protein,1
+biomarker,BAT25,1
+biomarker,BAT26,1

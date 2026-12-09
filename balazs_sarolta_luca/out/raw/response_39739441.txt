@@ -1,0 +1,10 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal cancer",
+  "cancer_type": "Colorectal cancer",
+  "biomarkers": [
+    "POLE",
+    "POLD1"
+  ],
+  "main_finding": "Key revisions include adjustments to evidence levels for intensive treatment strategies, updates to regimens for deficient mismatch repair (dMMR)/ microsatellite instability-high (MSI-H) patients, proficient mismatch repair (pMMR)/ microsatellite stability (MSS) patients who have failed standard therapies, and rectal cancer patients with low recurrence risk."
+}

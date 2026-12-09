@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+  "topic": "Colorectal cancer and immunotherapy",
+  "cancer_type": "colorectal cancer",
+  "biomarkers": ["microsatellite instability-high (MSI-H)", "tumor mutation burden"],
+  "main_finding": "The efficacy of immune checkpoint inhibitors, particularly pembrolizumab and nivolumab, in treating MSI-H metastatic colorectal cancer patients who have failed to respond to existing standard therapies."
+}

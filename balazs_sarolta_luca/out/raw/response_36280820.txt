@@ -1,0 +1,7 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Colorectal cancer",
+ "cancer_type": "Left-sided colorectal cancer",
+ "biomarkers": ["BAT25", "BAT26"],
+ "main_finding": "Distinct histopathological features for left-sided colorectal cancer in indigenous African patients, with BAT25 and BAT26 identified as negative prognostic markers."
+}

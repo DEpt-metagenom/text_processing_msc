@@ -1,0 +1,28 @@
+--- 1. próbálkozás ---
+{
+ "topic": "Gastrointestinal Adenocarcinomas",
+ "cancer_type": ["esophagus", "stomach", "colon", "rectum"],
+ "biomarkers": ["MLH1", "POLE", "KRAS", "SOX9", "PCBP1"],
+ "main_finding": "Identification of distinct molecular characteristics and specific biomarkers in gastrointestinal adenocarcinomas, including hypermutated tumors, chromosomal instability tumors, and genome stable tumors with specific mutations and epigenetic modifications."
+}
+
+--- 1. próbálkozás hibája ---
+A(z) cancer_type mezőnek szövegnek vagy null-nak kell lennie.
+
+--- 2. próbálkozás ---
+{
+  "topic": "Gastrointestinal Adenocarcinomas",
+  "cancer_type": null,
+  "biomarkers": [
+    "hypermutation",
+    "chromosomal instability",
+    "genomic doubling",
+    "CpG island methylator phenotype",
+    "mutations in POLE",
+    "mutations in MLH1",
+    "mutations in KRAS",
+    "mutations in SOX9",
+    "mutations in PCBP1"
+  ],
+  "main_finding": "Identification of distinct molecular characteristics and biomarkers in gastrointestinal tract adenocarcinomas, including hypermutated and chromosomal unstable tumors, and genome stable tumors enriched in DNA hypermethylation and specific mutations."
+}
