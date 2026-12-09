@@ -1,0 +1,16 @@
+{
+    "mental_health_conditions": [
+        "generalized anxiety disorder",
+        "major depressive disorder"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "altered neural communication",
+        "altered immunological communication",
+        "altered humoral communication",
+        "altered microbial communication"
+    ],
+    "study_type": "Review",
+    "main_finding": "IBD is associated with neuropsychiatric disorders through the microbiota-gut-brain axis.",
+    "evidence_direction": "Association"
+}

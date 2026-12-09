@@ -1,0 +1,19 @@
+{
+    "mental_health_conditions": [
+        "major depressive disorder (MDD)",
+        "schizophrenia (SCZ)",
+        "bipolar disorder (BD)",
+        "autism spectrum disorder (ASD)",
+        "attention-deficit hyperactivity disorder (ADHD)"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "neurotransmitters",
+        "endocrine system",
+        "immunological mechanisms",
+        "bacterial metabolites"
+    ],
+    "study_type": "Review",
+    "main_finding": "The gut microbiota may be associated with the development of psychiatric disorders such as major depressive disorder, schizophrenia, bipolar disorder, autism spectrum disorder, and attention-deficit hyperactivity disorder through bidirectional communication involving neurotransmitters, endocrine system, immunological mechanisms, or bacterial metabolites.",
+    "evidence_direction": "Association"
+}

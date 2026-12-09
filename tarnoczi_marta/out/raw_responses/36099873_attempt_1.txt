@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "The microbiota-gut-brain axis contributes to the regulation of sleep behavior both directly and indirectly and may play a critical role in the etiology and pathogenesis of sleep disorders.",
+    "evidence_direction": "Association"
+}

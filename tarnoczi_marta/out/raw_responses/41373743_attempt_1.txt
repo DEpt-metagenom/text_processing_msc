@@ -1,0 +1,14 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "chronic low-grade inflammation",
+        "HPA axis dysregulation",
+        "metabolic and neurotrophic signaling deficits",
+        "lipid-derived neurotoxicity and mitochondrial stress",
+        "gut-brain axis perturbations"
+    ],
+    "study_type": "Review",
+    "main_finding": "A bidirectional relationship between obesity and major depressive disorder mediated by convergent inflammatory, neuroendocrine, metabolic, genetic, and gut-brain mechanisms.",
+    "evidence_direction": "Association"
+}

@@ -1,0 +1,17 @@
+{
+    "mental_health_conditions": [
+        "depression",
+        "anxiety",
+        "schizophrenia",
+        "autism spectrum disorders"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "neural development",
+        "modulate neurotransmission",
+        "affect behavior"
+    ],
+    "study_type": "Review",
+    "main_finding": "The gut microbiota play a crucial role in the bidirectional communication between the gut and the brain, shaping neural development, modulating neurotransmission, and affecting behavior, thereby contributing to the pathogenesis and/or progression of neuropsychiatric and neurological conditions.",
+    "evidence_direction": "Association"
+}

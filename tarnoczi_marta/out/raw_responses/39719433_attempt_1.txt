@@ -1,0 +1,24 @@
+{
+    "mental_health_conditions": [
+        "major depressive disorder"
+    ],
+    "microorganisms": [
+        "Lachnospiraceae",
+        "Blautia_massiliensis",
+        "Anaerostipes_hadrus",
+        "Dorea_formicigenerans",
+        "Fusicatenibacter_saccharivorans",
+        "Ruminococcaceae",
+        "Ruminococcus_bromii",
+        "Flavonifractor_plautii",
+        "Ruthenibacterium_lactatiformans",
+        "Escherichia_coli"
+    ],
+    "biological_mechanisms": [
+        "bile acid metabolism",
+        "enzyme activities involved in the bile acid metabolic pathway"
+    ],
+    "study_type": "Case-control study",
+    "main_finding": "Gut microbiota dysbiosis, particularly changes in bile acid metabolism, contributes to cognitive impairment in major depressive disorder.",
+    "evidence_direction": "Association"
+}

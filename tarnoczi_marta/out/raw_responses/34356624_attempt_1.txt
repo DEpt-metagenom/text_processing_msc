@@ -1,0 +1,12 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "inhibition of inflammation",
+        "decrease in corticosterone level",
+        "changes in neurometabolite levels"
+    ],
+    "study_type": "Review",
+    "main_finding": "Pro-, pre- and postbiotics may mitigate depression symptoms by modulating the brain-gut-microbiome axis through inhibition of inflammation, changes in neurometabolite levels, and alterations in corticosterone levels.",
+    "evidence_direction": "Association"
+}

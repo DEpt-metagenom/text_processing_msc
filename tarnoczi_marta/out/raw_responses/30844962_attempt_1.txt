@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "The influence of stress on gut microbiota and gut microbiota on stress modulation is clear for different stressors.",
+    "evidence_direction": "Association"
+}

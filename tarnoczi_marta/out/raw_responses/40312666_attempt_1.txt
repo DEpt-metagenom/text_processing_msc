@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "The systematic review found that depression and anxiety might be characterized by an enrichment of pro-inflammatory bacteria and the depletion of anti-inflammatory SCFAs-producing bacteria.",
+    "evidence_direction": "Association"
+}

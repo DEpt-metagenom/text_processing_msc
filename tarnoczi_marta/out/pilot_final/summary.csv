@@ -1,0 +1,26 @@
+category,term,count
+mental_health_conditions,depressive disorders,1
+mental_health_conditions,anxiety disorders,1
+mental_health_conditions,major depressive disorder (mdd),1
+mental_health_conditions,autism spectrum disorder (asd),1
+mental_health_conditions,schizophrenia (scz),1
+mental_health_conditions,attention-deficit hyperactivity disorder (adhd),1
+mental_health_conditions,bipolar disorder (bd),1
+mental_health_conditions,schizophrenia,1
+mental_health_conditions,anxiety,1
+mental_health_conditions,depression,1
+mental_health_conditions,autism spectrum disorders,1
+microorganisms,bifidobacterium,1
+microorganisms,lactobacillus,1
+biological_mechanisms,biological sex,1
+biological_mechanisms,vagal nerve,1
+biological_mechanisms,ancient endogenous retroviral dna,1
+biological_mechanisms,bacterial metabolites,1
+biological_mechanisms,neurotransmitters,1
+biological_mechanisms,endocrine system,1
+biological_mechanisms,immunological mechanisms,1
+biological_mechanisms,modulate neurotransmission,1
+biological_mechanisms,neural development,1
+biological_mechanisms,affect behavior,1
+study_type,review,5
+evidence_direction,association,5

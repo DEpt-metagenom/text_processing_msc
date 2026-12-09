@@ -1,0 +1,20 @@
+{
+    "mental_health_conditions": [
+        "autism spectrum disorder",
+        "Alzheimer's disease",
+        "Parkinson's disease",
+        "depression",
+        "anxiety"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "gut microbiota",
+        "immune responses",
+        "central nervous system",
+        "gut-brain communication pathways",
+        "vagus nerve"
+    ],
+    "study_type": "Review",
+    "main_finding": "Microbiota-driven modulation of gut and brain barriers, immune signaling, and neuronal pathways contributes to health and disease.",
+    "evidence_direction": "Association"
+}

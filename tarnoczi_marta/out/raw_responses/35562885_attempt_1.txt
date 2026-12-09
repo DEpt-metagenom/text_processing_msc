@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Systematic Review",
+    "main_finding": "The gut microbiome profiles of patients with major depressive disorder differ significantly from healthy controls, and probiotic and synbiotic treatments show a modest benefit in reducing depressive symptoms over four to nine weeks.",
+    "evidence_direction": "Association"
+}

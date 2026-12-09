@@ -1,0 +1,24 @@
+{
+    "mental_health_conditions": [
+        "depression",
+        "anxiety"
+    ],
+    "microorganisms": [
+        "Lactobacillales",
+        "Sellimonas",
+        "Streptococcus",
+        "Enterococcus",
+        "Prevotella_9",
+        "Lachnospira"
+    ],
+    "biological_mechanisms": [
+        "imbalance of gut microbiota",
+        "disturbed metabolism",
+        "probiotic bacteria",
+        "prophylactic effect of candidate metabolites",
+        "reduction in inflammatory cytokine levels"
+    ],
+    "study_type": "Prospective observational study",
+    "main_finding": "Identification of a comprehensive multi-omics network related to depression and anxiety in active UC",
+    "evidence_direction": "Association"
+}

@@ -1,0 +1,80 @@
+[
+    {
+        "mental_health_conditions": [
+            "anxiety",
+            "depressive disorders"
+        ],
+        "microorganisms": [
+            "Lactobacillus",
+            "Bifidobacterium",
+            "microbiome",
+            "metabolites",
+            "hormones"
+        ],
+        "biological_mechanisms": [
+            "vagal nerve",
+            "biological sex"
+        ],
+        "study_type": "Review",
+        "main_finding": "Gut microbiome, metabolites, hormones, and biological sex influence mental health disorders.",
+        "evidence_direction": "Association",
+        "doc_id": "39273008"
+    },
+    {
+        "mental_health_conditions": [
+            "major depressive disorder (MDD)",
+            "schizophrenia (SCZ)",
+            "bipolar disorder (BD)",
+            "autism spectrum disorder (ASD)",
+            "attention-deficit hyperactivity disorder (ADHD)"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "neurotransmitters",
+            "endocrine system",
+            "immunological mechanisms",
+            "bacterial metabolites"
+        ],
+        "study_type": "Review",
+        "main_finding": "The microbiota-gut-brain axis is involved in the development of psychiatric disorders.",
+        "evidence_direction": "Association",
+        "doc_id": "36232548"
+    },
+    {
+        "mental_health_conditions": [
+            "Major depressive disorder"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Dysbiosis is associated with the pathogenesis of depression and offers therapeutic potential.",
+        "evidence_direction": "Association",
+        "doc_id": "36963238"
+    },
+    {
+        "mental_health_conditions": [
+            "depression",
+            "anxiety",
+            "schizophrenia",
+            "autism spectrum disorders",
+            "Parkinson's disease",
+            "migraine",
+            "epilepsy"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Microbiota-gut-brain axis contributes to the pathogenesis and/or progression of neuropsychiatric and neurological disorders.",
+        "evidence_direction": "Association",
+        "doc_id": "34450312"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Unknown",
+        "main_finding": "Stress is a primary factor and potentiator of symptom severity in common mental health and digestive diseases.",
+        "evidence_direction": "Association",
+        "doc_id": "39824687"
+    }
+]

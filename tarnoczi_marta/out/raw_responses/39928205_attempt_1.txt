@@ -1,0 +1,12 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "HPA axis",
+        "SCFAs",
+        "tryptophan metabolism"
+    ],
+    "study_type": "Review",
+    "main_finding": "Dietary components, including probiotics, prebiotics, and psychobiotics, can restore microbial balance and enhance mood regulation, potentially mitigating depression and improving mental health.",
+    "evidence_direction": "Association"
+}

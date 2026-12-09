@@ -1,0 +1,17 @@
+{
+    "mental_health_conditions": [
+        "psychiatric and neurodevelopmental disorders"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "dysbiosis",
+        "microbial metabolites",
+        "neurotransmission",
+        "immune signaling",
+        "hormonal regulation",
+        "vagal communication"
+    ],
+    "study_type": "Review",
+    "main_finding": "Stress is a primary factor and a potentiator of symptom severity in common mental health and digestive diseases.",
+    "evidence_direction": "Association"
+}

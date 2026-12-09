@@ -1,0 +1,452 @@
+[
+    {
+        "mental_health_conditions": [
+            "anxiety disorders",
+            "depressive disorders"
+        ],
+        "microorganisms": [
+            "Lactobacillus",
+            "Bifidobacterium"
+        ],
+        "biological_mechanisms": [
+            "vagal nerve",
+            "biological sex",
+            "Ancient endogenous retroviral DNA"
+        ],
+        "study_type": "Review",
+        "main_finding": "The gut microbiome, metabolites, hormones, and biological sex influence various mental health disorders, including anxiety and depressive disorders, and probiotics containing Lactobacillus and Bifidobacterium species have shown potential in improving mental health symptoms.",
+        "evidence_direction": "Association",
+        "doc_id": "39273008"
+    },
+    {
+        "mental_health_conditions": [
+            "major depressive disorder (MDD)",
+            "schizophrenia (SCZ)",
+            "bipolar disorder (BD)",
+            "autism spectrum disorder (ASD)",
+            "attention-deficit hyperactivity disorder (ADHD)"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "neurotransmitters",
+            "endocrine system",
+            "immunological mechanisms",
+            "bacterial metabolites"
+        ],
+        "study_type": "Review",
+        "main_finding": "The gut microbiota may be associated with the development of psychiatric disorders such as major depressive disorder, schizophrenia, bipolar disorder, autism spectrum disorder, and attention-deficit hyperactivity disorder through bidirectional communication involving neurotransmitters, endocrine system, immunological mechanisms, or bacterial metabolites.",
+        "evidence_direction": "Association",
+        "doc_id": "36232548"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Dysbiosis in the gut microbiota is associated with the onset and progression of depression and may serve as a therapeutic target.",
+        "evidence_direction": "Association",
+        "doc_id": "36963238"
+    },
+    {
+        "mental_health_conditions": [
+            "depression",
+            "anxiety",
+            "schizophrenia",
+            "autism spectrum disorders"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "neural development",
+            "modulate neurotransmission",
+            "affect behavior"
+        ],
+        "study_type": "Review",
+        "main_finding": "The gut microbiota play a crucial role in the bidirectional communication between the gut and the brain, shaping neural development, modulating neurotransmission, and affecting behavior, thereby contributing to the pathogenesis and/or progression of neuropsychiatric and neurological conditions.",
+        "evidence_direction": "Association",
+        "doc_id": "34450312"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Stress is a primary factor and potentiator of symptom severity in common mental health and digestive diseases, with a focus on human studies.",
+        "evidence_direction": "Association",
+        "doc_id": "39824687"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "The microbiota-gut-brain axis contributes to the regulation of sleep behavior both directly and indirectly and may play a critical role in the etiology and pathogenesis of sleep disorders.",
+        "evidence_direction": "Association",
+        "doc_id": "36099873"
+    },
+    {
+        "mental_health_conditions": [
+            "major depression disorder (MDD)",
+            "anxiety",
+            "addiction"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "modulates intestinal neurotransmitter metabolism",
+            "modulates gut-to-brain signaling"
+        ],
+        "study_type": "Review",
+        "main_finding": "The gut microbiota modulates neurotransmitter metabolism and gut-to-brain signaling, potentially contributing to neuropsychiatric diseases.",
+        "evidence_direction": "Association",
+        "doc_id": "39106786"
+    },
+    {
+        "mental_health_conditions": [
+            "Alzheimer",
+            "Parkinson",
+            "Major depressive disorder",
+            "Anxiety disorder"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "microbial dysbiosis",
+            "leaky gut",
+            "vascular gut-brain axis"
+        ],
+        "study_type": "Review",
+        "main_finding": "The firm association between microbial dysbiosis and impairment of the vascular gut-brain axis will be summarized in the context of protection, amelioration or boosting of Alzheimer, Parkinson, Major depressive and Anxiety disorders.",
+        "evidence_direction": "Association",
+        "doc_id": "37422929"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "The systematic review found that depression and anxiety might be characterized by an enrichment of pro-inflammatory bacteria and the depletion of anti-inflammatory SCFAs-producing bacteria.",
+        "evidence_direction": "Association",
+        "doc_id": "40312666"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Natural products can modulate the Microbiota-Gut-Brain (MGB) axis to exert antidepressant effects in Major Depressive Disorder (MDD).",
+        "evidence_direction": "Association",
+        "doc_id": "39260135"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "The influence of stress on gut microbiota and gut microbiota on stress modulation is clear for different stressors.",
+        "evidence_direction": "Association",
+        "doc_id": "30844962"
+    },
+    {
+        "mental_health_conditions": [
+            "autism spectrum disorder",
+            "Alzheimer's disease",
+            "Parkinson's disease",
+            "depression",
+            "anxiety"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "gut microbiota",
+            "immune responses",
+            "central nervous system",
+            "gut-brain communication pathways",
+            "vagus nerve"
+        ],
+        "study_type": "Review",
+        "main_finding": "Microbiota-driven modulation of gut and brain barriers, immune signaling, and neuronal pathways contributes to health and disease.",
+        "evidence_direction": "Association",
+        "doc_id": "40804450"
+    },
+    {
+        "mental_health_conditions": [
+            "depression",
+            "autism",
+            "schizophrenia",
+            "bipolar disorder",
+            "Parkinson's disease",
+            "Alzheimer's disease",
+            "dementia",
+            "multiple sclerosis",
+            "anxiety",
+            "autism spectrum disorders"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "neurotransmitter imbalances",
+            "oxidative stress",
+            "neuroinflammation",
+            "metabolites produced by microorganisms"
+        ],
+        "study_type": "Review",
+        "main_finding": "The microbiota-gut-brain axis (MGBA) is a key regulator of neurological and neuropsychiatric disorders, with gut microbiota dysbiosis contributing to the development of these diseases through immunological regulation, neuroinflammation, and neurotransmitter metabolism changes.",
+        "evidence_direction": "Association",
+        "doc_id": "40908772"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Systematic Review",
+        "main_finding": "The gut microbiome profiles of patients with major depressive disorder differ significantly from healthy controls, and probiotic and synbiotic treatments show a modest benefit in reducing depressive symptoms over four to nine weeks.",
+        "evidence_direction": "Association",
+        "doc_id": "35562885"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [
+            "Lactobacillus",
+            "Parabacteroides",
+            "Bifidobacterium",
+            "Ruminococcus"
+        ],
+        "biological_mechanisms": [
+            "Impaired intestinal permeability",
+            "Blood-brain barrier leakiness",
+            "Inflammatory responses",
+            "Neuroprotective effects",
+            "Gut microbiota composition"
+        ],
+        "study_type": "Unknown",
+        "main_finding": "LBRD and verbascoside improve depression-like behaviours and synaptic damage by reversing gut microbiota disturbance and inhibiting inflammatory responses as the result of impaired intestinal permeability or blood-brain barrier leakiness.",
+        "evidence_direction": "Association",
+        "doc_id": "38696921"
+    },
+    {
+        "mental_health_conditions": [
+            "post-stroke depression (PSD)"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "bacterial translocation",
+            "immune regulation",
+            "production of gut bacterial metabolites"
+        ],
+        "study_type": "Review",
+        "main_finding": "The gut microbiota may play a role in post-stroke complications, including post-stroke depression, through mechanisms such as bacterial translocation, immune regulation, and production of gut bacterial metabolites.",
+        "evidence_direction": "Association",
+        "doc_id": "38644963"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "The microbiota-gut-brain axis (MGBA) is a critical determinant in depression pathogenesis, influencing mental health through gut microbiota alterations and their impacts on neuroendocrine, neuroimmune, and metabolic pathways.",
+        "evidence_direction": "Association",
+        "doc_id": "41080562"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "The incidence of depression is closely linked to the gut microbiota and the transformation of the gut microbiota system structure has both positive and negative regulatory effects on the development of depression.",
+        "evidence_direction": "Association",
+        "doc_id": "35631224"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "HPA axis",
+            "SCFAs",
+            "tryptophan metabolism"
+        ],
+        "study_type": "Review",
+        "main_finding": "Dietary components, including probiotics, prebiotics, and psychobiotics, can restore microbial balance and enhance mood regulation, potentially mitigating depression and improving mental health.",
+        "evidence_direction": "Association",
+        "doc_id": "39928205"
+    },
+    {
+        "mental_health_conditions": [
+            "anxiety",
+            "depression"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "gut microbial composition and activity"
+        ],
+        "study_type": "Review",
+        "main_finding": "Dietary modifications can improve mental health outcomes by altering gut microbial composition and activity, though the efficacy of supplements and probiotics is conflicting.",
+        "evidence_direction": "Association",
+        "doc_id": "41026445"
+    },
+    {
+        "mental_health_conditions": [
+            "depressive disorder"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "hypothalamic-pituitary-adrenal (HPA) axis",
+            "secretion of neurotransmitters",
+            "gut peptides",
+            "activation of the immune system"
+        ],
+        "study_type": "Review",
+        "main_finding": "The interaction between gut microbiota and depressive disorder may occur through dysbiosis and changes in the composition of gut microbiota, with potential mechanisms including the HPA axis, neurotransmitters, gut peptides, and immune system activation.",
+        "evidence_direction": "Association",
+        "doc_id": "35565888"
+    },
+    {
+        "mental_health_conditions": [
+            "depression",
+            "anxiety"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "gut dysbiosis",
+            "neuroimmune interactions",
+            "inflammatory cytokines",
+            "neurotransmitters"
+        ],
+        "study_type": "Review",
+        "main_finding": "Shared pathophysiological mechanisms between inflammatory bowel disease (IBD) and depression/anxiety, with gut dysbiosis and neuroimmune interactions mediated by inflammatory cytokines and neurotransmitters playing key roles.",
+        "evidence_direction": "Association",
+        "doc_id": "41280932"
+    },
+    {
+        "mental_health_conditions": [
+            "depression",
+            "anxiety",
+            "autism",
+            "attention deficit hyperactivity disorder",
+            "Alzheimer's disease",
+            "Parkinson's disease",
+            "schizophrenia",
+            "Huntington's disease",
+            "anorexia nervosa",
+            "multiple sclerosis"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "neuronal",
+            "immune",
+            "metabolic"
+        ],
+        "study_type": "Review",
+        "main_finding": "Psychobiotics have therapeutic potential in treating several neuropsychological disorders via the gut-brain axis, involving neuronal, immune, and metabolic pathways.",
+        "evidence_direction": "Association",
+        "doc_id": "38914414"
+    },
+    {
+        "mental_health_conditions": [
+            "depression",
+            "anxiety"
+        ],
+        "microorganisms": [
+            "Lactobacillales",
+            "Sellimonas",
+            "Streptococcus",
+            "Enterococcus",
+            "Prevotella_9",
+            "Lachnospira"
+        ],
+        "biological_mechanisms": [
+            "imbalance of gut microbiota",
+            "disturbed metabolism",
+            "probiotic bacteria",
+            "prophylactic effect of candidate metabolites",
+            "reduction in inflammatory cytokine levels"
+        ],
+        "study_type": "Prospective observational study",
+        "main_finding": "Identification of a comprehensive multi-omics network related to depression and anxiety in active UC",
+        "evidence_direction": "Association",
+        "doc_id": "34806521"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "chronic low-grade inflammation",
+            "HPA axis dysregulation",
+            "metabolic and neurotrophic signaling deficits",
+            "lipid-derived neurotoxicity and mitochondrial stress",
+            "gut-brain axis perturbations"
+        ],
+        "study_type": "Review",
+        "main_finding": "A bidirectional relationship between obesity and major depressive disorder mediated by convergent inflammatory, neuroendocrine, metabolic, genetic, and gut-brain mechanisms.",
+        "evidence_direction": "Association",
+        "doc_id": "41373743"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Dysbiosis is linked to altered stress responses, anxiety, and depressive behaviors, highlighting the therapeutic potential of microbiota modulation.",
+        "evidence_direction": "Association",
+        "doc_id": "40482955"
+    },
+    {
+        "mental_health_conditions": [
+            "major depressive disorder"
+        ],
+        "microorganisms": [
+            "Lachnospiraceae",
+            "Blautia_massiliensis",
+            "Anaerostipes_hadrus",
+            "Dorea_formicigenerans",
+            "Fusicatenibacter_saccharivorans",
+            "Ruminococcaceae",
+            "Ruminococcus_bromii",
+            "Flavonifractor_plautii",
+            "Ruthenibacterium_lactatiformans",
+            "Escherichia_coli"
+        ],
+        "biological_mechanisms": [
+            "bile acid metabolism",
+            "enzyme activities involved in the bile acid metabolic pathway"
+        ],
+        "study_type": "Case-control study",
+        "main_finding": "Gut microbiota dysbiosis, particularly changes in bile acid metabolism, contributes to cognitive impairment in major depressive disorder.",
+        "evidence_direction": "Association",
+        "doc_id": "39719433"
+    },
+    {
+        "mental_health_conditions": [
+            "generalized anxiety disorder",
+            "major depressive disorder"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "altered neural communication",
+            "altered immunological communication",
+            "altered humoral communication",
+            "altered microbial communication"
+        ],
+        "study_type": "Review",
+        "main_finding": "IBD is associated with neuropsychiatric disorders through the microbiota-gut-brain axis.",
+        "evidence_direction": "Association",
+        "doc_id": "40023320"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Recent advances highlight the importance of gut microbiota in influencing mental health through a complex, bidirectional communication network linking the central nervous system and the gastrointestinal tract.",
+        "evidence_direction": "Association",
+        "doc_id": "40077713"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "inhibition of inflammation",
+            "decrease in corticosterone level",
+            "changes in neurometabolite levels"
+        ],
+        "study_type": "Review",
+        "main_finding": "Pro-, pre- and postbiotics may mitigate depression symptoms by modulating the brain-gut-microbiome axis through inhibition of inflammation, changes in neurometabolite levels, and alterations in corticosterone levels.",
+        "evidence_direction": "Association",
+        "doc_id": "34356624"
+    }
+]

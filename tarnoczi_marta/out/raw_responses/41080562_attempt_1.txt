@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "The microbiota-gut-brain axis (MGBA) is a critical determinant in depression pathogenesis, influencing mental health through gut microbiota alterations and their impacts on neuroendocrine, neuroimmune, and metabolic pathways.",
+    "evidence_direction": "Association"
+}

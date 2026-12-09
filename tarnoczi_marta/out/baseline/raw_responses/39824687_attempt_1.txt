@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Unknown",
+    "main_finding": "Stress is a primary factor and potentiator of symptom severity in common mental health and digestive diseases.",
+    "evidence_direction": "Association"
+}
