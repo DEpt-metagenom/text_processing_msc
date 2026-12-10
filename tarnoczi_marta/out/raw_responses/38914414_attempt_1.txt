@@ -1,0 +1,23 @@
+{
+    "mental_health_conditions": [
+        "depression",
+        "anxiety",
+        "autism",
+        "attention deficit hyperactivity disorder",
+        "Alzheimer's disease",
+        "Parkinson's disease",
+        "schizophrenia",
+        "Huntington's disease",
+        "anorexia nervosa",
+        "multiple sclerosis"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "neuronal",
+        "immune",
+        "metabolic"
+    ],
+    "study_type": "Review",
+    "main_finding": "Psychobiotics have therapeutic potential in treating several neuropsychological disorders via the gut-brain axis, involving neuronal, immune, and metabolic pathways.",
+    "evidence_direction": "Association"
+}

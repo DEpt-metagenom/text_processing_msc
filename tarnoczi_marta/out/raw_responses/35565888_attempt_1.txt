@@ -1,0 +1,15 @@
+{
+    "mental_health_conditions": [
+        "depressive disorder"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "hypothalamic-pituitary-adrenal (HPA) axis",
+        "secretion of neurotransmitters",
+        "gut peptides",
+        "activation of the immune system"
+    ],
+    "study_type": "Review",
+    "main_finding": "The interaction between gut microbiota and depressive disorder may occur through dysbiosis and changes in the composition of gut microbiota, with potential mechanisms including the HPA axis, neurotransmitters, gut peptides, and immune system activation.",
+    "evidence_direction": "Association"
+}

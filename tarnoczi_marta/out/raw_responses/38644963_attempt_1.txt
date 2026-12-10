@@ -1,0 +1,14 @@
+{
+    "mental_health_conditions": [
+        "post-stroke depression (PSD)"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "bacterial translocation",
+        "immune regulation",
+        "production of gut bacterial metabolites"
+    ],
+    "study_type": "Review",
+    "main_finding": "The gut microbiota may play a role in post-stroke complications, including post-stroke depression, through mechanisms such as bacterial translocation, immune regulation, and production of gut bacterial metabolites.",
+    "evidence_direction": "Association"
+}

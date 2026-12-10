@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "The incidence of depression is closely linked to the gut microbiota and the transformation of the gut microbiota system structure has both positive and negative regulatory effects on the development of depression.",
+    "evidence_direction": "Association"
+}

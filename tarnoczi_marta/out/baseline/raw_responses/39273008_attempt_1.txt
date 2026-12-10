@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": ["anxiety", "depressive disorders"],
+    "microorganisms": ["Lactobacillus", "Bifidobacterium", "microbiome", "metabolites", "hormones"],
+    "biological_mechanisms": ["vagal nerve", "biological sex"],
+    "study_type": "Review",
+    "main_finding": "Gut microbiome, metabolites, hormones, and biological sex influence mental health disorders.",
+    "evidence_direction": "Association"
+}

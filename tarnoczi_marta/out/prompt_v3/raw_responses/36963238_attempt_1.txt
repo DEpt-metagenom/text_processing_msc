@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "Dysbiosis in the gut microbiota is associated with the onset and progression of depression and may serve as a therapeutic target.",
+    "evidence_direction": "Association"
+}

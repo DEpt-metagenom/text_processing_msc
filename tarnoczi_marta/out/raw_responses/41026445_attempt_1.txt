@@ -1,0 +1,13 @@
+{
+    "mental_health_conditions": [
+        "anxiety",
+        "depression"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "gut microbial composition and activity"
+    ],
+    "study_type": "Review",
+    "main_finding": "Dietary modifications can improve mental health outcomes by altering gut microbial composition and activity, though the efficacy of supplements and probiotics is conflicting.",
+    "evidence_direction": "Association"
+}

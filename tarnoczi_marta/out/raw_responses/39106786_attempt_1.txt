@@ -1,0 +1,15 @@
+{
+    "mental_health_conditions": [
+        "major depression disorder (MDD)",
+        "anxiety",
+        "addiction"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "modulates intestinal neurotransmitter metabolism",
+        "modulates gut-to-brain signaling"
+    ],
+    "study_type": "Review",
+    "main_finding": "The gut microbiota modulates neurotransmitter metabolism and gut-to-brain signaling, potentially contributing to neuropsychiatric diseases.",
+    "evidence_direction": "Association"
+}

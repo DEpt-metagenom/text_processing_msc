@@ -1,0 +1,3 @@
+biopython
+beautifulsoup4
+ollama

@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "Recent advances highlight the importance of gut microbiota in influencing mental health through a complex, bidirectional communication network linking the central nervous system and the gastrointestinal tract.",
+    "evidence_direction": "Association"
+}

@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "Dysbiosis is linked to altered stress responses, anxiety, and depressive behaviors, highlighting the therapeutic potential of microbiota modulation.",
+    "evidence_direction": "Association"
+}

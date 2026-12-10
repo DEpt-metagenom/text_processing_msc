@@ -1,0 +1,18 @@
+{
+    "mental_health_conditions": [
+        "anxiety disorders",
+        "depressive disorders"
+    ],
+    "microorganisms": [
+        "Lactobacillus",
+        "Bifidobacterium"
+    ],
+    "biological_mechanisms": [
+        "vagal nerve",
+        "biological sex",
+        "Ancient endogenous retroviral DNA"
+    ],
+    "study_type": "Review",
+    "main_finding": "The gut microbiome, metabolites, hormones, and biological sex influence various mental health disorders, including anxiety and depressive disorders, with probiotics containing Lactobacillus and Bifidobacterium species showing potential for improving mental health symptoms.",
+    "evidence_direction": "Association"
+}

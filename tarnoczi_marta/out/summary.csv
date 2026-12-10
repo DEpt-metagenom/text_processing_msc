@@ -1,0 +1,122 @@
+category,term,count
+mental_health_conditions,anxiety,8
+mental_health_conditions,depression,7
+mental_health_conditions,schizophrenia,3
+mental_health_conditions,major depressive disorder,3
+mental_health_conditions,alzheimer's disease,3
+mental_health_conditions,parkinson's disease,3
+mental_health_conditions,autism spectrum disorders,2
+mental_health_conditions,multiple sclerosis,2
+mental_health_conditions,autism,2
+mental_health_conditions,anxiety disorders,1
+mental_health_conditions,depressive disorders,1
+mental_health_conditions,bipolar disorder (bd),1
+mental_health_conditions,major depressive disorder (mdd),1
+mental_health_conditions,attention-deficit hyperactivity disorder (adhd),1
+mental_health_conditions,schizophrenia (scz),1
+mental_health_conditions,autism spectrum disorder (asd),1
+mental_health_conditions,major depression disorder (mdd),1
+mental_health_conditions,addiction,1
+mental_health_conditions,alzheimer,1
+mental_health_conditions,parkinson,1
+mental_health_conditions,anxiety disorder,1
+mental_health_conditions,autism spectrum disorder,1
+mental_health_conditions,bipolar disorder,1
+mental_health_conditions,dementia,1
+mental_health_conditions,post-stroke depression (psd),1
+mental_health_conditions,depressive disorder,1
+mental_health_conditions,attention deficit hyperactivity disorder,1
+mental_health_conditions,anorexia nervosa,1
+mental_health_conditions,huntington's disease,1
+mental_health_conditions,generalized anxiety disorder,1
+microorganisms,bifidobacterium,2
+microorganisms,lactobacillus,2
+microorganisms,ruminococcus,1
+microorganisms,parabacteroides,1
+microorganisms,enterococcus,1
+microorganisms,sellimonas,1
+microorganisms,lachnospira,1
+microorganisms,prevotella_9,1
+microorganisms,streptococcus,1
+microorganisms,lactobacillales,1
+microorganisms,dorea_formicigenerans,1
+microorganisms,anaerostipes_hadrus,1
+microorganisms,flavonifractor_plautii,1
+microorganisms,blautia_massiliensis,1
+microorganisms,lachnospiraceae,1
+microorganisms,ruminococcus_bromii,1
+microorganisms,ruthenibacterium_lactatiformans,1
+microorganisms,escherichia_coli,1
+microorganisms,fusicatenibacter_saccharivorans,1
+microorganisms,ruminococcaceae,1
+biological_mechanisms,neurotransmitters,2
+biological_mechanisms,vagal nerve,1
+biological_mechanisms,ancient endogenous retroviral dna,1
+biological_mechanisms,biological sex,1
+biological_mechanisms,endocrine system,1
+biological_mechanisms,immunological mechanisms,1
+biological_mechanisms,bacterial metabolites,1
+biological_mechanisms,affect behavior,1
+biological_mechanisms,modulate neurotransmission,1
+biological_mechanisms,neural development,1
+biological_mechanisms,modulates intestinal neurotransmitter metabolism,1
+biological_mechanisms,modulates gut-to-brain signaling,1
+biological_mechanisms,microbial dysbiosis,1
+biological_mechanisms,vascular gut-brain axis,1
+biological_mechanisms,leaky gut,1
+biological_mechanisms,central nervous system,1
+biological_mechanisms,gut-brain communication pathways,1
+biological_mechanisms,gut microbiota,1
+biological_mechanisms,vagus nerve,1
+biological_mechanisms,immune responses,1
+biological_mechanisms,oxidative stress,1
+biological_mechanisms,neuroinflammation,1
+biological_mechanisms,neurotransmitter imbalances,1
+biological_mechanisms,metabolites produced by microorganisms,1
+biological_mechanisms,neuroprotective effects,1
+biological_mechanisms,impaired intestinal permeability,1
+biological_mechanisms,inflammatory responses,1
+biological_mechanisms,gut microbiota composition,1
+biological_mechanisms,blood-brain barrier leakiness,1
+biological_mechanisms,bacterial translocation,1
+biological_mechanisms,production of gut bacterial metabolites,1
+biological_mechanisms,immune regulation,1
+biological_mechanisms,hpa axis,1
+biological_mechanisms,scfas,1
+biological_mechanisms,tryptophan metabolism,1
+biological_mechanisms,gut microbial composition and activity,1
+biological_mechanisms,activation of the immune system,1
+biological_mechanisms,hypothalamic-pituitary-adrenal (hpa) axis,1
+biological_mechanisms,secretion of neurotransmitters,1
+biological_mechanisms,gut peptides,1
+biological_mechanisms,neuroimmune interactions,1
+biological_mechanisms,inflammatory cytokines,1
+biological_mechanisms,gut dysbiosis,1
+biological_mechanisms,neuronal,1
+biological_mechanisms,immune,1
+biological_mechanisms,metabolic,1
+biological_mechanisms,imbalance of gut microbiota,1
+biological_mechanisms,prophylactic effect of candidate metabolites,1
+biological_mechanisms,probiotic bacteria,1
+biological_mechanisms,disturbed metabolism,1
+biological_mechanisms,reduction in inflammatory cytokine levels,1
+biological_mechanisms,metabolic and neurotrophic signaling deficits,1
+biological_mechanisms,gut-brain axis perturbations,1
+biological_mechanisms,lipid-derived neurotoxicity and mitochondrial stress,1
+biological_mechanisms,chronic low-grade inflammation,1
+biological_mechanisms,hpa axis dysregulation,1
+biological_mechanisms,bile acid metabolism,1
+biological_mechanisms,enzyme activities involved in the bile acid metabolic pathway,1
+biological_mechanisms,altered humoral communication,1
+biological_mechanisms,altered microbial communication,1
+biological_mechanisms,altered immunological communication,1
+biological_mechanisms,altered neural communication,1
+biological_mechanisms,changes in neurometabolite levels,1
+biological_mechanisms,decrease in corticosterone level,1
+biological_mechanisms,inhibition of inflammation,1
+study_type,review,26
+study_type,systematic review,1
+study_type,unknown,1
+study_type,prospective observational study,1
+study_type,case-control study,1
+evidence_direction,association,30

@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": ["Major depressive disorder"],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "Dysbiosis is associated with the pathogenesis of depression and offers therapeutic potential.",
+    "evidence_direction": "Association"
+}

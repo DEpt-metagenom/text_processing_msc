@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": [],
+    "biological_mechanisms": [],
+    "study_type": "Review",
+    "main_finding": "Natural products can modulate the Microbiota-Gut-Brain (MGB) axis to exert antidepressant effects in Major Depressive Disorder (MDD).",
+    "evidence_direction": "Association"
+}

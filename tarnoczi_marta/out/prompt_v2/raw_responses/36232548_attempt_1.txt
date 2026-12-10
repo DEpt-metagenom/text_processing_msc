@@ -1,0 +1,20 @@
+{
+    "mental_health_conditions": [
+        "major depressive disorder (MDD)",
+        "schizophrenia (SCZ)",
+        "bipolar disorder (BD)",
+        "autism spectrum disorder (ASD)",
+        "attention-deficit hyperactivity disorder (ADHD)"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "dysbiosis",
+        "neurotransmission",
+        "immune signaling",
+        "hormonal regulation",
+        "vagal communication"
+    ],
+    "study_type": "Review",
+    "main_finding": "The microbiota-gut-brain axis is associated with the development of psychiatric disorders.",
+    "evidence_direction": "Association"
+}

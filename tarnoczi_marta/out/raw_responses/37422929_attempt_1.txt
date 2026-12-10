@@ -1,0 +1,17 @@
+{
+    "mental_health_conditions": [
+        "Alzheimer",
+        "Parkinson",
+        "Major depressive disorder",
+        "Anxiety disorder"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "microbial dysbiosis",
+        "leaky gut",
+        "vascular gut-brain axis"
+    ],
+    "study_type": "Review",
+    "main_finding": "The firm association between microbial dysbiosis and impairment of the vascular gut-brain axis will be summarized in the context of protection, amelioration or boosting of Alzheimer, Parkinson, Major depressive and Anxiety disorders.",
+    "evidence_direction": "Association"
+}

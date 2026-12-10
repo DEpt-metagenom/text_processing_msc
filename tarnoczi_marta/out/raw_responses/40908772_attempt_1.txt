@@ -1,0 +1,24 @@
+{
+    "mental_health_conditions": [
+        "depression",
+        "autism",
+        "schizophrenia",
+        "bipolar disorder",
+        "Parkinson's disease",
+        "Alzheimer's disease",
+        "dementia",
+        "multiple sclerosis",
+        "anxiety",
+        "autism spectrum disorders"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "neurotransmitter imbalances",
+        "oxidative stress",
+        "neuroinflammation",
+        "metabolites produced by microorganisms"
+    ],
+    "study_type": "Review",
+    "main_finding": "The microbiota-gut-brain axis (MGBA) is a key regulator of neurological and neuropsychiatric disorders, with gut microbiota dysbiosis contributing to the development of these diseases through immunological regulation, neuroinflammation, and neurotransmitter metabolism changes.",
+    "evidence_direction": "Association"
+}

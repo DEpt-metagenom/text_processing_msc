@@ -1,0 +1,8 @@
+{
+    "mental_health_conditions": [],
+    "microorganisms": ["Lactobacillus", "Parabacteroides", "Bifidobacterium", "Ruminococcus"],
+    "biological_mechanisms": ["Impaired intestinal permeability", "Blood-brain barrier leakiness", "Inflammatory responses", "Neuroprotective effects", "Gut microbiota composition"],
+    "study_type": "Unknown",
+    "main_finding": "LBRD and verbascoside improve depression-like behaviours and synaptic damage by reversing gut microbiota disturbance and inhibiting inflammatory responses as the result of impaired intestinal permeability or blood-brain barrier leakiness.",
+    "evidence_direction": "Association"
+}

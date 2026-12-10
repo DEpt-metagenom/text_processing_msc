@@ -1,0 +1,16 @@
+{
+    "mental_health_conditions": [
+        "depression",
+        "anxiety"
+    ],
+    "microorganisms": [],
+    "biological_mechanisms": [
+        "gut dysbiosis",
+        "neuroimmune interactions",
+        "inflammatory cytokines",
+        "neurotransmitters"
+    ],
+    "study_type": "Review",
+    "main_finding": "Shared pathophysiological mechanisms between inflammatory bowel disease (IBD) and depression/anxiety, with gut dysbiosis and neuroimmune interactions mediated by inflammatory cytokines and neurotransmitters playing key roles.",
+    "evidence_direction": "Association"
+}

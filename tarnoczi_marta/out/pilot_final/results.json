@@ -1,0 +1,77 @@
+[
+    {
+        "mental_health_conditions": [
+            "anxiety disorders",
+            "depressive disorders"
+        ],
+        "microorganisms": [
+            "Lactobacillus",
+            "Bifidobacterium"
+        ],
+        "biological_mechanisms": [
+            "vagal nerve",
+            "biological sex",
+            "Ancient endogenous retroviral DNA"
+        ],
+        "study_type": "Review",
+        "main_finding": "The gut microbiome, metabolites, hormones, and biological sex influence various mental health disorders, including anxiety and depressive disorders, and probiotics containing Lactobacillus and Bifidobacterium species have shown potential in improving mental health symptoms.",
+        "evidence_direction": "Association",
+        "doc_id": "39273008"
+    },
+    {
+        "mental_health_conditions": [
+            "major depressive disorder (MDD)",
+            "schizophrenia (SCZ)",
+            "bipolar disorder (BD)",
+            "autism spectrum disorder (ASD)",
+            "attention-deficit hyperactivity disorder (ADHD)"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "neurotransmitters",
+            "endocrine system",
+            "immunological mechanisms",
+            "bacterial metabolites"
+        ],
+        "study_type": "Review",
+        "main_finding": "The gut microbiota may be associated with the development of psychiatric disorders such as major depressive disorder, schizophrenia, bipolar disorder, autism spectrum disorder, and attention-deficit hyperactivity disorder through bidirectional communication involving neurotransmitters, endocrine system, immunological mechanisms, or bacterial metabolites.",
+        "evidence_direction": "Association",
+        "doc_id": "36232548"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Dysbiosis in the gut microbiota is associated with the onset and progression of depression and may serve as a therapeutic target.",
+        "evidence_direction": "Association",
+        "doc_id": "36963238"
+    },
+    {
+        "mental_health_conditions": [
+            "depression",
+            "anxiety",
+            "schizophrenia",
+            "autism spectrum disorders"
+        ],
+        "microorganisms": [],
+        "biological_mechanisms": [
+            "neural development",
+            "modulate neurotransmission",
+            "affect behavior"
+        ],
+        "study_type": "Review",
+        "main_finding": "The gut microbiota play a crucial role in the bidirectional communication between the gut and the brain, shaping neural development, modulating neurotransmission, and affecting behavior, thereby contributing to the pathogenesis and/or progression of neuropsychiatric and neurological disorders.",
+        "evidence_direction": "Association",
+        "doc_id": "34450312"
+    },
+    {
+        "mental_health_conditions": [],
+        "microorganisms": [],
+        "biological_mechanisms": [],
+        "study_type": "Review",
+        "main_finding": "Stress is a primary factor and potentiator of symptom severity in common mental health and digestive diseases, with a focus on human studies.",
+        "evidence_direction": "Association",
+        "doc_id": "39824687"
+    }
+]
