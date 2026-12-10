@@ -1,0 +1,272 @@
+[
+    {
+        "pmid": "21075236",
+        "analysis": {
+            "main_topic": "Sleep deprivation effects on cognition",
+            "cognitive_domain": "Higher level cognitive capacities",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "37045455",
+        "analysis": {
+            "main_topic": "Sleep deprivation",
+            "cognitive_domain": "Cognitive performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "28515433",
+        "analysis": {
+            "main_topic": "The effects of sleep deprivation on the human brain",
+            "cognitive_domain": "Attention, working memory, emotion, and hippocampal learning",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "20438143",
+        "analysis": {
+            "main_topic": "Sleep deprivation's impact on cognitive performance",
+            "cognitive_domain": "Cognitive domains",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "31072562",
+        "analysis": {
+            "main_topic": "Sleep deprivation on declarative memory",
+            "cognitive_domain": "Cognitive performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "38233280",
+        "analysis": {
+            "main_topic": "Sleep Deprivation and Cognitive Abilities",
+            "cognitive_domain": "Working Memory and Response Inhibition",
+            "effect": "Positive",
+            "effect_direction": "Positive"
+        }
+    },
+    {
+        "pmid": "27381857",
+        "analysis": {
+            "main_topic": "Sleep deprivation and cognitive performance",
+            "cognitive_domain": "Cognitive performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "28757454",
+        "analysis": {
+            "main_topic": "Sleep deprivation's impact on cognitive performance",
+            "cognitive_domain": "Cognitive Processing",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "31072565",
+        "analysis": {
+            "main_topic": "Sleep Deprivation",
+            "cognitive_domain": "Cognitive Performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "31176308",
+        "analysis": {
+            "main_topic": "Sleep deprivation's impact on vigilant attention and cognitive performance",
+            "cognitive_domain": "Cognitive performance tasks",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "30664773",
+        "analysis": {
+            "main_topic": "Astrocyte function on cognitive processes and cognitive impairment",
+            "cognitive_domain": "Memory function",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "19742409",
+        "analysis": {
+            "main_topic": "Neurocognitive consequences of sleep deprivation",
+            "cognitive_domain": "Cognitive performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "39427809",
+        "analysis": {
+            "main_topic": "Cognitive performance outcomes of sleep deprivation on memory formation",
+            "cognitive_domain": "Memory formation",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "27367265",
+        "analysis": {
+            "main_topic": "Sleep deprivation and cognitive performance",
+            "cognitive_domain": "Cognitive performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "26612392",
+        "analysis": {
+            "main_topic": "Cognitive Performance in Partial Sleep Deprivation",
+            "cognitive_domain": "Cognitive performance, sleepiness, and mood",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "38759474",
+        "analysis": {
+            "main_topic": "Sleep deprivation's impact on cognitive performance",
+            "cognitive_domain": "Attention and reaction time",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "17046034",
+        "analysis": {
+            "main_topic": "Sleep Deprivation and Cognitive Abilities",
+            "cognitive_domain": "central executive functioning",
+            "effect": "Positive",
+            "effect_direction": "Mixed"
+        }
+    },
+    {
+        "pmid": "37517957",
+        "analysis": {
+            "main_topic": "Sleep deprivation and cognitive performance",
+            "cognitive_domain": "Cognitive performance",
+            "effect": "Positive",
+            "effect_direction": "Positive"
+        }
+    },
+    {
+        "pmid": "4973669",
+        "analysis": {
+            "main_topic": "sleep deprivation",
+            "cognitive_domain": "cognitive performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "40946426",
+        "analysis": {
+            "main_topic": "Sleep Deprivation and Cognitive Abilities",
+            "cognitive_domain": "Core Executive Functions",
+            "effect": "Pervasive Damage",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "14564818",
+        "analysis": {
+            "main_topic": "Sleep and Cognitive Performance",
+            "cognitive_domain": "Cognitive Abilities",
+            "effect": "Decreased",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "30923475",
+        "analysis": {
+            "main_topic": "Circadian Rhythms and Cognitive Performance",
+            "cognitive_domain": "Attention",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "9394089",
+        "analysis": {
+            "main_topic": "sleep deprivation",
+            "cognitive_domain": "cognitive performance",
+            "effect": "negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "21731127",
+        "analysis": {
+            "main_topic": "Sleep Deprivation",
+            "cognitive_domain": "Cognitive Abilities",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "35691776",
+        "analysis": {
+            "main_topic": "Neural Consequences of Chronic Sleep Disruption",
+            "cognitive_domain": "Cognitive performance and memory",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "41162627",
+        "analysis": {
+            "main_topic": "Sleep deprivation",
+            "cognitive_domain": "attentional failures",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "19962331",
+        "analysis": {
+            "main_topic": "Sleep Deprivation and Cognitive Abilities",
+            "cognitive_domain": "Cognitive Performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "31578918",
+        "analysis": {
+            "main_topic": "Sleep deprivation and cognitive abilities",
+            "cognitive_domain": "Cognitive performance outcomes",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "166712",
+        "analysis": {
+            "main_topic": "Sleep Deprivation and Cognitive Abilities",
+            "cognitive_domain": "Cognitive Performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    },
+    {
+        "pmid": "32791178",
+        "analysis": {
+            "main_topic": "Chronic sleep deprivation",
+            "cognitive_domain": "Cognitive performance",
+            "effect": "Negative",
+            "effect_direction": "Negative"
+        }
+    }
+]
