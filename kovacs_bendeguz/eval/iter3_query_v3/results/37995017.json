@@ -1,0 +1,41 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [
+    "colistin",
+    "tigecycline"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "β-lactams",
+    "aminoglycosides",
+    "polymyxins",
+    "tetracyclines"
+  ],
+  "resistance_genes": [
+    "mcr-1",
+    "tetA",
+    "tetE",
+    "tetX",
+    "blaCTX-M-55",
+    "blaCIT",
+    "blaCTX-M-65",
+    "blaSHV-27",
+    "blaOXA-5/10-like",
+    "blaDHA",
+    "blaEBC",
+    "narrow-spectrum blaTEM"
+  ],
+  "mechanisms": [
+    "colistin resistance",
+    "pAmpC production",
+    "ESBL production"
+  ],
+  "countries": [
+    "Peru"
+  ],
+  "study_type": "clinical",
+  "key_finding": "This study highlights the presence of MDR E. coli in Peruvian food-chain, with high relevance of CTX-M-55 and dissemination through the food-chain of pAmpC.",
+  "dropped": {}
+}

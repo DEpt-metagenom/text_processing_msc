@@ -1,0 +1,10 @@
+{
+    "pathogens": ["mycoplasma pneumoniae"],
+    "antibiotics": ["amoxicillin", "azithromycin", "doxycycline"],
+    "antibiotic_classes": [],
+    "resistance_genes": [],
+    "mechanisms": [],
+    "study_type": "other",
+    "countries": ["china", "japan", "taiwan"],
+    "key_finding": "Most evidence in children supports the use of tetracyclines for MRMP with more limited evidence supporting fluoroquinolones."
+}

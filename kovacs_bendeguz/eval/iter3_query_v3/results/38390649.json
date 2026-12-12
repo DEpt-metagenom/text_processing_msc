@@ -1,0 +1,19 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "countries": [
+    "Italy"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The association of OXA-244 carbapenemase with the ST131 E. coli clone is clinically relevant.",
+  "dropped": {
+    "pathogens": [
+      "St131 escherichia coli"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "pathogens": [
+    "Escherichia coli",
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems",
+    "cephalosporins",
+    "quinolones"
+  ],
+  "resistance_genes": [
+    "blaSHV",
+    "blaTEM",
+    "blaCTX-M",
+    "aac(6')-Ib-cr",
+    "qnrS"
+  ],
+  "mechanisms": [
+    "plasmid-mediated",
+    "mobile genetic elements",
+    "global high-risk clones"
+  ],
+  "countries": [
+    "Nepal"
+  ],
+  "study_type": "environmental",
+  "key_finding": "Extended-spectrum β-lactamase-producing bacteria and their associated resistance genes were prevalent in different wastewaters and river water samples from Nepal.",
+  "dropped": {
+    "antibiotics": [
+      "ferric-chelate"
+    ]
+  },
+  "sample_source": "non_human"
+}

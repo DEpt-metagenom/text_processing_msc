@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "Extended-s...\nisolates from a wastewater treatment plant in Aotearoa New Zealand."
+}

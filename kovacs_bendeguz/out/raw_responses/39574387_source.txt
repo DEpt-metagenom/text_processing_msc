@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Analysis of 594 isolates of Escherichia coli sequence type (ST)131 and its single locus variants carrying carbapenemase genes from 17 European Union/European Economic Area countries"
+}

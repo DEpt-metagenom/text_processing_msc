@@ -1,0 +1,10 @@
+{
+  "key_finding": "Extended-spectrum β-lactamases and carbapenemases are prevalent on hospital surfaces from low- and middle-income countries (LMICs), particularly in Pakistan, Bangladesh, and Ethiopia.",
+  "pathogens": ["Klebsiella pneumoniae", "Enterobacter hormaechei", "Acinetobacter baumannii", "Serratia marcescens", "Leclercia adecarboxylata"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": ["blaCTX-M-15", "blaNDM", "blaOXA-48-like", "blaKPC"],
+  "mechanisms": ["carbapenemases", "extended-spectrum β-lactamases"],
+  "study_type": "clinical",
+  "countries": ["Pakistan", "Bangladesh", "Ethiopia"]
+}

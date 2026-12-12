@@ -1,0 +1,35 @@
+{
+  "pathogens": [],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "beta-lactams",
+    "carbapenems",
+    "glycopeptides",
+    "macrolides",
+    "aminoglycosides"
+  ],
+  "resistance_genes": [],
+  "mechanisms": [
+    "mecA",
+    "blaIMP-42",
+    "blaVIM-5",
+    "blaNDM-1",
+    "blaKPC"
+  ],
+  "countries": [],
+  "study_type": "other",
+  "key_finding": "The COVID-19 pandemic has further highlighted the global burden of antimicrobial resistance and raised questions about preparedness for increasing cases.",
+  "dropped": {
+    "pathogens": [
+      "Staphylococcus aureus",
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "cefazolin",
+      "ceftazidime",
+      "imipenem",
+      "meropenem",
+      "tigecycline"
+    ]
+  }
+}

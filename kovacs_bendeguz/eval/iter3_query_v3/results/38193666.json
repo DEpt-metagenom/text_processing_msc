@@ -1,0 +1,26 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Enterobacter hormaechei",
+    "Escherichia coli"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "β-lactams"
+  ],
+  "resistance_genes": [
+    "blaNDM-1",
+    "blaKPC-2"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Peru"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Our findings highlight the urgent need to address the emergence of carbapenemase-producing Enterobacterales (CPE) and strengthen control measures and antibiotic stewardship programs in low- and middle-income settings.",
+  "dropped": {
+    "antibiotics": [
+      "carbapenems"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [
+    "ampicillin",
+    "tigecycline",
+    "imipenem",
+    "meropenem"
+  ],
+  "antibiotic_classes": [
+    "beta-lactams"
+  ],
+  "resistance_genes": [
+    "blaOXA-48",
+    "blaNDM"
+  ],
+  "mechanisms": [
+    "extended-spectrum β-lactamase enzymes",
+    "carbapenemase genes"
+  ],
+  "countries": [
+    "Iran"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The study reveals the alarming prevalence of beta-lactamase enzymes in K. pneumoniae strains, highlighting the need for early detection and effective infection control measures to prevent further spread of carbapenem resistance.",
+  "dropped": {}
+}

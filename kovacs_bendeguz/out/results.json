@@ -1,0 +1,1420 @@
+{
+  "37758131": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "tigecycline",
+      "carbapenem",
+      "colistin"
+    ],
+    "antibiotic_classes": [
+      "glycopeptides",
+      "carbapenems",
+      "aminoglycosides"
+    ],
+    "resistance_genes": [
+      "tmexCD2-toprJ2",
+      "blaKPC-2",
+      "mcr-8.2",
+      "blaNDM-1"
+    ],
+    "mechanisms": [
+      "conjugative transmission",
+      "transformation"
+    ],
+    "countries": [
+      "China"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Conjugative plasmids facilitate the transmission of tmexCD2-to-prJ among carbapenem-resistant Klebsiella pneumoniae isolates from different sequence types.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "37995017": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [
+      "colistin",
+      "tigecycline"
+    ],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "mcr-1",
+      "tetA",
+      "tetE",
+      "tetX",
+      "blaCTX-M-55",
+      "blaCIT",
+      "blaCTX-M-15",
+      "blaCTX-M-65",
+      "blaSHV-27",
+      "blaOXA-5/10-like",
+      "blaDHA",
+      "blaEBC",
+      "narrow-spectrum blaTEM"
+    ],
+    "mechanisms": [
+      "colistin resistance",
+      "pAmpC production",
+      "CTX-M-55 production",
+      "unidentified CTX-M variants"
+    ],
+    "countries": [
+      "Peru"
+    ],
+    "study_type": "environmental",
+    "key_finding": "This study found that over 93% of Escherichia coli isolates from marketed meat samples in Peru were multi-drug resistant and contained colistin-resistant strains.",
+    "dropped": {},
+    "sample_source": "non_human"
+  },
+  "38193666": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "Enterobacter hormaechei",
+      "Escherichia coli"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "beta-lactams",
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaNDM-1",
+      "blaKPC-2"
+    ],
+    "mechanisms": [
+      "coexistence of carbapenemase-encoding genes",
+      "PmrB(R256G) mutation associated with colistin resistance"
+    ],
+    "countries": [
+      "Peru"
+    ],
+    "study_type": "clinical",
+    "key_finding": "The study characterized 21 carbapenemase-producing Enterobacterales from a Peruvian tertiary hospital and identified multiple resistance genes.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38390649": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [],
+    "mechanisms": [],
+    "countries": [
+      "Italy"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Clinical isolates of OXA-244-producing ST131 Escherichia coli were detected in four patients from an acute care hospital in Pavia, Italy.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38512246": {
+    "pathogens": [
+      "Pseudomonas aeruginosa"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "blaGES",
+      "blaVIM"
+    ],
+    "mechanisms": [],
+    "countries": [],
+    "study_type": "clinical",
+    "key_finding": "Carbapenemase-resistant Pseudomonas aeruginosa keratitis cases highlight rapid progression and challenging management, with all isolates being resistant to carbapenems.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38549568": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "blaTEM"
+    ],
+    "mechanisms": [],
+    "countries": [
+      "Indonesia"
+    ],
+    "study_type": "clinical",
+    "key_finding": "The blaTEM gene was detected in 2 out of 8 multidrug-resistant Escherichia coli isolates from bat excrements, indicating a potential for wild animals to spread extended-spectrum β-lactamase (ESBL) resistance genes.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38553439": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "Enterobacter hormaechei",
+      "Acinetobacter baumannii",
+      "Serratia marcescens",
+      "Leclercia adecarboxylata"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "blaCTX-M-15",
+      "blaNDM",
+      "blaOXA-48-like",
+      "blaKPC"
+    ],
+    "mechanisms": [
+      "carbapenemases",
+      "extended-spectrum β-lactamases"
+    ],
+    "countries": [
+      "Pakistan",
+      "Bangladesh",
+      "Ethiopia"
+    ],
+    "study_type": "environmental",
+    "key_finding": "Extended-spectrum β-lactamases and carbapenemases are prevalent on hospital surfaces from low- and middle-income countries (LMICs), particularly in Pakistan, Bangladesh, and Ethiopia.",
+    "dropped": {},
+    "sample_source": "non_human"
+  },
+  "38564672": {
+    "pathogens": [
+      "Aeromonas veronii",
+      "Aeromonas hydrophila",
+      "Enterobacter cloacae",
+      "Enterobacter soli",
+      "Lelliottia amnigena",
+      "Aeromonas caviae",
+      "Escherichia coli",
+      "Pseudomonas moraviensis",
+      "Pseudomonas putida",
+      "Kluyvera ascorbata"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "beta-lactams",
+      "quinolones",
+      "polymyxins",
+      "carbapenems",
+      "penicillins"
+    ],
+    "resistance_genes": [],
+    "mechanisms": [
+      "extended-spectrum beta-lactamase",
+      "AmpC enzyme",
+      "carbapenemase"
+    ],
+    "countries": [
+      "New Zealand"
+    ],
+    "study_type": "environmental",
+    "key_finding": "Extended-spectrum beta-lactamase, AmpC, and carbapenemase-producing bacteria were isolated from various environmental sources in Aotearoa New Zealand.",
+    "dropped": {
+      "antibiotics": [
+        "carbenicillin",
+        "ceftazidime",
+        "cefoperazone",
+        "ciprofloxacin",
+        "daptomycin",
+        "ertapenem",
+        "imipenem",
+        "meropenem",
+        "piperacillin-tazobactam"
+      ]
+    },
+    "sample_source": "non_human"
+  },
+  "38583573": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "ceftazidime/avibactam"
+    ],
+    "antibiotic_classes": [
+      "beta-lactams",
+      "carbapenems",
+      "fluoroquinolones"
+    ],
+    "resistance_genes": [
+      "blaSHV-28",
+      "GyrA-83I/ParC-80I",
+      "blaKPC-3",
+      "blaKPC-2",
+      "blaCTX-M-15",
+      "blaNDM-1",
+      "blaCMY-6",
+      "blaNDM-5"
+    ],
+    "mechanisms": [
+      "mutations in blaSHV-28 and GyrA-83I/ParC-80I",
+      "carbapenemase coding genes",
+      "blaKPC-3",
+      "blaKPC-2+blaCTX-M-15",
+      "blaNDM-1+blaCMY-6",
+      "blaNDM-5+blaCTX-M-15"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Nine carbapenemase-producing Klebsiella pneumoniae ST307 clinical isolates from Buenos Aires were characterized genetically, revealing diverse resistance mechanisms including mutations and new combinations of carbapenemases.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38606647": {
+    "pathogens": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "colistin"
+    ],
+    "antibiotic_classes": [
+      "beta-lactams",
+      "polymyxins",
+      "carbapenems",
+      "cephalosporins"
+    ],
+    "resistance_genes": [
+      "blaCMY-2",
+      "mcr-10-1"
+    ],
+    "mechanisms": [
+      "ESBL production",
+      "pAmpC β-lactamase genes",
+      "mobile colistin resistance genes"
+    ],
+    "countries": [],
+    "study_type": "clinical",
+    "key_finding": "The study identified the presence of various β-lactamase genes and resistance mechanisms, including blaCMY-2 and mcr-10-1, which pose a risk for pan-resistant post-surgical infections.",
+    "dropped": {
+      "antibiotics": [
+        "ampicillin"
+      ]
+    },
+    "sample_source": "patients"
+  },
+  "38629721": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [
+      "colistin",
+      "polymyxin"
+    ],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "mcr-1",
+      "mcr-2",
+      "mcr-3",
+      "mcr-4",
+      "mcr-5",
+      "qnrA",
+      "qnrB",
+      "qnrC",
+      "qnrD",
+      "qnrE1",
+      "qnrVC",
+      "qnrS",
+      "aac(6')-Ib-cr",
+      "qepA",
+      "oqxAB"
+    ],
+    "mechanisms": [
+      "multidrug resistance",
+      "polymyxin resistance"
+    ],
+    "countries": [
+      "China"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Mobile colistin resistance (MCR) genes were identified in Escherichia coli isolates from China between 1993 and 2019, leading to multidrug resistance.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38632538": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "Klebsiella variicola subsp. variicola",
+      "Klebsiella quasipneumoniae subsp. similipneumoniae"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [],
+    "mechanisms": [
+      "hypervirulence"
+    ],
+    "countries": [
+      "Malaysia"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Most respiratory isolates from indigenous populations in Malaysia are hypervirulent Klebsiella pneumoniae, with low levels of antibiotic resistance.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38639094": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [],
+    "mechanisms": [
+      "OXA-48 carbapenemase production"
+    ],
+    "countries": [
+      "Lithuania"
+    ],
+    "study_type": "clinical",
+    "key_finding": "An increase in OXA-48-producing Klebsiella pneumoniae was observed across multiple clusters involving six hospitals in Lithuania.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38702700": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "Escherichia coli",
+      "Enterobacter cloacae"
+    ],
+    "antibiotics": [
+      "colistin",
+      "tigecycline",
+      "fosfomycin",
+      "nitrofurantoin",
+      "minocycline",
+      "chloramphenicol",
+      "doxycycline",
+      "enrofloxacin",
+      "ciprofloxacin",
+      "trimethoprim/sulfamethoxazole"
+    ],
+    "antibiotic_classes": [
+      "beta-lactams",
+      "aminoglycosides"
+    ],
+    "resistance_genes": [
+      "blaNDM"
+    ],
+    "mechanisms": [
+      "carbapenemase production"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "study_type": "clinical",
+    "key_finding": "NDM-producing Enterobacterales were identified for the first time in companion animals from Argentina, with K. pneumoniae, E. coli, and E. cloacae complex being the most common species.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38782383": {
+    "pathogens": [
+      "Enterobacter cloacae"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [],
+    "mechanisms": [],
+    "countries": [
+      "France",
+      "Overseas Regions"
+    ],
+    "study_type": "clinical",
+    "key_finding": "IMI-Type carbapenemase-producing Enterobacter spp. isolates were characterized from France and overseas regions, with IMI-1 producing sequence type 820 E. cloacae subspecies cloacae being involved in an outbreak.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38789082": {
+    "pathogens": [
+      "Pseudomonas aeruginosa",
+      "Acinetobacter spp."
+    ],
+    "antibiotics": [
+      "cefiderocol",
+      "ceftolozane/tazobactam",
+      "imipenem-relebactam",
+      "ceftazidime/avibactam"
+    ],
+    "antibiotic_classes": [
+      "cephalosporins",
+      "beta-lactams"
+    ],
+    "resistance_genes": [],
+    "mechanisms": [
+      "genetic factors involved in resistance"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Cefiderocol showed high activity against a wide range of carbapenem-resistant Gram-negative bacteria, including those producing IMP-type carbapenemases.",
+    "dropped": {
+      "pathogens": [
+        "Escherichia coli",
+        "Klebsiella pneumoniae"
+      ]
+    },
+    "sample_source": "patients"
+  },
+  "38795483": {
+    "pathogens": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "carbapenems",
+      "cephalosporins",
+      "quinolones"
+    ],
+    "resistance_genes": [
+      "blaSHV",
+      "blaTEM",
+      "blaCTX-M",
+      "aac(6')-Ib-cr",
+      "qnrS"
+    ],
+    "mechanisms": [
+      "plasmid-mediated",
+      "mobile genetic elements",
+      "global high-risk clones"
+    ],
+    "countries": [
+      "Nepal"
+    ],
+    "study_type": "environmental",
+    "key_finding": "Extended-spectrum β-lactamase-producing bacteria and their associated resistance genes were prevalent in different wastewaters and river water samples from Nepal.",
+    "dropped": {
+      "antibiotics": [
+        "ferric-chelate"
+      ]
+    },
+    "sample_source": "non_human"
+  },
+  "38804146": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [
+      "colistin"
+    ],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "mcr-1.1",
+      "blaCTX-M-55"
+    ],
+    "mechanisms": [
+      "plasmid-mediated colistin resistance"
+    ],
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "study_type": "environmental",
+    "key_finding": "This study identified Escherichia coli carrying the mcr-1.1 gene from chicken meat in the United Arab Emirates, highlighting it as a potential reservoir for this colistin-resistant strain.",
+    "dropped": {},
+    "sample_source": "non_human"
+  },
+  "38877000": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "carbapenems",
+      "cephalosporins",
+      "fluoroquinolones"
+    ],
+    "resistance_genes": [
+      "blaKPC-like",
+      "blaOXA-48",
+      "blaNDM",
+      "blaOXA-48-like"
+    ],
+    "mechanisms": [
+      "carbapenemases",
+      "extended-spectrum resistance (ESR) mechanism"
+    ],
+    "countries": [
+      "Greece",
+      "Italy",
+      "Spain",
+      "Serbia",
+      "Romania",
+      "Türkiye"
+    ],
+    "study_type": "clinical",
+    "key_finding": "CRKP strains were identified from clinical samples in nine Southern European countries, with blaKPC-like and blaOXA-48 being the most prevalent carbapenemase genes.",
+    "dropped": {
+      "antibiotics": [
+        "ceftriaxone",
+        "ciprofloxacin"
+      ]
+    },
+    "sample_source": "patients"
+  },
+  "38909136": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "Escherichia coli",
+      "Acinetobacter baumannii",
+      "Pseudomonas aeruginosa"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "KPC",
+      "NDM"
+    ],
+    "mechanisms": [],
+    "countries": [
+      "China"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Klebsiella pneumoniae, Escherichia coli, Acinetobacter baumannii, and Pseudomonas aeruginosa were the predominant carbapenemase-producing Gram-negative bacteria (CPGNB) in Henan, with KPC and NDM being the most common carbapenemases.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "38957246": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "Proteus mirabilis",
+      "Escherichia coli"
+    ],
+    "antibiotics": [
+      "colistin",
+      "meropenem"
+    ],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "mcr-1",
+      "mcr-8"
+    ],
+    "mechanisms": [
+      "unknown resistance mechanisms"
+    ],
+    "countries": [],
+    "study_type": "clinical",
+    "key_finding": "The study found no evidence of plasmid-mediated colistin resistance genes (mcr-1 to mcr-8) among carbapenem-resistant Enterobacterales isolates.",
+    "dropped": {
+      "resistance_genes": [
+        "mcr-2",
+        "mcr-3",
+        "mcr-4",
+        "mcr-5",
+        "mcr-6",
+        "mcr-7"
+      ]
+    },
+    "sample_source": "patients"
+  },
+  "39088478": {
+    "pathogens": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae",
+      "Proteus penneri",
+      "Enterobacter hormaechei",
+      "Morganella morganii",
+      "Aeromonas spp.",
+      "Wohlfahrtiimonas chitiniclastica"
+    ],
+    "antibiotics": [
+      "carbapenem",
+      "tetracycline",
+      "sulfonamide",
+      "colistin"
+    ],
+    "antibiotic_classes": [
+      "beta-lactam",
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaTEM",
+      "blaSHV",
+      "tetA",
+      "tetB",
+      "sul1",
+      "mcr-1"
+    ],
+    "mechanisms": [
+      "ESBL production",
+      "carbapenem resistance",
+      "tetracycline resistance",
+      "sulfonamide resistance",
+      "colistin resistance"
+    ],
+    "countries": [
+      "Bangladesh"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Multi-drug resistant Gram-negative bacteria, including Escherichia coli, Klebsiella pneumoniae, Proteus penneri, Enterobacter hormaechei, Morganella morganii, Aeromonas spp., and Wohlfahrtiimonas chitiniclastica, were isolated from poultry in the Noakhali region of Bangladesh.",
+    "dropped": {
+      "resistance_genes": [
+        "tetM",
+        "tetO",
+        "tetQ",
+        "tetS",
+        "tetU",
+        "tetV",
+        "tetW",
+        "tetX",
+        "tetZ"
+      ]
+    },
+    "sample_source": "patients"
+  },
+  "39088560": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [
+      "ampicillin",
+      "ciprofloxacin",
+      "amoxicillin/clavulanic acid"
+    ],
+    "antibiotic_classes": [
+      "beta-lactams",
+      "quinolones",
+      "penems"
+    ],
+    "resistance_genes": [],
+    "mechanisms": [
+      "ESBL production",
+      "carbapenemase production"
+    ],
+    "countries": [
+      "Ethiopia"
+    ],
+    "study_type": "clinical",
+    "key_finding": "The study identified a significant resistance to certain antimicrobials in E. coli O157:H7 isolates, with high levels of ESBL and carbapenemase production.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39095950": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "ampicillin",
+      "tigecycline",
+      "imipenem",
+      "meropenem"
+    ],
+    "antibiotic_classes": [
+      "beta-lactams"
+    ],
+    "resistance_genes": [
+      "blaOXA-48",
+      "blaNDM"
+    ],
+    "mechanisms": [],
+    "countries": [
+      "Iran"
+    ],
+    "study_type": "clinical",
+    "key_finding": "The study found that the highest prevalence of extended-spectrum β-lactamase producing Klebsiella pneumoniae strains was observed in southwest Iran.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39114038": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [
+      "cefotaxime",
+      "multiple classes of antibiotics"
+    ],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "blaCTX-M",
+      "blaTEM",
+      "blaSHV"
+    ],
+    "mechanisms": [
+      "ESBL production"
+    ],
+    "countries": [
+      "Bangladesh"
+    ],
+    "study_type": "environmental",
+    "key_finding": "Cefotaxime-resistant Escherichia coli was isolated from 71% of households' floor swabs in rural Bangladesh, and all isolates were multidrug resistant.",
+    "dropped": {},
+    "sample_source": "non_human"
+  },
+  "39128195": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "carbapenems",
+      "cephalosporins",
+      "fluoroquinolones"
+    ],
+    "resistance_genes": [
+      "blaKPC",
+      "blaNDM",
+      "blaOXA-48"
+    ],
+    "mechanisms": [
+      "convergence of plasmids containing carbapenemase genes and virulence genes"
+    ],
+    "countries": [],
+    "study_type": "clinical",
+    "key_finding": "The prevalence of carbapenem-resistant hypervirulent Klebsiella pneumoniae (CR-hvKp) increased within multiple sequence types (STs) in different continents during the COVID-19 pandemic.",
+    "dropped": {},
+    "sample_source": "none"
+  },
+  "39226121": {
+    "pathogens": [
+      "Salmonella enterica",
+      "Salmonella enteritidis"
+    ],
+    "antibiotics": [
+      "ampicillin",
+      "ceftriaxone",
+      "ceftazidime"
+    ],
+    "antibiotic_classes": [
+      "beta-lactams"
+    ],
+    "resistance_genes": [
+      "mcr-1.1",
+      "aph(6)-Id",
+      "aph(3′′)-Ib",
+      "oqxAB",
+      "qnrB6",
+      "qnrS1"
+    ],
+    "mechanisms": [
+      "ISEcp1 upstream of blaCTX-M gene"
+    ],
+    "countries": [
+      "China"
+    ],
+    "study_type": "clinical",
+    "key_finding": "This study identified a high prevalence of blaCTX-M-producing Salmonella in Weifang, China, with CTX-M-55 being the most common ESBL type.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39227167": {
+    "pathogens": [
+      "Klebsiella oxytoca complex",
+      "Serratia fonticola",
+      "Pseudomonas aeruginosa"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "CTX-M-1",
+      "FONA-2",
+      "VIM metallo-beta-lactamase"
+    ],
+    "mechanisms": [],
+    "countries": [
+      "Slovenia"
+    ],
+    "study_type": "environmental",
+    "key_finding": "Bacteria producing extended-spectrum beta-lactamase and carbapenemase enzymes have been detected in water samples from a single landfill site.",
+    "dropped": {},
+    "sample_source": "non_human"
+  },
+  "39310949": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "K. pneumoniae st258"
+    ],
+    "antibiotics": [
+      "ceftazidime/avibactam"
+    ],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [],
+    "mechanisms": [
+      "NDM-5-producing K. pneumoniae ST258"
+    ],
+    "countries": [
+      "Argentina"
+    ],
+    "study_type": "clinical",
+    "key_finding": "NDM-5-producing Klebsiella pneumoniae ST258 (NDM-KpST258) emerged as the predominant carbapenemase producing strain at a university hospital in Argentina.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39317674": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "colistin"
+    ],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaTEM-1",
+      "blaCTX-M-15",
+      "blaNDM-5",
+      "blaOXA-48",
+      "pmrA",
+      "pmrB"
+    ],
+    "mechanisms": [
+      "mutations in the pmrA and pmrB genes",
+      "multidrug resistance",
+      "virulence genes"
+    ],
+    "countries": [],
+    "study_type": "environmental",
+    "key_finding": "Colistin-resistant carbapenemase-producing Klebsiella pneumoniae (Co-CRKP) isolates in a river receiving wastewater treatment plant effluent were characterized for their resistance genes, antibiotic susceptibility patterns, and pathogenic potential.",
+    "dropped": {},
+    "sample_source": "non_human"
+  },
+  "39335038": {
+    "pathogens": [
+      "E. hormaechei",
+      "E. asburiae",
+      "E. bugandensis",
+      "E. kobei",
+      "E. ludwigii",
+      "E. roggenkampii"
+    ],
+    "antibiotics": [
+      "ertapenem",
+      "imipenem",
+      "meropenem",
+      "cefepime"
+    ],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaACT",
+      "blaMIR-5",
+      "blaKPC",
+      "blaNDM"
+    ],
+    "mechanisms": [
+      "alterations in ompC genes",
+      "presence of various virulence genes"
+    ],
+    "countries": [
+      "United States"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Enterobacter isolates from patients in the United States contained a wide range of antimicrobial resistance genes, including AmpC class blaACT alleles and carbapenemase genes.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39396555": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "colistin"
+    ],
+    "antibiotic_classes": [
+      "carbapenems",
+      "cephalosporins"
+    ],
+    "resistance_genes": [
+      "pmrB",
+      "phoP"
+    ],
+    "mechanisms": [
+      "multiple virulence genes",
+      "iucA",
+      "peg-344",
+      "rmpA",
+      "rmpC",
+      "rmpD"
+    ],
+    "countries": [
+      "Ukraine"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Pandrug-resistant Klebsiella pneumoniae isolated from Ukrainian war victims are highly virulent.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39423776": {
+    "pathogens": [],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "blaNDM-1",
+      "mcr-1",
+      "blaNDM-5"
+    ],
+    "mechanisms": [
+      "carbapenem resistance"
+    ],
+    "countries": [
+      "China"
+    ],
+    "study_type": "environmental",
+    "key_finding": "NDM-5 was the primary contributor to carbapenem resistance among Enterobacterales isolates from a Chinese broiler breeding farm.",
+    "dropped": {
+      "pathogens": [
+        "Escherichia coli",
+        "Klebsiella pneumoniae"
+      ]
+    },
+    "sample_source": "non_human"
+  },
+  "39467655": {
+    "pathogens": [
+      "Klebsiella oxytoca",
+      "Enterobacter"
+    ],
+    "antibiotics": [
+      "meropenem",
+      "imipenem",
+      "biapenem"
+    ],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaIMP-1",
+      "blaIMP-6"
+    ],
+    "mechanisms": [],
+    "countries": [
+      "Japan"
+    ],
+    "study_type": "clinical",
+    "key_finding": "The study identified 8 carbapenemase-producing Enterobacterales (CPE) isolates at Okayama University Hospital over a five-year period.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39499748": {
+    "pathogens": [
+      "Acinetobacter baumannii"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "blaTEM",
+      "new carbapenemase"
+    ],
+    "mechanisms": [
+      "plasmid-mediated"
+    ],
+    "countries": [
+      "Iraq"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Acinetobacter baumannii clinical isolates from Erbil hospitals exhibited multidrug resistance due to multiple antibiotic resistance genes.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39535927": {
+    "pathogens": [
+      "Pseudomonas aeruginosa"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaNDM",
+      "blaGES",
+      "blaVIM",
+      "blaIMP"
+    ],
+    "mechanisms": [],
+    "countries": [
+      "Turkey"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Carbapenemase-producing Pseudomonas aeruginosa strains were identified at a secondary care hospital in Turkey.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39574387": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaOXA-244",
+      "blaOXA-48"
+    ],
+    "mechanisms": [],
+    "countries": [
+      "European Union/European Economic Area"
+    ],
+    "study_type": "clinical",
+    "key_finding": "The emergence of Escherichia coli sequence type (ST)131 carrying carbapenemase genes has been observed across multiple European Union/European Economic Area countries, with bla OXA-244 and bla OXA-48 being the most frequent variants.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39755407": {
+    "pathogens": [],
+    "antibiotics": [
+      "meropenem-vaborbactam",
+      "ceftazidime-avibactam",
+      "imipenem-relebactam",
+      "ceftolozane-tazobactam"
+    ],
+    "antibiotic_classes": [],
+    "resistance_genes": [],
+    "mechanisms": [
+      "carbapenemases"
+    ],
+    "countries": [
+      "Brazil"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Carbapenemase-producing Enterobacteriales were identified in 4.7% of meropenem-susceptible isolates from a Brazilian hospital.",
+    "dropped": {
+      "pathogens": [
+        "Klebsiella pneumoniae",
+        "Acinetobacter baumannii",
+        "Escherichia coli"
+      ]
+    },
+    "sample_source": "patients"
+  },
+  "39787821": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "cefiderocol",
+      "ceftazidime/avibactam",
+      "aztreonam"
+    ],
+    "antibiotic_classes": [
+      "beta-lactams"
+    ],
+    "resistance_genes": [
+      "blaNDM-5",
+      "blaCTX-M-15"
+    ],
+    "mechanisms": [
+      "carbapenemases (specifically NDM and CTX-M variants)"
+    ],
+    "countries": [
+      "Palestine"
+    ],
+    "study_type": "clinical",
+    "key_finding": "The study found that Klebsiella pneumoniae isolates from Gaza hospitals are predominantly resistant to carbapenems, specifically associated with the multilocus sequence type (ST) 147 carrying blaNDM-5 and blaCTX-M-15.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39798462": {
+    "pathogens": [
+      "Escherichia coli",
+      "Other enterobacterales"
+    ],
+    "antibiotics": [
+      "ciprofloxacin",
+      "colistin"
+    ],
+    "antibiotic_classes": [
+      "beta-lactam",
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaCTX-M-group 1",
+      "blaCTX-M-group 9",
+      "mcr-1"
+    ],
+    "mechanisms": [
+      "ESBL production",
+      "colistin resistance",
+      "carbapenemase production"
+    ],
+    "countries": [
+      "Ireland"
+    ],
+    "study_type": "clinical",
+    "key_finding": "The study found that mute swans in the Greater Dublin Area, Ireland carry clinically important antibiotic-resistant bacteria including carbapenem-resistant, ESBL-producing, ciprofloxacin-resistant, and colistin-resistant Enterobacterales.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "39809568": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "mcr-1.1",
+      "mcr-3.12"
+    ],
+    "mechanisms": [
+      "horizontal transfer",
+      "multidrug resistance"
+    ],
+    "countries": [
+      "Brazil"
+    ],
+    "study_type": "environmental",
+    "key_finding": "The study found that E. coli isolates from Brazil carrying the mcr-1.1 gene spread mainly through horizontal transfer of a specific IncX4 plasmid.",
+    "dropped": {},
+    "sample_source": "non_human"
+  },
+  "40106330": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [
+      "blaOXA-48",
+      "blaOXA-181",
+      "blaNDM-1"
+    ],
+    "mechanisms": [
+      "hypervirulence",
+      "carbapenem resistance"
+    ],
+    "countries": [
+      "Ireland"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Hypervirulent Klebsiella pneumoniae (hvKp) sequence type 23 (ST23) isolates from Ireland are characterized by high virulence scores, carbapenemase gene carriage, and resistance to multiple antimicrobial classes.",
+    "dropped": {
+      "antibiotics": [
+        "other antibiotics"
+      ]
+    },
+    "sample_source": "patients"
+  },
+  "40137783": {
+    "pathogens": [
+      "Proteus mirabilis"
+    ],
+    "antibiotics": [
+      "chloramphenicol",
+      "trimethoprim/sulfamethoxazole",
+      "aztreonam/avibactam"
+    ],
+    "antibiotic_classes": [
+      "carbapenems",
+      "aminoglycosides",
+      "fluoroquinolones"
+    ],
+    "resistance_genes": [
+      "blaNDM-1",
+      "blaVEB-6",
+      "armA"
+    ],
+    "mechanisms": [
+      "carbapenemase production (NDM-1)",
+      "methyltransferase production (ArmA)"
+    ],
+    "countries": [
+      "Tunisia"
+    ],
+    "study_type": "clinical",
+    "key_finding": "NDM-1-producing Proteus mirabilis caused an outbreak at Sousse Hospital in Tunisia.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "40160473": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "blaKPC-3",
+      "blaVIM-1",
+      "blaNDM-7"
+    ],
+    "mechanisms": [],
+    "countries": [
+      "Italy"
+    ],
+    "study_type": "clinical",
+    "key_finding": "A new NDM-7-producing Escherichia coli strain was identified in Northern Italy.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "40237495": {
+    "pathogens": [
+      "Pseudomonas aeruginosa"
+    ],
+    "antibiotics": [
+      "ceftolozane-tazobactam",
+      "ceftazidime-avibactam",
+      "imipenem-relebactam",
+      "meropenem-vaborbactam",
+      "cefepime-enmetazobactam",
+      "aztreonam-avibactam"
+    ],
+    "antibiotic_classes": [
+      "beta-lactams"
+    ],
+    "resistance_genes": [],
+    "mechanisms": [
+      "genomic mutations leading to the overexpression of efflux pumps",
+      "intrinsic AmpC-β-lactamase production",
+      "reduced permeability",
+      "acquisition of plasmid-mediated carbapenemases and/or extended-scalar-β-lactamases (ESBLs)"
+    ],
+    "countries": [],
+    "study_type": "clinical",
+    "key_finding": "Carbapenemase/ESBL-producing-carbapenem-resistant-Pseudomonas aeruginosa (CP/ESBL-CRPA) cannot be differentiated from non-CP/ESBL-CRPA based solely on conventional β-lactam antibiotic susceptibility testing results.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "40334840": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "Klebsiella quasipneumoniae"
+    ],
+    "antibiotics": [
+      "colistin"
+    ],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "mcr-1",
+      "NDM-1",
+      "CTX-M-15"
+    ],
+    "mechanisms": [
+      "mgrB inactivation",
+      "carbapenemase (NDM-1) production",
+      "extended-spectrum β-lactamases (CTX-M-15) production"
+    ],
+    "countries": [
+      "Mexico"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Colistin-resistant Klebsiella pneumoniae species complex isolates were identified in Mexico, with a high prevalence of NDM-1 carbapenemase.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "40520176": {
+    "pathogens": [
+      "Klebsiella pneumoniae"
+    ],
+    "antibiotics": [
+      "cefiderocol",
+      "ceftazidime-avibactam",
+      "aztreonam",
+      "clavulanate",
+      "amoxicillin-clavulanate"
+    ],
+    "antibiotic_classes": [
+      "carbapenems",
+      "beta-lactams"
+    ],
+    "resistance_genes": [
+      "blaNDM-5",
+      "blaCTX-M-15",
+      "blaKPC-2",
+      "blaSHV-231",
+      "fstI"
+    ],
+    "mechanisms": [
+      "carbapenemase",
+      "extended-spectrum β-lactamase",
+      "non-synonymous mutation in PBP3",
+      "sulfhydryl variable β-lactamase variant",
+      "reduced susceptibility to aztreonam-avibactam"
+    ],
+    "countries": [],
+    "study_type": "clinical",
+    "key_finding": "Pan-drug-resistant Klebsiella pneumoniae isolates were identified in a single hospital, with whole-genome sequencing revealing specific resistance genes and mutations.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "40653437": {
+    "pathogens": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae",
+      "Citrobacter freundii",
+      "Pantoea calida"
+    ],
+    "antibiotics": [
+      "aztreonam",
+      "avibactam"
+    ],
+    "antibiotic_classes": [
+      "carbapenems"
+    ],
+    "resistance_genes": [],
+    "mechanisms": [
+      "PB13 insertion in association with AmpC-type β-lactamase",
+      "0-5 single-nucleotide polymorphisms"
+    ],
+    "countries": [
+      "Singapore"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Aztreonam-avibactam resistance was observed in E. coli and P. rettgeri isolates, with higher rates seen in NDM-OXA-48-like dual-carbapenemase-producing strains.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "40980011": {
+    "pathogens": [
+      "Morganella morganii"
+    ],
+    "antibiotics": [
+      "imipenem",
+      "meropenem",
+      "ertapenem"
+    ],
+    "antibiotic_classes": [],
+    "resistance_genes": [
+      "blaTEM",
+      "blaCTX-M-1"
+    ],
+    "mechanisms": [
+      "specific PBP mutations",
+      "low expression of lpoA and lpoB genes"
+    ],
+    "countries": [
+      "China"
+    ],
+    "study_type": "clinical",
+    "key_finding": "Morganella morganii isolates commonly exhibited non-susceptibility to imipenem but remained susceptible to meropenem and ertapenem, with low expression of PBP activator genes (lpoA and lpoB) and specific PBP mutations being the primary mechanisms of resistance.",
+    "dropped": {},
+    "sample_source": "patients"
+  },
+  "41159002": {
+    "pathogens": [
+      "Escherichia coli"
+    ],
+    "antibiotics": [
+      "fosfomycin"
+    ],
+    "antibiotic_classes": [
+      "carbapenems",
+      "sulfonamides",
+      "aminoglycosides"
+    ],
+    "resistance_genes": [
+      "blaNDM-5",
+      "blaNDM-13",
+      "fosA3"
+    ],
+    "mechanisms": [
+      "bla NDM-mediated carbapenem resistance",
+      "fosA3-mediated fosfomycin resistance",
+      "co-carriage of ESBL genes"
+    ],
+    "countries": [
+      "China"
+    ],
+    "study_type": "clinical",
+    "key_finding": "This study identified the predominant mechanism of carbapenem resistance in CREc isolates from a tertiary hospital in the Dabie Mountains region as mediated by bla NDM-5.",
+    "dropped": {},
+    "sample_source": "patients"
+  }
+}

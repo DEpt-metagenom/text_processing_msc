@@ -1,0 +1,10 @@
+{
+  "pathogens": ["Escherichia coli"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": ["mcr-1.1", "mcr-3.12"],
+  "mechanisms": ["horizontal transfer", "co-occurrence of resistance genes"],
+  "study_type": "clinical",
+  "countries": ["Brazil"],
+  "key_finding": "The mcr-1.1 gene in E. coli isolates from Brazil is spreading mainly by horizontal transfer of the IncX4 plasmid, with a co-occurrence of mcr-1.1 and mcr-3.12 highlighting pig farming as an important reservoir of colistin resistance."
+}

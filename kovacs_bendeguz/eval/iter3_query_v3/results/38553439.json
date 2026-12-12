@@ -1,0 +1,26 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Enterobacter hormaechei",
+    "Acinetobacter baumannii",
+    "Serratia marcescens",
+    "Leclercia adecarboxylata"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "blaCTX-M-15",
+    "blaNDM",
+    "blaOXA-48-like",
+    "blaKPC"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Pakistan",
+    "Bangladesh",
+    "Ethiopia"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Higher prevalence of carbapenemases is observed in Pakistan, Bangladesh, and Ethiopia compared to other countries.",
+  "dropped": {}
+}

@@ -1,0 +1,38 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [
+    "colistin",
+    "tigecycline"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "mcr-1",
+    "tetA",
+    "tetE",
+    "tetX",
+    "blaCTX-M-55",
+    "blaCIT",
+    "blaCTX-M-15",
+    "blaCTX-M-65",
+    "blaSHV-27",
+    "blaOXA-5/10-like",
+    "blaDHA",
+    "blaEBC",
+    "narrow-spectrum blaTEM"
+  ],
+  "mechanisms": [
+    "colistin resistance",
+    "pAmpC production",
+    "CTX-M-55 production",
+    "unidentified CTX-M variants"
+  ],
+  "countries": [
+    "Peru"
+  ],
+  "study_type": "environmental",
+  "key_finding": "This study found that over 93% of Escherichia coli isolates from marketed meat samples in Peru were multi-drug resistant and contained colistin-resistant strains.",
+  "dropped": {},
+  "sample_source": "non_human"
+}

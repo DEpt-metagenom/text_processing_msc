@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "We selected 603 isolates (528 Enterobacterales, 18 Pseudomonas aeruginosa, and 57 Acinetobacter spp.) from a collection of Gram-negative clinical isolates collected during a Japan Antimicrobial Resistance Bacterial Surveillance program"
+}

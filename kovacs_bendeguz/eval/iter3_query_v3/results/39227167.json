@@ -1,0 +1,21 @@
+{
+  "pathogens": [
+    "Klebsiella oxytoca complex",
+    "Serratia fonticola",
+    "Pseudomonas aeruginosa"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "CTX-M-1",
+    "FONA-2",
+    "VIM metallo-beta-lactamase"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Slovenia"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Bacteria with ESBL and CP genes can be present in landfill-associated waters.",
+  "dropped": {}
+}

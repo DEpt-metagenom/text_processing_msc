@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Ten isolates were recovered from canine and nine from feline animals."
+}

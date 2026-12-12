@@ -1,0 +1,10 @@
+{
+  "key_finding": "NDM-producing Enterobacterales were identified for the first time in companion animals from Argentina, with K. pneumoniae, E. coli, and E. cloacae complex being the most common species.",
+  "pathogens": ["Klebsiella pneumoniae", "Escherichia coli", "Enterobacter cloacae"],
+  "antibiotics": ["β-lactams", "aminoglycosides", "colistin", "tigecycline", "fosfomycin", "nitrofurantoin", "minocycline", "chloramphenicol", "doxycycline", "enrofloxacin", "ciprofloxacin", "trimethoprim/sulfamethoxazole"],
+  "antibiotic_classes": ["β-lactams", "aminoglycosides"],
+  "resistance_genes": ["blaNDM"],
+  "mechanisms": ["carbapenemase production"],
+  "study_type": "clinical",
+  "countries": ["Argentina"]
+}

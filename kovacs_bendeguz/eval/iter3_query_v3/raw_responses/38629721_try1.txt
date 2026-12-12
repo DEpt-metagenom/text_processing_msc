@@ -1,0 +1,37 @@
+{
+  "pathogens": ["Escherichia coli"],
+  "antibiotics": [
+    "colistin",
+    "quinolones"
+  ],
+  "antibiotic_classes": [
+    "polymyxins",
+    "quinolones"
+  ],
+  "resistance_genes": [
+    "mcr-1",
+    "mcr-2",
+    "mcr-3",
+    "mcr-4",
+    "mcr-5",
+    "qnrA",
+    "qnrB",
+    "qnrC",
+    "qnrD",
+    "qnrE1",
+    "qnrVC",
+    "qnrS",
+    "aac(6')-Ib-cr",
+    "qepA",
+    "oqxAB"
+  ],
+  "mechanisms": [
+    "mobile colistin resistance (MCR)",
+    "plasmid-mediated quinolone resistance (PMQR)"
+  ],
+  "study_type": "clinical",
+  "countries": [
+    "China"
+  ],
+  "key_finding": "Continuous surveillance of PMQR and MCR variants in bacteria is required to implement control and prevention strategies."
+}

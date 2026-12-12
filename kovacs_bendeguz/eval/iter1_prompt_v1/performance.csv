@@ -1,0 +1,6 @@
+doc_id,model,chars,prompt_tokens,output_tokens,seconds,tokens_per_sec,attempt,ok_json,error
+38949706,qwen2.5:3b,531,453,127,5.4,87.2,1,True,
+38890478,qwen2.5:3b,952,535,135,1.9,89.6,1,True,
+38986182,qwen2.5:3b,993,517,160,2.17,88.0,1,True,
+40441928,qwen2.5:3b,826,502,104,1.63,86.7,1,True,
+38696356,qwen2.5:3b,721,483,144,1.99,87.0,1,True,

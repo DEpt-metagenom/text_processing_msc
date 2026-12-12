@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Between 2018 and 2022, 33 CREc isolates were obtained from 33 patients at a tertiary hospital in the Dabie Mountains region of China."
+}

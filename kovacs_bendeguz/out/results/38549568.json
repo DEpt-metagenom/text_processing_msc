@@ -1,0 +1,18 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "blaTEM"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Indonesia"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The blaTEM gene was detected in 2 out of 8 multidrug-resistant Escherichia coli isolates from bat excrements, indicating a potential for wild animals to spread extended-spectrum β-lactamase (ESBL) resistance genes.",
+  "dropped": {},
+  "sample_source": "patients"
+}

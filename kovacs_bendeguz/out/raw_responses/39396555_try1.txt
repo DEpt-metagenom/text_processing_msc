@@ -1,0 +1,10 @@
+{
+  "key_finding": "Pandrug-resistant Klebsiella pneumoniae isolated from Ukrainian war victims are highly virulent.",
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": ["carbapenems", "cephalosporins", "colistin"],
+  "antibiotic_classes": ["carbapenems", "cephalosporins"],
+  "resistance_genes": ["pmrB", "phoP"],
+  "mechanisms": ["multiple virulence genes", "iucA", "peg-344", "rmpA", "rmpC", "rmpD"],
+  "study_type": "clinical",
+  "countries": ["Ukraine"]
+}

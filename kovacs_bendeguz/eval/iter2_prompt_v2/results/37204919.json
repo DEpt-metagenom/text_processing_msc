@@ -1,0 +1,16 @@
+{
+  "pathogens": [
+    "Shigella flexneri"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "countries": [
+    "USA",
+    "California"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Extensively Drug-Resistant Shigella flexneri was identified in an immunocompetent man who has sex with men, and whole-genome sequencing helped to comprehensively profile bacterial drug resistance.",
+  "dropped": {}
+}

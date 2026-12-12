@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "The study characterized four carbapenemase-producing E. coli (CP-Ec) isolated from human samples."
+}

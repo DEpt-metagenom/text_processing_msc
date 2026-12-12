@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Carbapenem-resistant K. pneumoniae isolates from patients on the ICU of a university hospital of Buenos Aires were studied during the period 2019-22."
+}

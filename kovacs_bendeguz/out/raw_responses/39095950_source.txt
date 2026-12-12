@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Seventy-five non-duplicate clinical K. pneumoniae strains were isolated from urine, blood, sputum, and wound samples."
+}

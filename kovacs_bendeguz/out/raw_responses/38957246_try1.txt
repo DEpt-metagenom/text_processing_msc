@@ -1,0 +1,10 @@
+{
+  "key_finding": "The study found no evidence of plasmid-mediated colistin resistance genes (mcr-1 to mcr-8) among carbapenem-resistant Enterobacterales isolates.",
+  "pathogens": ["Klebsiella pneumoniae", "Proteus mirabilis", "Escherichia coli"],
+  "antibiotics": ["colistin", "meropenem"],
+  "antibiotic_classes": [],
+  "resistance_genes": ["mcr-1", "mcr-2", "mcr-3", "mcr-4", "mcr-5", "mcr-6", "mcr-7", "mcr-8"],
+  "mechanisms": ["unknown resistance mechanisms"],
+  "study_type": "clinical",
+  "countries": []
+}

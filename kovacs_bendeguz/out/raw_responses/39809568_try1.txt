@@ -1,0 +1,10 @@
+{
+  "key_finding": "The study found that E. coli isolates from Brazil carrying the mcr-1.1 gene spread mainly through horizontal transfer of a specific IncX4 plasmid.",
+  "pathogens": ["Escherichia coli"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": ["mcr-1.1", "mcr-3.12"],
+  "mechanisms": ["horizontal transfer", "multidrug resistance"],
+  "study_type": "clinical",
+  "countries": ["Brazil"]
+}

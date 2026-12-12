@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "Groundwater, rainwater, and leachate associated with a single landfill were analysed to detect extended-scarc beta-lactamase (ESBL)-producing and carbapenemase (CP)-producing bacteria."
+}

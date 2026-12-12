@@ -1,0 +1,31 @@
+{
+  "pathogens": [
+    "Proteus mirabilis"
+  ],
+  "antibiotics": [
+    "chloramphenicol",
+    "trimethoprim/sulfamethoxazole",
+    "aztreonam/avibactam"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "aminoglycosides",
+    "fluoroquinolones"
+  ],
+  "resistance_genes": [
+    "blaNDM-1",
+    "blaVEB-6",
+    "armA"
+  ],
+  "mechanisms": [
+    "carbapenemase production (NDM-1)",
+    "methyltransferase production (ArmA)"
+  ],
+  "countries": [
+    "Tunisia"
+  ],
+  "study_type": "clinical",
+  "key_finding": "NDM-1-producing Proteus mirabilis caused an outbreak at Sousse Hospital in Tunisia.",
+  "dropped": {},
+  "sample_source": "patients"
+}

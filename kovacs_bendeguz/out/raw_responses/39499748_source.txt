@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "This is the first study to demonstrate the antimicrobial resistance epidemic in Erbil, Iraq. A total of 570 patients, including 100 COVID-19 patients were tested."
+}

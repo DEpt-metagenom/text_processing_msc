@@ -1,0 +1,10 @@
+{
+  "key_finding": "A new NDM-7-producing Escherichia coli strain was identified in Northern Italy.",
+  "pathogens": ["Escherichia coli"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": ["blaKPC-3", "blaVIM-1", "blaNDM-7"],
+  "mechanisms": [],
+  "study_type": "clinical",
+  "countries": ["Italy"]
+}

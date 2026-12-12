@@ -1,0 +1,22 @@
+{
+  "pathogens": [
+    "Klebsiella oxytoca complex",
+    "Serratia fonticola",
+    "Pseudomonas aeruginosa"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "CTX-M-1",
+    "FONA-2",
+    "VIM metallo-beta-lactamase"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Slovenia"
+  ],
+  "study_type": "environmental",
+  "key_finding": "Bacteria producing extended-spectrum beta-lactamase and carbapenemase enzymes have been detected in water samples from a single landfill site.",
+  "dropped": {},
+  "sample_source": "non_human"
+}

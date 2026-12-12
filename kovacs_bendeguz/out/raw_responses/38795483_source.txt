@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "Wastewaters serve as significant reservoirs of antibiotic resistant bacteria."
+}

@@ -1,0 +1,10 @@
+{
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "study_type": "clinical",
+  "countries": ["Ireland"],
+  "key_finding": "An established clone of hypervirulent Klebsiella pneumoniae ST23 is circulating within Ireland and causing both colonization and infection of patients."
+}

@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "We report pan-drug resistant Klebsiella pneumoniae isolates from five patients in a single hospital"
+}

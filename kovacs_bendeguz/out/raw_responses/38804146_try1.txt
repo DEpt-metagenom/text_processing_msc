@@ -1,0 +1,10 @@
+{
+  "key_finding": "This study identified Escherichia coli carrying the mcr-1.1 gene from chicken meat in the United Arab Emirates, highlighting it as a potential reservoir for this colistin-resistant strain.",
+  "pathogens": ["Escherichia coli"],
+  "antibiotics": ["colistin", "CTX-M-55"],
+  "antibiotic_classes": [],
+  "resistance_genes": ["mcr-1.1", "blaCTX-M-55"],
+  "mechanisms": ["plasmid-mediated colistin resistance"],
+  "study_type": "clinical",
+  "countries": ["United Arab Emirates"]
+}

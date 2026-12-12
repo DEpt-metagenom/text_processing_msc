@@ -1,0 +1,10 @@
+{
+  "key_finding": "The study characterized 21 carbapenemase-producing Enterobacterales from a Peruvian tertiary hospital and identified multiple resistance genes.",
+  "pathogens": ["Klebsiella pneumoniae", "Enterobacter hormaechei", "Escherichia coli"],
+  "antibiotics": ["carbapenems"],
+  "antibiotic_classes": ["β-lactams"],
+  "resistance_genes": ["blaNDM-1", "blaKPC-2"],
+  "mechanisms": ["coexistence of carbapenemase-encoding genes", "PmrB(R256G) mutation associated with colistin resistance"],
+  "study_type": "clinical",
+  "countries": ["Peru"]
+}

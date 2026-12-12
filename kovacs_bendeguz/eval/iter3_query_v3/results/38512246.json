@@ -1,0 +1,22 @@
+{
+  "pathogens": [
+    "Pseudomonas aeruginosa"
+  ],
+  "antibiotics": [
+    "carbapenems",
+    "rose bengal-photodynamic antimicrobial therapy (RB-PDAT)"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "blaGES",
+    "blaVIM"
+  ],
+  "mechanisms": [
+    "type III secretion phenotype",
+    "carbapenemase resistance"
+  ],
+  "countries": [],
+  "study_type": "clinical",
+  "key_finding": "This case series highlights the concerning progression in resistance and virulence of P aeruginosa and emphasizes the need to explore alternative therapies like RB-PDAT.",
+  "dropped": {}
+}

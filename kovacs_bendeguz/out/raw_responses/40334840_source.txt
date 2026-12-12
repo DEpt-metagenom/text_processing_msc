@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "In this study, 1539 KpSC isolates were collected in Mexico from 2016 to 2021."
+}

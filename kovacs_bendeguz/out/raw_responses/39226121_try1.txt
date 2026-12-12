@@ -1,0 +1,10 @@
+{
+  "key_finding": "This study identified a high prevalence of blaCTX-M-producing Salmonella in Weifang, China, with CTX-M-55 being the most common ESBL type.",
+  "pathogens": ["Salmonella enterica", "Salmonella Enteritidis"],
+  "antibiotics": ["ampicillin", "ceftriaxone", "ceftazidime"],
+  "antibiotic_classes": ["β-lactams"],
+  "resistance_genes": ["mcr-1.1", "aph(6)-Id", "aph(3′′)-Ib", "oqxAB", "qnrB6", "qnrS1"],
+  "mechanisms": ["ISEcp1 upstream of blaCTX-M gene"],
+  "study_type": "clinical",
+  "countries": ["China"]
+}

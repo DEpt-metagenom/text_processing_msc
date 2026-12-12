@@ -1,0 +1,10 @@
+{
+  "pathogens": ["Escherichia coli", "Klebsiella pneumoniae", "Proteus mirabilis", "Pseudomonas aeruginosa", "Acinetobacter baumannii"],
+  "antibiotics": ["cefiderocol", "ceftolozane/tazobactam", "imipenem-relebactam", "ceftazidime/avibactam"],
+  "antibiotic_classes": ["carbapenems", "beta-lactams"],
+  "resistance_genes": [],
+  "mechanisms": ["genetic factors involved in resistance"],
+  "study_type": "clinical",
+  "countries": ["Japan"],
+  "key_finding": "Cefiderocol showed better antimicrobial activity than other tested antibiotics against carbapenemase-producing strains with known genomic backgrounds, including IMP-type carbapenemase-producing Enterobacterales and carbapenemase-producing nonfermentative bacteria."
+}

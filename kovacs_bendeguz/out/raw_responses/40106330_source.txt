@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Isolates were from screening swabs (n=59), invasive infections (n=18), non-invasive sites (n=12) and the hospital environment (n=1)."
+}

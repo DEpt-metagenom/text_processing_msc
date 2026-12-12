@@ -1,0 +1,33 @@
+{
+  "pathogens": [
+    "Proteus mirabilis"
+  ],
+  "antibiotics": [
+    "carbapenems",
+    "aminoglycosides",
+    "fluoroquinolones",
+    "chloramphenicol",
+    "trimethoprim/sulfamethoxazole combination",
+    "aztreonam/avibactam combination"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "aminoglycosides",
+    "fluoroquinolones"
+  ],
+  "resistance_genes": [
+    "blaNDM-1",
+    "blaArmA",
+    "blaVEB-6"
+  ],
+  "mechanisms": [
+    "NDM-1 carbapenemase production",
+    "16S rRNA methylase production (ArmA)"
+  ],
+  "countries": [
+    "Tunisia"
+  ],
+  "study_type": "clinical",
+  "key_finding": "This study described the first outbreak of NDM-1-producing P. mirabilis in Tunisia.",
+  "dropped": {}
+}

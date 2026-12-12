@@ -1,0 +1,10 @@
+{
+  "key_finding": "Multi-drug resistant Gram-negative bacteria, including Escherichia coli, Klebsiella pneumoniae, Proteus penneri, Enterobacter hormaechei, Morganella morganii, Aeromonas spp., and Wohlfahrtiimonas chitiniclastica, were isolated from poultry in the Noakhali region of Bangladesh.",
+  "pathogens": ["Escherichia coli", "Klebsiella pneumoniae", "Proteus penneri", "Enterobacter hormaechei", "Morganella morganii", "Aeromonas spp.", "Wohlfahrtiimonas chitiniclastica"],
+  "antibiotics": ["ESBL", "carbapenem", "tetracycline", "sulfonamide", "colistin"],
+  "antibiotic_classes": ["β-lactam", "carbapenems", "tet", "sul", "col"],
+  "resistance_genes": ["blaTEM", "blaSHV", "tetA", "tetB", "tetM", "tetO", "tetQ", "tetS", "tetU", "tetV", "tetW", "tetX", "tetZ", "sul1", "mcr-1"],
+  "mechanisms": ["ESBL production", "carbapenem resistance", "tetracycline resistance", "sulfonamide resistance", "colistin resistance"],
+  "study_type": "clinical",
+  "countries": ["Bangladesh"]
+}

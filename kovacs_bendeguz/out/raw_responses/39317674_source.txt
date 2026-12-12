@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "Wastewater treatment plant (WWTP) effluent substantially contributes to antibiotic resistance in receiving rivers, threatening human health."
+}

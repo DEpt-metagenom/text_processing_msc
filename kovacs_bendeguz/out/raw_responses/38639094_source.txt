@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Whole genome sequencing (WGS) of 106 OXA-48-producing K. pneumoniae isolates revealed three distinct clusters of carbapenemase-producing K. pneumoniae high-risk clones, including sequence type (ST) 45 (n = 35 isolates), ST392 (n = 32) and ST395 (n = 28), involving six, six and nine hospitals in different regions, respectively."
+}

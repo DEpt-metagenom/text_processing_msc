@@ -1,0 +1,10 @@
+{
+    "pathogens": ["Escherichia coli"],
+    "antibiotics": ["cefotaxime", "multiple classes of antibiotics"],
+    "antibiotic_classes": ["β-lactams"],
+    "resistance_genes": ["bla CTX-M", "bla TEM", "bla SHV"],
+    "mechanisms": [],
+    "study_type": "clinical",
+    "countries": ["Bangladesh"],
+    "key_finding": "Cefotaxime-resistant Escherichia coli was isolated from household floors in rural Bangladesh, with all isolates being multidrug resistant (MDR) and one isolate being extensively drug resistant (XDR)."
+}

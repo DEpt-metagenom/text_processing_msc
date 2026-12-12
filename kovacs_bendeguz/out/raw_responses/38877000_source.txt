@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "we collected 687 carbapenem-resistant strains recovered among clinical samples from 41 hospitals in nine Southern European countries (2016-2018)."
+}

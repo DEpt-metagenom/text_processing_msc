@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "The study evaluated the phenotypic and genotypic traits of mcr-1.1-harboring Escherichia coli isolates from chickens, pigs, humans, and farm environments."
+}

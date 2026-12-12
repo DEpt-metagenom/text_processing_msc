@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "We characterized a collection of IMI-like-producing Enterobacter spp. isolates (n = 112) in France."
+}

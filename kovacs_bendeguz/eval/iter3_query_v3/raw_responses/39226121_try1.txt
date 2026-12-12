@@ -1,0 +1,23 @@
+{
+  "pathogens": ["Salmonella enterica", "Salmonella Enteritidis"],
+  "antibiotics": [
+    "ampicillin",
+    "ceftriaxone",
+    "ceftazidime"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "mcr-1.1",
+    "aph(6)-Id",
+    "aph(3′′)-Ib",
+    "oqxAB",
+    "qnrB6",
+    "qnrS1"
+  ],
+  "mechanisms": ["ISEcp1"],
+  "study_type": "clinical",
+  "countries": [
+    "China"
+  ],
+  "key_finding": "Our study demonstrates that multiple resistance genes are carried by clinical isolates of Salmonella spp., with the dominant ESBL genotype being CTX-M-55, associated with ISEcp1."
+}

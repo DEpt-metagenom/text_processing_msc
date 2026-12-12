@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "A total of 185 carbapenem-resistant bacterial isolates were obtained from 2298 cloacal swabs from broiler breeders and their offspring within a production cycle."
+}

@@ -1,0 +1,10 @@
+{
+    "pathogens": ["Escherichia coli", "Enterobacteriaceae"],
+    "antibiotics": ["carbapenems", "ESBLs", "ciprofloxacin", "colistin"],
+    "antibiotic_classes": ["carbapenems", "beta-lactams", "quinolones", "polymyxins"],
+    "resistance_genes": ["blaCTX-M-group 1", "blaCTX-M-group 9", "mcr-1"],
+    "mechanisms": ["ESBL production", "OXA-181 and CMY-141 carbapenemases", "chromosomal blaCTX-M-15", "chromosomal mcr-1"],
+    "study_type": "clinical",
+    "countries": ["Ireland"],
+    "key_finding": "Mute swans are a reservoir for drug-resistant Enterobacterales and ARGs of clinical importance, potentially serving as a sentinel species for antimicrobial resistance surveillance in wildlife."
+}

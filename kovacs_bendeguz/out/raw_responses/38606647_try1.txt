@@ -1,0 +1,10 @@
+{
+  "key_finding": "The study identified the presence of various β-lactamase genes and resistance mechanisms, including blaCMY-2 and mcr-10-1, which pose a risk for pan-resistant post-surgical infections.",
+  "pathogens": ["E. coli", "K. pneumoniae"],
+  "antibiotics": ["carbapenems", "ampicillin", "cephalosporins", "colistin"],
+  "antibiotic_classes": ["β-lactams", "carbenicillin", "aztreonam", "polymyxins"],
+  "resistance_genes": ["blaCMY-2", "mcr-10-1"],
+  "mechanisms": ["ESBL production", "pAmpC β-lactamase genes", "mobile colistin resistance genes"],
+  "study_type": "clinical",
+  "countries": []
+}

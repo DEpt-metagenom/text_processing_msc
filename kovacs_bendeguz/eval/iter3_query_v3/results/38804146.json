@@ -1,0 +1,20 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [
+    "colistin"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "mcr-1.1",
+    "blaCTX-M-55"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "United Arab Emirates"
+  ],
+  "study_type": "clinical",
+  "key_finding": "This study highlights for the first time chicken meat as a potential reservoir of mcr-1.1 carrying E. coli in the UAE.",
+  "dropped": {}
+}

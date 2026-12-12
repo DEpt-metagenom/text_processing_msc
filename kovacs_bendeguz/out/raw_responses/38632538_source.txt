@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "The respiratory isolates of K. pneumoniae obtained from Orang Ulu and Orang Asli communities in Malaysian Borneo and Peninsular Malaysia respectively."
+}

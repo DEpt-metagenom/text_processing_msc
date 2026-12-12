@@ -1,0 +1,26 @@
+{
+  "pathogens": [
+    "Morganella morganii"
+  ],
+  "antibiotics": [
+    "imipenem",
+    "meropenem",
+    "ertapenem"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "blaTEM",
+    "blaCTX-M-1"
+  ],
+  "mechanisms": [
+    "specific PBP mutations",
+    "low expression of lpoA and lpoB genes"
+  ],
+  "countries": [
+    "China"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Morganella morganii isolates commonly exhibited non-susceptibility to imipenem but remained susceptible to meropenem and ertapenem, with low expression of PBP activator genes (lpoA and lpoB) and specific PBP mutations being the primary mechanisms of resistance.",
+  "dropped": {},
+  "sample_source": "patients"
+}

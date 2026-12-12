@@ -1,0 +1,25 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [
+    "cefotaxime",
+    "multiple classes of antibiotics"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "blaCTX-M",
+    "blaTEM",
+    "blaSHV"
+  ],
+  "mechanisms": [
+    "ESBL production"
+  ],
+  "countries": [
+    "Bangladesh"
+  ],
+  "study_type": "environmental",
+  "key_finding": "Cefotaxime-resistant Escherichia coli was isolated from 71% of households' floor swabs in rural Bangladesh, and all isolates were multidrug resistant.",
+  "dropped": {},
+  "sample_source": "non_human"
+}

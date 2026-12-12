@@ -1,0 +1,25 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Klebsiella pneumoniae st258"
+  ],
+  "antibiotics": [
+    "ceftazidime/avibactam",
+    "colistin"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "polymyxins"
+  ],
+  "resistance_genes": [],
+  "mechanisms": [
+    "NDM-5 production",
+    "plasmid-mediated"
+  ],
+  "countries": [
+    "Argentina"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Our study describes the first outbreak of NDM5-KpST258 at an ICU in Argentina, remarkably associated with considerable changes in the carbapenemase epidemiology.",
+  "dropped": {}
+}

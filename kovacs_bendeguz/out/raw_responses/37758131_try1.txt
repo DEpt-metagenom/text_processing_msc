@@ -1,0 +1,10 @@
+{
+  "key_finding": "Conjugative plasmids facilitate the transmission of tmexCD2-to-prJ among carbapenem-resistant Klebsiella pneumoniae isolates from different sequence types.",
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": ["tigecycline", "carbapenem", "colistin", "tigecycline", "carbapenem", "mcr-8.2", "blaNDM-1", "blaKPC-2"],
+  "antibiotic_classes": ["glycopeptides", "carbapenems", "aminoglycosides"],
+  "resistance_genes": ["tmexCD2-toprJ2", "blaKPC-2", "mcr-8.2", "blaNDM-1"],
+  "mechanisms": ["conjugative transmission", "transformation"],
+  "study_type": "clinical",
+  "countries": ["China"]
+}

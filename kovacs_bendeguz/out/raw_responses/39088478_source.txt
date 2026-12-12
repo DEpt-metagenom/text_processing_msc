@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "To assess the prevalence of multi-drug resistant (MDR) Gram-negative bacteria in poultry chicks, we sought to isolate and identify strains carrying antimicrobial resistance genes."
+}

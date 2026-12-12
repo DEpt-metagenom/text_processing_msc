@@ -1,0 +1,26 @@
+{
+  "pathogens": [
+    "Klebsiella oxytoca",
+    "Enterobacter"
+  ],
+  "antibiotics": [
+    "meropenem",
+    "imipenem",
+    "biapenem"
+  ],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaIMP-1",
+    "blaIMP-6"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Japan"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The study identified 8 carbapenemase-producing Enterobacterales (CPE) isolates at Okayama University Hospital over a five-year period.",
+  "dropped": {},
+  "sample_source": "patients"
+}

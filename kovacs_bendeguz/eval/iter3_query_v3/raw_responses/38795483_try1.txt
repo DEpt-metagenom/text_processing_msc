@@ -1,0 +1,10 @@
+{
+  "pathogens": ["esbl-producing bacteria", "E. coli", "Klebsiella pneumoniae"],
+  "antibiotics": ["β-lactams", "carbenicillin", "ceftriaxone", "ciprofloxacin", "gentamicin", "imipenem", "meropenem", "tetracycline"],
+  "antibiotic_classes": ["β-lactam", "carbapenems", "quinolones", "lincosamides", "tetrahydronaphthoquinone"],
+  "resistance_genes": ["blaSHV", "blaTEM", "blaCTX-M", "aac(6')-Ib-cr", "qnrS"],
+  "mechanisms": ["multidrug resistance", "horizontal gene transfer", "plasmid-mediated"],
+  "study_type": "clinical",
+  "countries": ["Nepal"],
+  "key_finding": "The study revealed the prevalence of ESBL-producing bacteria and associated resistance genes in wastewaters and river water, highlighting the need for effective strategies to mitigate antibiotic resistance."
+}

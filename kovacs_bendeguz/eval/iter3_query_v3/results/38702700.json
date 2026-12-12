@@ -1,0 +1,37 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Escherichia coli",
+    "Enterobacter cloacae complex"
+  ],
+  "antibiotics": [
+    "β-lactams",
+    "aminoglycosides",
+    "colistin",
+    "tigecycline",
+    "fosfomycin",
+    "nitrofurantoin",
+    "minocycline",
+    "chloramphenicol",
+    "doxycycline",
+    "enrofloxacin",
+    "ciprofloxacin",
+    "trimethoprim/sulfamethoxazole"
+  ],
+  "antibiotic_classes": [
+    "β-lactams",
+    "aminoglycosides"
+  ],
+  "resistance_genes": [
+    "blaNDM"
+  ],
+  "mechanisms": [
+    "carbapenemase production"
+  ],
+  "countries": [
+    "Argentina"
+  ],
+  "study_type": "clinical",
+  "key_finding": "This is the first description of NDM-producing E. cloacae complex isolates recovered from cats, and some major clones among K. pneumoniae and E. coli were observed.",
+  "dropped": {}
+}

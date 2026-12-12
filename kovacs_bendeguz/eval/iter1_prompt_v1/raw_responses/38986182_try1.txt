@@ -1,0 +1,10 @@
+{
+  "pathogens": [],
+  "antibiotics": ["meropenem", "colistin"],
+  "antibiotic_classes": ["carbapenems", "polymyxins"],
+  "resistance_genes": ["blaKPC-2", "mcr-1", "mecA"],
+  "mechanisms": ["carbapenemase production", "efflux pump", "target modification"],
+  "study_type": "review",
+  "countries": [],
+  "key_finding": "Antimicrobial peptides have encouraging antibacterial properties and are currently employed in the clinical treatment of pathogen infection, but their use is limited by resistance mechanisms such as carbapenemase production, efflux pumps, and target modification."
+}

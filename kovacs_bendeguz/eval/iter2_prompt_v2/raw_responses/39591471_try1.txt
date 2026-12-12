@@ -1,0 +1,10 @@
+{
+  "pathogens": [],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "study_type": "other",
+  "countries": [],
+  "key_finding": "The abstract does not provide information about bacterial pathogens, antibiotics, antibiotic classes, resistance genes, mechanisms of resistance, study type, countries or a key finding related to antibiotic resistance."
+}

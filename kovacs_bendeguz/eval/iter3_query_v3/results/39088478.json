@@ -1,0 +1,42 @@
+{
+  "pathogens": [
+    "Escherichia coli",
+    "Klebsiella pneumoniae",
+    "Proteus penneri",
+    "Enterobacter hormaechei",
+    "Morganella morganii",
+    "Aeromonas spp.",
+    "Wohlfahrtiimonas chitiniclastica"
+  ],
+  "antibiotics": [
+    "tetracycline",
+    "sulfonamide",
+    "colistin"
+  ],
+  "antibiotic_classes": [
+    "carbapenem class",
+    "tetracycline class",
+    "sulfa class",
+    "colistin class"
+  ],
+  "resistance_genes": [
+    "blaTEM",
+    "blaSHV",
+    "tetA",
+    "tetB",
+    "sul1",
+    "mcr-1",
+    "sul2"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Bangladesh"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The study identified various multi-drug resistant (MDR) and pan-drug-resistant bacteria in poultry chickens from Bangladesh, including new isolates of M. morganii, E. hormaechei, and W. chitiniclastica.",
+  "dropped": {
+    "antibiotics": [
+      "carbapenems"
+    ]
+  }
+}

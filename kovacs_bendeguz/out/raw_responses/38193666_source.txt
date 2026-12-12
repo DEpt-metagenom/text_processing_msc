@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "21 consecutive, unique clinical isolates of CPE collected in 2018 at a tertiary hospital in Lima, Peru."
+}

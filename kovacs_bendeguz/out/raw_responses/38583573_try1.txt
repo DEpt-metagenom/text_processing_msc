@@ -1,0 +1,10 @@
+{
+  "key_finding": "Nine carbapenemase-producing Klebsiella pneumoniae ST307 clinical isolates from Buenos Aires were characterized genetically, revealing diverse resistance mechanisms including mutations and new combinations of carbapenemases.",
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": ["ß-lactams", "fluoroquinolones", "ceftazidime/avibactam (CZA)"],
+  "antibiotic_classes": ["ß-lactams", "carbapenems", "fluoroquinolones"],
+  "resistance_genes": ["blaSHV-28", "GyrA-83I/ParC-80I", "blaKPC-3", "blaKPC-2+blaCTX-M-15", "blaNDM-1+blaCMY-6", "blaNDM-5+blaCTX-M-15"],
+  "mechanisms": ["mutations in blaSHV-28 and GyrA-83I/ParC-80I", "carbapenemase coding genes", "blaKPC-3", "blaKPC-2+blaCTX-M-15", "blaNDM-1+blaCMY-6", "blaNDM-5+blaCTX-M-15"],
+  "study_type": "clinical",
+  "countries": ["Argentina"]
+}

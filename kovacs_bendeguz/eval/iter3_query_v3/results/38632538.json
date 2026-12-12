@@ -1,0 +1,24 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Klebsiella variicola subsp. variicola",
+    "Klebsiella quasipneumoniae subsp. similipneumoniae"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "yersiniabactin",
+    "colibactin",
+    "aerobactin",
+    "rmpADC"
+  ],
+  "mechanisms": [
+    "hypervirulent"
+  ],
+  "countries": [
+    "Malaysia"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Most isolates were KpSC1, ST23, one of the most common sequence types and previously found in cases of K. pneumoniae infection.",
+  "dropped": {}
+}
