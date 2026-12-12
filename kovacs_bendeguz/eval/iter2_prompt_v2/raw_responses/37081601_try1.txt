@@ -1,0 +1,10 @@
+{
+    "pathogens": ["Mycobacterium tuberculosis complex"],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [],
+    "mechanisms": [],
+    "study_type": "other",
+    "countries": ["Moldova"],
+    "key_finding": "No nosocomial transmission events of multidrug-resistant/rifampin-resistant strains of Mycobacterium tuberculosis complex were detected in the study."
+}

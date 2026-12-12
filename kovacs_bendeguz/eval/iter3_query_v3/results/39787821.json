@@ -1,0 +1,28 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [
+    "cefiderocol",
+    "ceftazidime/avibactam",
+    "aztreonam"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "β-lactams"
+  ],
+  "resistance_genes": [
+    "blaNDM-5",
+    "blaCTX-M-15"
+  ],
+  "mechanisms": [
+    "metallo-β-lactamases",
+    "OXA-48 carbapenemase"
+  ],
+  "countries": [
+    "Palestine"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The proportion of CRKP among all K. pneumoniae from bloodstream infection in Gaza Strip is high (40%) and mainly associated with the blaNDM-5-positive high-risk clone ST147.",
+  "dropped": {}
+}

@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Isolates were obtained from human blood and urinary tract infections in patients in the United States."
+}

@@ -1,0 +1,26 @@
+{
+  "pathogens": [
+    "Pseudomonas aeruginosa"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaNDM",
+    "blaGES",
+    "blaVIM",
+    "blaIMP"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Turkey"
+  ],
+  "study_type": "clinical",
+  "key_finding": "A significant number (22%) of carbapenem-resistant Pseudomonas aeruginosa isolates from secondary care hospitals in Turkey carried carbapenemase genes, with the NDM gene being responsible for multidrug resistance.",
+  "dropped": {
+    "antibiotics": [
+      "carbapenems"
+    ]
+  }
+}

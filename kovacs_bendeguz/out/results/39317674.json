@@ -1,0 +1,29 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [
+    "colistin"
+  ],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaTEM-1",
+    "blaCTX-M-15",
+    "blaNDM-5",
+    "blaOXA-48",
+    "pmrA",
+    "pmrB"
+  ],
+  "mechanisms": [
+    "mutations in the pmrA and pmrB genes",
+    "multidrug resistance",
+    "virulence genes"
+  ],
+  "countries": [],
+  "study_type": "environmental",
+  "key_finding": "Colistin-resistant carbapenemase-producing Klebsiella pneumoniae (Co-CRKP) isolates in a river receiving wastewater treatment plant effluent were characterized for their resistance genes, antibiotic susceptibility patterns, and pathogenic potential.",
+  "dropped": {},
+  "sample_source": "non_human"
+}

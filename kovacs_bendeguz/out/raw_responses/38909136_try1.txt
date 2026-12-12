@@ -1,0 +1,10 @@
+{
+  "key_finding": "Klebsiella pneumoniae, Escherichia coli, Acinetobacter baumannii, and Pseudomonas aeruginosa were the predominant carbapenemase-producing Gram-negative bacteria (CPGNB) in Henan, with KPC and NDM being the most common carbapenemases.",
+  "pathogens": ["Klebsiella pneumoniae", "Escherichia coli", "Acinetobacter baumannii", "Pseudomonas aeruginosa"],
+  "antibiotics": ["carbapenems"],
+  "antibiotic_classes": ["carbapenems"],
+  "resistance_genes": ["KPC", "NDM"],
+  "mechanisms": [],
+  "study_type": "clinical",
+  "countries": ["China"]
+}

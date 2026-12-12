@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "A total of 170 M. morganii clinical isolates were collected from the First Affiliated Hospital of Wenzhou Medical University (Wenzhou, China) between January 2016 and December 2017."
+}

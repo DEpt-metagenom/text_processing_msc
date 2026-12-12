@@ -1,0 +1,10 @@
+{
+  "key_finding": "Enterobacter isolates from patients in the United States contained a wide range of antimicrobial resistance genes, including AmpC class blaACT alleles and carbapenemase genes.",
+  "pathogens": ["E. hormaechei", "E. asburiae", "E. bugandensis", "E. kobei", "E. ludwigii", "E. roggenkampii"],
+  "antibiotics": ["ertapenem", "imipenem", "meropenem", "cefepime"],
+  "antibiotic_classes": ["carbapenems"],
+  "resistance_genes": ["blaACT", "blaMIR-5", "blaKPC", "blaNDM"],
+  "mechanisms": ["alterations in ompC genes", "presence of various virulence genes"],
+  "study_type": "clinical",
+  "countries": ["United States"]
+}

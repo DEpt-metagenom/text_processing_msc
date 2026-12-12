@@ -1,0 +1,34 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [
+    "tigecycline",
+    "carbapenem",
+    "colistin",
+    "mcr-8.2",
+    "blaNDM-1",
+    "blaKPC-2"
+  ],
+  "antibiotic_classes": [
+    "tetracyclines",
+    "carbapenems",
+    "polymyxins"
+  ],
+  "resistance_genes": [
+    "tmexCD2-toprJ2",
+    "mcr-8.2",
+    "blaNDM-1",
+    "blaKPC-2"
+  ],
+  "mechanisms": [
+    "conjugative transmission",
+    "transmission via plasmids"
+  ],
+  "countries": [
+    "China"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Conjugative transmission of the IncFrepB(R1701) plasmid co-harboring tmexCD2-toprJ2 and blaKPC-2 among clinical CRKP isolates belonging to different STs (ST2667, ST978 and ST147) revealed further propagation of tmexCD-toprJ among K. pneumoniae.",
+  "dropped": {}
+}

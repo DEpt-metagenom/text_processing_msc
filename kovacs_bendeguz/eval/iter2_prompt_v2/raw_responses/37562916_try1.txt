@@ -1,0 +1,10 @@
+{
+  "pathogens": ["MTB"],
+  "antibiotics": ["isoniazid", "rifampicin", "fluoroquinolones", "second-line injectables"],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "study_type": "other",
+  "countries": [],
+  "key_finding": "The use of Whole genome sequencing (WGS) platform demonstrates the exceptional potential for reliable and comprehensive resistance prediction for MTB isolates, by multiple gene regions or whole genome sequence analysis allowing for accurate clinical decisions."
+}

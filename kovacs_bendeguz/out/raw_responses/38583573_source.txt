@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Nine carbapenemase-producing Klebsiella pneumoniae ST307 (Kp-ST307) clinical isolates recovered in Buenos Aires during 2017 to 2021"
+}

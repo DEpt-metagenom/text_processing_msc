@@ -1,0 +1,28 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [
+    "colistin",
+    "carbapenem"
+  ],
+  "antibiotic_classes": [
+    "colistins",
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaTEM-1",
+    "blaCTX-M-15",
+    "blaNDM-5",
+    "blaOXA-48",
+    "pmrA",
+    "pmrB"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "India"
+  ],
+  "study_type": "clinical",
+  "key_finding": "High-risk Klebsiella pneumoniae clones carrying multidrug resistance and virulence genes have spread from hospital settings into aquatic environments via WWTP effluent.",
+  "dropped": {}
+}

@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Of 24 carbapenem-resistant Enterobacterales isolated during the study period, we identified 8 CPE isolates harboring blaIMP-1 (5 isolates) and blaIMP-6 genes (3 isolates)."
+}

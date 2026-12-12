@@ -1,0 +1,35 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [
+    "cefiderocol",
+    "ceftazidime-avibactam",
+    "aztreonam",
+    "clavulanate",
+    "amoxicillin-clavulanate"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "beta-lactams"
+  ],
+  "resistance_genes": [
+    "blaNDM-5",
+    "blaCTX-M-15",
+    "blaKPC-2",
+    "blaSHV-231",
+    "fstI"
+  ],
+  "mechanisms": [
+    "carbapenemase",
+    "extended-spectrum β-lactamase",
+    "non-synonymous mutation in PBP3",
+    "sulfhydryl variable β-lactamase variant",
+    "reduced susceptibility to aztreonam-avibactam"
+  ],
+  "countries": [],
+  "study_type": "clinical",
+  "key_finding": "Pan-drug-resistant Klebsiella pneumoniae isolates were identified in a single hospital, with whole-genome sequencing revealing specific resistance genes and mutations.",
+  "dropped": {},
+  "sample_source": "patients"
+}

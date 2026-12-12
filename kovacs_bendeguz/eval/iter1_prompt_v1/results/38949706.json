@@ -1,0 +1,20 @@
+{
+  "pathogens": [],
+  "antibiotics": [
+    "meropenem",
+    "colistin"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "polymyxins"
+  ],
+  "resistance_genes": [
+    "blaKPC-2",
+    "mcr-1",
+    "mecA"
+  ],
+  "mechanisms": [],
+  "countries": [],
+  "study_type": "other",
+  "key_finding": "The technique of phylogenetic survival analysis can predict the emergence of key traits in currently circulating strains, such as drug resistance in Mycobacterium tuberculosis."
+}

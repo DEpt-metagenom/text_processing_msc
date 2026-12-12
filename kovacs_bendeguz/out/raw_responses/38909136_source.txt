@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "MDRGNB were collected from the First Affiliated Hospital of Zhengzhou University from April 2019 to February 2023."
+}

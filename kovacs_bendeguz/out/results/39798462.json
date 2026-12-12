@@ -1,0 +1,31 @@
+{
+  "pathogens": [
+    "Escherichia coli",
+    "Other enterobacterales"
+  ],
+  "antibiotics": [
+    "ciprofloxacin",
+    "colistin"
+  ],
+  "antibiotic_classes": [
+    "beta-lactam",
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaCTX-M-group 1",
+    "blaCTX-M-group 9",
+    "mcr-1"
+  ],
+  "mechanisms": [
+    "ESBL production",
+    "colistin resistance",
+    "carbapenemase production"
+  ],
+  "countries": [
+    "Ireland"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The study found that mute swans in the Greater Dublin Area, Ireland carry clinically important antibiotic-resistant bacteria including carbapenem-resistant, ESBL-producing, ciprofloxacin-resistant, and colistin-resistant Enterobacterales.",
+  "dropped": {},
+  "sample_source": "patients"
+}

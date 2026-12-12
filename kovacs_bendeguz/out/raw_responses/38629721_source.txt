@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "In the present study, we conducted an analysis of MCR genes (mcr-1, mcr-2, mcr-3, mcr-4, and mcr-5) and PMQR genes [qnrA, qnrB, qnrC, qnrD, qnrE1, qnrVC, qnrS, aac(6')-Ib-cr, qepA, and oqxAB] in E. coli from China, 1993-2019."
+}

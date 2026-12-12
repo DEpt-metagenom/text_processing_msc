@@ -1,0 +1,10 @@
+{
+    "pathogens": ["pseudomonas aeruginosa", "acinetobacter baumannii", "enterococcus faecalis"],
+    "antibiotics": ["cefdiderocol", "ampicillin-sulbactam"],
+    "antibiotic_classes": [],
+    "resistance_genes": [],
+    "mechanisms": [],
+    "study_type": "clinical",
+    "countries": [],
+    "key_finding": "Cefiderocol can cause brown urine discolouration, which resolved after discontinuation of the antibiotic."
+}

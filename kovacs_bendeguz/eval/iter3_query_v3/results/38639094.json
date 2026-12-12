@@ -1,0 +1,17 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "countries": [
+    "Lithuania"
+  ],
+  "study_type": "clinical",
+  "key_finding": "An increase in OXA-48-producing Klebsiella pneumoniae was observed, leading to the identification of three distinct clusters involving six hospitals across different regions.",
+  "dropped": {}
+}

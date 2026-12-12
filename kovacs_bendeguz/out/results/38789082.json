@@ -1,0 +1,32 @@
+{
+  "pathogens": [
+    "Pseudomonas aeruginosa",
+    "Acinetobacter spp."
+  ],
+  "antibiotics": [
+    "cefiderocol",
+    "ceftolozane/tazobactam",
+    "imipenem-relebactam",
+    "ceftazidime/avibactam"
+  ],
+  "antibiotic_classes": [
+    "cephalosporins",
+    "beta-lactams"
+  ],
+  "resistance_genes": [],
+  "mechanisms": [
+    "genetic factors involved in resistance"
+  ],
+  "countries": [
+    "Japan"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Cefiderocol showed high activity against a wide range of carbapenem-resistant Gram-negative bacteria, including those producing IMP-type carbapenemases.",
+  "dropped": {
+    "pathogens": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae"
+    ]
+  },
+  "sample_source": "patients"
+}

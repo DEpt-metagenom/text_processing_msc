@@ -1,0 +1,10 @@
+{
+  "key_finding": "Acinetobacter baumannii clinical isolates from Erbil hospitals exhibited multidrug resistance due to multiple antibiotic resistance genes.",
+  "pathogens": ["acinetobacter baumannii"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": ["blaTEM", "new carbapenemase genes"],
+  "mechanisms": ["plasmid-mediated"],
+  "study_type": "clinical",
+  "countries": ["Iraq"]
+}

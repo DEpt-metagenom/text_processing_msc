@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "floor swabs from 35 (71 %) households tested positive for cefotaxime resistant E. coli."
+}

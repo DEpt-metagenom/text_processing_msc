@@ -1,0 +1,21 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaOXA-244",
+    "blaOXA-48"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "European Union/European Economic Area"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The emergence of Escherichia coli sequence type (ST)131 carrying carbapenemase genes has been observed across multiple European Union/European Economic Area countries, with bla OXA-244 and bla OXA-48 being the most frequent variants.",
+  "dropped": {},
+  "sample_source": "patients"
+}

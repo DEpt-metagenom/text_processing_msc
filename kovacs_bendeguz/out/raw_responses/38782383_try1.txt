@@ -1,0 +1,10 @@
+{
+    "key_finding": "IMI-Type carbapenemase-producing Enterobacter spp. isolates were characterized from France and overseas regions, with IMI-1 producing sequence type 820 E. cloacae subspecies cloacae being involved in an outbreak.",
+    "pathogens": ["enterobacter cloacae"],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": [],
+    "mechanisms": [],
+    "study_type": "clinical",
+    "countries": ["france", "overseas regions"]
+}

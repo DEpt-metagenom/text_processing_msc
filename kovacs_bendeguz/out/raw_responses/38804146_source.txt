@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "This is the first report from locally produced chicken meat in the United Arab Emirates."
+}

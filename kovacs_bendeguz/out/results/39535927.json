@@ -1,0 +1,23 @@
+{
+  "pathogens": [
+    "Pseudomonas aeruginosa"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaNDM",
+    "blaGES",
+    "blaVIM",
+    "blaIMP"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Turkey"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Carbapenemase-producing Pseudomonas aeruginosa strains were identified at a secondary care hospital in Turkey.",
+  "dropped": {},
+  "sample_source": "patients"
+}

@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "K. pneumoniae from blood cultures (n = 55) were collected at two hospitals in Gaza Strip (2023)"
+}

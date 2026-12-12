@@ -1,0 +1,10 @@
+{
+  "pathogens": ["enterobacter hormaechei", "enterobacter asburiae", "enterobacter bugandensis", "enterobacter kobei", "enterobacter ludwigii", "enterobacter roggenkampii"],
+  "antibiotics": ["ertapenem", "imipenem", "meropenem", "cefepime"],
+  "antibiotic_classes": ["carbapenems", "cephalosporins"],
+  "resistance_genes": ["blaACT", "blaMIR-5", "blaKPC", "blaNDM"],
+  "mechanisms": ["ampC class", "carbapenemase gene", "alterations in ompC genes"],
+  "study_type": "clinical",
+  "countries": ["United States"],
+  "key_finding": "The genetic diversity of antimicrobial resistance genes and virulence factors among the various Enterobacter species was observed, with some isolates showing resistance to carbapenems."
+}

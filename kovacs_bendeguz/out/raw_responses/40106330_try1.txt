@@ -1,0 +1,10 @@
+{
+  "key_finding": "Hypervirulent Klebsiella pneumoniae (hvKp) sequence type 23 (ST23) isolates from Ireland are characterized by high virulence scores, carbapenemase gene carriage, and resistance to multiple antimicrobial classes.",
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": ["carbapenems", "other antibiotics"],
+  "antibiotic_classes": ["carbapenems"],
+  "resistance_genes": ["bla OXA-48", "bla OXA-181", "bla NDM-1"],
+  "mechanisms": ["hypervirulence", "carbapenem resistance"],
+  "study_type": "clinical",
+  "countries": ["Ireland"]
+}

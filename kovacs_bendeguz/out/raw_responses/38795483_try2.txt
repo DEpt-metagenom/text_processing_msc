@@ -1,0 +1,12 @@
+{
+    "key_finding": "Extended-spectrum β-lactamase-producing bacteria and their associated resistance genes were prevalent in different wastewaters and river water samples from Nepal.",
+    "pathogens": ["e. coli", "k. pneumoniae"],
+    "antibiotics": ["carbapenems", "cephalosporins", "quinolones", "ferric-chelate"],
+    "antibiotic_classes": ["carbapenems", "cephalosporins", "quinolones", "ferric chelate"],
+    "resistance_genes": ["blaSHV", "blaTEM", "blaCTX-M", "aac(6')-Ib-cr", "qnrS"],
+    "mechanisms": ["plasmid-mediated",
+                   "mobile genetic elements",
+                   "global high-risk clones"],
+    "study_type": "clinical",
+    "countries": ["Nepal"]
+}

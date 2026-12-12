@@ -1,0 +1,22 @@
+{
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": [
+    "cefiderocol",
+    "cefepime-zidebactam",
+    "aztreonam",
+    "ceftazidime-avibactam",
+    "amoxicillin-clavulanate"
+  ],
+  "antibiotic_classes": ["carbapenems", "β-lactams", "aminoglycosides"],
+  "resistance_genes": [
+    "blaNDM-5",
+    "blaCTX-M-15",
+    "blaKPC-2",
+    "blaSHV-231",
+    "fstI"
+  ],
+  "mechanisms": ["β-lactamase", "non-synonymous mutation in fstI"],
+  "study_type": "clinical",
+  "countries": [],
+  "key_finding": "Successful targeted therapy was achieved by dissection of unexpected mechanisms of resistance, such as the novel SHV variant and non-synonymous mutation in PBP3."
+}

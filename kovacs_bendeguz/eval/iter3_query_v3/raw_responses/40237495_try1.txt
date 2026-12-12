@@ -1,0 +1,22 @@
+{
+    "pathogens": ["Pseudomonas aeruginosa"],
+    "antibiotics": [
+        "ceftolozane-tazobactam",
+        "ceftazidime-avibactam",
+        "imipenem-relebactam",
+        "meropenem-vaborbactam",
+        "cefepime-enmetazobactam",
+        "aztreonam-avibactam"
+    ],
+    "antibiotic_classes": ["carbapenems", "β-lactams"],
+    "resistance_genes": [],
+    "mechanisms": [
+        "genomic mutations leading to the overexpression of efflux pumps",
+        "intrinsic AmpC-β-lactamase",
+        "reduced permeability",
+        "acquisition of plasmid-mediated carbapenemases and/or extended-scalar-β-lactamases (ESBLs)"
+    ],
+    "study_type": "clinical",
+    "countries": [],
+    "key_finding": "We established a simple and cost-effective diagnostic algorithm that enables accurate screening and confirmation of carbapenemase and ESBL production in CRPA, facilitating the early detection of resistant P. aeruginosa strains."
+}

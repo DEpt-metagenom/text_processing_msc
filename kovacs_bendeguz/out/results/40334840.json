@@ -1,0 +1,27 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Klebsiella quasipneumoniae"
+  ],
+  "antibiotics": [
+    "colistin"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "mcr-1",
+    "NDM-1",
+    "CTX-M-15"
+  ],
+  "mechanisms": [
+    "mgrB inactivation",
+    "carbapenemase (NDM-1) production",
+    "extended-spectrum β-lactamases (CTX-M-15) production"
+  ],
+  "countries": [
+    "Mexico"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Colistin-resistant Klebsiella pneumoniae species complex isolates were identified in Mexico, with a high prevalence of NDM-1 carbapenemase.",
+  "dropped": {},
+  "sample_source": "patients"
+}

@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Eleven isolates of carbapenem-non-susceptible P. mirabilis were identified in Sousse Hospital, Tunisia"
+}

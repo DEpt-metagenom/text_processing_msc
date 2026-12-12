@@ -1,0 +1,32 @@
+{
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": [
+    "ß-lactams",
+    "fluoroquinolones",
+    "ceftazidime/avibactam (CZA)"
+  ],
+  "antibiotic_classes": [
+    "ß-lactams",
+    "fluoroquinolones",
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaSHV-28",
+    "GyrA-83I/ParC-80I",
+    "blaKPC-3",
+    "blaKPC-2+blaCTX-M-15",
+    "blaNDM-1+blaCMY-6",
+    "blaNDM-5+blaCTX-M-15"
+  ],
+  "mechanisms": [
+    "mutations in blaSHV-28 and GyrA-83I/ParC-80I genes",
+    "carbapenemase coding genes",
+    "blaKPC-3, blaNDM-1+blaCMY-6",
+    "blaKPC-2+blaNDM-5+blaCTX-M-15"
+  ],
+  "study_type": "clinical",
+  "countries": [
+    "Argentina"
+  ],
+  "key_finding": "The study identified multiple introductions of carbapenemase-producing Klebsiella pneumoniae ST307 in Buenos Aires, with some isolates showing resistance to ceftazidime/avibactam mediated by various combinations of resistance genes."
+}

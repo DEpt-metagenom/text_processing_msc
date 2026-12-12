@@ -1,0 +1,10 @@
+{
+  "key_finding": "The study found that Klebsiella pneumoniae isolates from Gaza hospitals are predominantly resistant to carbapenems, specifically associated with the multilocus sequence type (ST) 147 carrying blaNDM-5 and blaCTX-M-15.",
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": ["cefiderocol", "ceftazidime/avibactam", "aztreonam"],
+  "antibiotic_classes": ["β-lactams"],
+  "resistance_genes": ["blaNDM-5", "blaCTX-M-15"],
+  "mechanisms": ["carbapenemases (specifically NDM and CTX-M variants)"],
+  "study_type": "clinical",
+  "countries": ["Palestine"]
+}

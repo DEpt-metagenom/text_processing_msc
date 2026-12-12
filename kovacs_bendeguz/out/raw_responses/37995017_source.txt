@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "This study aimed to analyze Escherichia coli from marketed meat samples in Peru."
+}

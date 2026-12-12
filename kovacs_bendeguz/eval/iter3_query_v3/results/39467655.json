@@ -1,0 +1,29 @@
+{
+  "pathogens": [
+    "Klebsiella oxytoca"
+  ],
+  "antibiotics": [
+    "meropenem",
+    "imipenem",
+    "biapenem"
+  ],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaIMP-1",
+    "blaIMP-6"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Japan"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Our findings underscore the necessity for ongoing genetic surveillance of carbapenemase-producing Enterobacterales (CPE) and tailored approaches for infection prevention and control.",
+  "dropped": {
+    "pathogens": [
+      "Enterobacter spp.",
+      "Escherichia coli"
+    ]
+  }
+}

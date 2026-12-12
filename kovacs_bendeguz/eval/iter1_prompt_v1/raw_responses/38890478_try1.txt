@@ -1,0 +1,10 @@
+{
+  "pathogens": ["Enterococcus faecium", "vancomycin-resistant Enterococcus faecium"],
+  "antibiotics": ["vancomycin"],
+  "antibiotic_classes": ["glycopeptides"],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "study_type": "review",
+  "countries": [],
+  "key_finding": "Recent studies have provided insights into the evolutionary history, environmental adaptation, and colonization mechanisms of Enterococcus faecium and vancomycin-resistant E. faecium, which are crucial for developing novel preventive and therapeutic approaches against these antibiotic-resistant pathogens."
+}

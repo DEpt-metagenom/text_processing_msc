@@ -1,0 +1,10 @@
+{
+  "pathogens": ["staphylococcus aureus", "klebsiella pneumoniae"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "study_type": "other",
+  "countries": ["Kenya"],
+  "key_finding": "Slaughterhouses in Kenya are hotspots for the transmission of antimicrobial-resistant pathogens, with challenges including limited funding and staff, inadequate infrastructure, and limited laboratory capacity."
+}

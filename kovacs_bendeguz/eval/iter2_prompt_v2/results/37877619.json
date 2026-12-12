@@ -1,0 +1,16 @@
+{
+  "pathogens": [
+    "Shigella sonnei"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "countries": [
+    "spain",
+    "united kingdom"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Our results suggest circulation of multiple genetic clusters of multidrug-resistant S. sonnei in Spain.",
+  "dropped": {}
+}

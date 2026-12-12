@@ -1,0 +1,30 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [
+    "fosfomycin"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "sulfonamides",
+    "aminoglycosides"
+  ],
+  "resistance_genes": [
+    "blaNDM-5",
+    "blaNDM-13",
+    "fosA3"
+  ],
+  "mechanisms": [
+    "bla NDM-mediated carbapenem resistance",
+    "fosA3-mediated fosfomycin resistance",
+    "co-carriage of ESBL genes"
+  ],
+  "countries": [
+    "China"
+  ],
+  "study_type": "clinical",
+  "key_finding": "This study identified the predominant mechanism of carbapenem resistance in CREc isolates from a tertiary hospital in the Dabie Mountains region as mediated by bla NDM-5.",
+  "dropped": {},
+  "sample_source": "patients"
+}

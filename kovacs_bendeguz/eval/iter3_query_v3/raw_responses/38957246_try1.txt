@@ -1,0 +1,10 @@
+{
+  "pathogens": ["Klebsiella pneumoniae", "Proteus mirabilis", "Escherichia coli"],
+  "antibiotics": ["meropenem", "colistin"],
+  "antibiotic_classes": [],
+  "resistance_genes": ["mcr-1", "mcr-2", "mcr-3", "mcr-4", "mcr-5", "mcr-6", "mcr-7", "mcr-8"],
+  "mechanisms": ["unknown resistance mechanisms"],
+  "study_type": "clinical",
+  "countries": [],
+  "key_finding": "The study found no evidence of mcr genes in colistin-resistant Enterobacteriaceae isolates, suggesting alternative resistance mechanisms."
+}

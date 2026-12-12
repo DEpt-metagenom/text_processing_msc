@@ -1,0 +1,16 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "countries": [
+    "Italy"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Clinical isolates of OXA-244-producing ST131 Escherichia coli were detected in four patients from an acute care hospital in Pavia, Italy.",
+  "dropped": {},
+  "sample_source": "patients"
+}

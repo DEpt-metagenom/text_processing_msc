@@ -1,0 +1,32 @@
+{
+  "pathogens": [],
+  "antibiotics": [
+    "meropenem",
+    "ceftazidime-avibactam",
+    "meropenem-vaborbactam",
+    "imipenem-relebactam",
+    "ceftolozane-tazobactam"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "cephalosporins",
+    "beta-lactams"
+  ],
+  "resistance_genes": [],
+  "mechanisms": [
+    "KPC",
+    "NDM",
+    "OXA-48-like"
+  ],
+  "countries": [
+    "Brazil"
+  ],
+  "study_type": "clinical",
+  "key_finding": "We identified a low prevalence (4.7%) of carbapenemases in Enterobacterales that were meropenem-susceptible but met the EUCAST screening cut-off values for carbapenemase detection.",
+  "dropped": {
+    "pathogens": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae"
+    ]
+  }
+}

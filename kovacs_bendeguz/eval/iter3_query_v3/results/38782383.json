@@ -1,0 +1,16 @@
+{
+  "pathogens": [
+    "Enterobacter cloacae complex"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "countries": [
+    "France",
+    "Overseas Regions"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Clinicians should be aware of potential antimicrobial resistance among IMI-Type Carbapenemase-Producing Enterobacter cloacae Complex isolates in France and overseas regions, 2012-2022.",
+  "dropped": {}
+}

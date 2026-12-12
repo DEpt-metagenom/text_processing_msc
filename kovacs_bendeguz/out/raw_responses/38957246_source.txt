@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "A total of 2,646 Enterobacterales isolates were obtained from all culture-positive clinical samples sent from various clinics."
+}

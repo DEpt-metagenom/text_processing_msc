@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "We report clinical isolates of OXA-244-producing ST131 E. coli in four patients admitted to an acute care hospital in Pavia, Italy."
+}

@@ -1,0 +1,10 @@
+{
+  "pathogens": ["escherichia coli"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": ["blaKPC-3", "blaVIM-1", "blaNDM-7"],
+  "mechanisms": [],
+  "study_type": "clinical",
+  "countries": ["northern italy"],
+  "key_finding": "The emergence of NDM-7 in Escherichia coli (E. coli) strains from Northern Italy is highlighted, emphasizing the importance of a genomic-based surveillance program."
+}

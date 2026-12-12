@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Carbapenem- and colistin-resistant Klebsiella pneumoniae were isolated from war victims treated in hospitals in Ukraine."
+}

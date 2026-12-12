@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Salmonella strains were isolated from hospitalized patients from January 2018 to April 2023."
+}

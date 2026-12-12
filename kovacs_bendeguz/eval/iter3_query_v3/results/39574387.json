@@ -1,0 +1,24 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "bla OXA-244",
+    "bla OXA-48"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "European Union/European Economic Area"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The increasing detection of carbapenemase genes in the E. coli high-risk lineage ST131 is a public health concern.",
+  "dropped": {
+    "antibiotics": [
+      "carbapenems"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [
+    "ampicillin",
+    "tigecycline",
+    "imipenem",
+    "meropenem"
+  ],
+  "antibiotic_classes": [
+    "beta-lactams"
+  ],
+  "resistance_genes": [
+    "blaOXA-48",
+    "blaNDM"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "Iran"
+  ],
+  "study_type": "clinical",
+  "key_finding": "The study found that the highest prevalence of extended-spectrum β-lactamase producing Klebsiella pneumoniae strains was observed in southwest Iran.",
+  "dropped": {},
+  "sample_source": "patients"
+}

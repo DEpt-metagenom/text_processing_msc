@@ -1,0 +1,38 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems",
+    "cephalosporins",
+    "fluoroquinolones"
+  ],
+  "resistance_genes": [
+    "blaKPC-like",
+    "blaOXA-48",
+    "blaNDM",
+    "blaOXA-48-like"
+  ],
+  "mechanisms": [
+    "carbapenemases",
+    "extended-spectrum resistance (ESR) mechanism"
+  ],
+  "countries": [
+    "Greece",
+    "Italy",
+    "Spain",
+    "Serbia",
+    "Romania",
+    "Türkiye"
+  ],
+  "study_type": "clinical",
+  "key_finding": "CRKP strains were identified from clinical samples in nine Southern European countries, with blaKPC-like and blaOXA-48 being the most prevalent carbapenemase genes.",
+  "dropped": {
+    "antibiotics": [
+      "ceftriaxone",
+      "ciprofloxacin"
+    ]
+  },
+  "sample_source": "patients"
+}

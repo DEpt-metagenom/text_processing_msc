@@ -1,0 +1,10 @@
+{
+  "key_finding": "Carbapenemase-resistant Pseudomonas aeruginosa keratitis cases highlight rapid progression and challenging management, with all isolates being resistant to carbapenems.",
+  "pathogens": ["Pseudomonas aeruginosa"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": ["blaGES", "blaVIM"],
+  "mechanisms": [],
+  "study_type": "clinical",
+  "countries": []
+}

@@ -1,0 +1,23 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Escherichia coli",
+    "Acinetobacter baumannii",
+    "Pseudomonas aeruginosa"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "KPC",
+    "NDM"
+  ],
+  "mechanisms": [],
+  "countries": [
+    "China"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Carbapenem-resistant infections in Henan Province showed an overall increasing trend, and the carriage of carbapenemase genes by CPGNB has become increasingly prevalent and complicated.",
+  "dropped": {}
+}

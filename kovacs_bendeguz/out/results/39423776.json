@@ -1,0 +1,25 @@
+{
+  "pathogens": [],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "blaNDM-1",
+    "mcr-1",
+    "blaNDM-5"
+  ],
+  "mechanisms": [
+    "carbapenem resistance"
+  ],
+  "countries": [
+    "China"
+  ],
+  "study_type": "environmental",
+  "key_finding": "NDM-5 was the primary contributor to carbapenem resistance among Enterobacterales isolates from a Chinese broiler breeding farm.",
+  "dropped": {
+    "pathogens": [
+      "Escherichia coli",
+      "Klebsiella pneumoniae"
+    ]
+  },
+  "sample_source": "non_human"
+}

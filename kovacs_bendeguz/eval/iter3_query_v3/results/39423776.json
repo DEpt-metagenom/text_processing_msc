@@ -1,0 +1,24 @@
+{
+  "pathogens": [
+    "enterobacterales",
+    "Stenotrophomonas pavanii"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "carbapenems"
+  ],
+  "resistance_genes": [
+    "blaNDM-1",
+    "mcr-1",
+    "blaNDM-5"
+  ],
+  "mechanisms": [
+    "transmission of CRE strains and blaNDM-5 during the broiler breeding process"
+  ],
+  "countries": [
+    "China"
+  ],
+  "study_type": "clinical",
+  "key_finding": "CRE isolates from the same breeding stage exhibited close genomic relationships, indicating the transmission of CRE strains and blaNDM-5 during the broiler breeding process.",
+  "dropped": {}
+}

@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "This retrospective observation case series included 9 patients 40 years or older who presented at Bascom Palmer Eye Institute and had positive test results for multidrug-resistant P aeruginosa keratitis"
+}

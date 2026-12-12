@@ -1,0 +1,10 @@
+{
+  "key_finding": "NDM-5-producing Klebsiella pneumoniae ST258 (NDM-KpST258) emerged as the predominant carbapenemase producing strain at a university hospital in Argentina.",
+  "pathogens": ["Klebsiella pneumoniae", "K. pneumoniae ST258"],
+  "antibiotics": ["ceftazidime/avibactam"],
+  "antibiotic_classes": ["carbapenems"],
+  "resistance_genes": [],
+  "mechanisms": ["NDM-5-producing K. pneumoniae ST258"],
+  "study_type": "clinical",
+  "countries": ["Argentina"]
+}

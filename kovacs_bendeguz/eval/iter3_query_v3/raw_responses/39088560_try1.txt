@@ -1,0 +1,10 @@
+{
+    "pathogens": ["Escherichia coli"],
+    "antibiotics": ["ampicillin", "ciprofloxacin", "amoxicillin/clavulanic acid"],
+    "antibiotic_classes": ["beta-lactams", "quinolones", "carbapenems"],
+    "resistance_genes": [],
+    "mechanisms": ["ESBL production", "Carbapenemase production"],
+    "study_type": "clinical",
+    "countries": ["Ethiopia"],
+    "key_finding": "The E. coli O157:H7 isolates in this study showed a significant resistance to certain antimicrobials, with high levels of ESBL and Carbapenemase production."
+}

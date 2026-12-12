@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "The study utilized the carbapenem inactivation method (CIM), a leading phenotypic analysis, to determine carbapenemase activity in 63 CRPA isolates."
+}

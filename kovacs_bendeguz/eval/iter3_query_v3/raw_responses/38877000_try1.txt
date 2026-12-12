@@ -1,0 +1,10 @@
+{
+  "pathogens": ["Klebsiella pneumoniae"],
+  "antibiotics": ["blaKPC-like", "blaOXA-48", "blaNDM", "blaOXA-48-like"],
+  "antibiotic_classes": ["carbapenems", "oxazolidinones", "nmpdhes", "oximes"],
+  "resistance_genes": ["blaKPC-like", "blaOXA-48", "blaNDM", "blaOXA-48-like"],
+  "mechanisms": [],
+  "study_type": "clinical",
+  "countries": ["Greece", "Italy", "Spain", "Serbia", "Romania", "Türkiye"],
+  "key_finding": "Genomic surveillance across Europe revealed the spread of high-risk clones with regional differences, particularly blaKPC-like ST258/512 in Greece, Italy, and Spain, blaOXA-48 ST101 in Serbia and Romania, blaNDM ST11 in Greece, and blaOXA-48-like ST14 in Türkiye."
+}

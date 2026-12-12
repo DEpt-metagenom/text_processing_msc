@@ -1,0 +1,38 @@
+{
+  "pathogens": [
+    "Escherichia coli"
+  ],
+  "antibiotics": [
+    "colistin",
+    "polymyxin"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [
+    "mcr-1",
+    "mcr-2",
+    "mcr-3",
+    "mcr-4",
+    "mcr-5",
+    "qnrA",
+    "qnrB",
+    "qnrC",
+    "qnrD",
+    "qnrE1",
+    "qnrVC",
+    "qnrS",
+    "aac(6')-Ib-cr",
+    "qepA",
+    "oqxAB"
+  ],
+  "mechanisms": [
+    "multidrug resistance",
+    "polymyxin resistance"
+  ],
+  "countries": [
+    "China"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Mobile colistin resistance (MCR) genes were identified in Escherichia coli isolates from China between 1993 and 2019, leading to multidrug resistance.",
+  "dropped": {},
+  "sample_source": "patients"
+}

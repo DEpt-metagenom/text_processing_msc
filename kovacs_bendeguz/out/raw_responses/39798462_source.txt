@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Faecal samples were collected from 17 mute swans in the Greater Dublin Area, Ireland during July, August, October, and November of 2022."
+}

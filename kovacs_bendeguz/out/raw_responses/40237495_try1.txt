@@ -1,0 +1,24 @@
+{
+  "key_finding": "Carbapenemase/ESBL-producing-carbapenem-resistant-Pseudomonas aeruginosa (CP/ESBL-CRPA) cannot be differentiated from non-CP/ESBL-CRPA based solely on conventional β-lactam antibiotic susceptibility testing results.",
+  "pathogens": ["Pseudomonas aeruginosa"],
+  "antibiotics": [
+    "ceftolozane-tazobactam",
+    "ceftazidime-avibactam",
+    "imipenem-relebactam",
+    "meropenem-vaborbactam",
+    "cefepime-enmetazobactam",
+    "aztreonam-avibactam"
+  ],
+  "antibiotic_classes": [
+    "β-lactams"
+  ],
+  "resistance_genes": [],
+  "mechanisms": [
+    "genomic mutations leading to the overexpression of efflux pumps",
+    "intrinsic AmpC-β-lactamase production",
+    "reduced permeability",
+    "acquisition of plasmid-mediated carbapenemases and/or extended-scalar-β-lactamases (ESBLs)"
+  ],
+  "study_type": "clinical",
+  "countries": []
+}

@@ -1,0 +1,10 @@
+{
+  "key_finding": "Aztreonam-avibactam resistance was observed in E. coli and P. rettgeri isolates, with higher rates seen in NDM-OXA-48-like dual-carbapenemase-producing strains.",
+  "pathogens": ["Escherichia coli", "Klebsiella pneumoniae", "Citrobacter freundii", "Pantoea calida"],
+  "antibiotics": ["aztreonam", "avibactam"],
+  "antibiotic_classes": ["carbapenems"],
+  "resistance_genes": [],
+  "mechanisms": ["PB13 insertion in association with AmpC-type β-lactamase", "0-5 single-nucleotide polymorphisms"],
+  "study_type": "clinical",
+  "countries": ["Singapore"]
+}

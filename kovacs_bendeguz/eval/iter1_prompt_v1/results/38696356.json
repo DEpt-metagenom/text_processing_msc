@@ -1,0 +1,24 @@
+{
+  "pathogens": [],
+  "antibiotics": [
+    "meropenem",
+    "colistin"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "polymyxins"
+  ],
+  "resistance_genes": [
+    "blaKPC-2",
+    "mcr-1",
+    "mecA"
+  ],
+  "mechanisms": [
+    "carbapenemase production",
+    "efflux pump",
+    "target modification"
+  ],
+  "countries": [],
+  "study_type": "review",
+  "key_finding": "Microbial extracellular vesicles contribute to antimicrobial resistance through various mechanisms, including carbapenemase production, efflux pumps, and target modifications."
+}

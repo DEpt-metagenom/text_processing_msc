@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "We determined disc diffusion inhibition zones and gradient strip minimal inhibitory concentration values of 136 whole-genome-sequenced CRPA (70 metallo-β-lactamase-[MBL]-, 1 GES-5-, 1 KPC-2-, 12 ESBL-, and 53 AmpC-hyper-producing isolates)."
+}

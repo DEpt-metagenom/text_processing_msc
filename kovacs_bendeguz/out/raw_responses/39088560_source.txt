@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "The samples were collected from diarrheic patients in Shashemene, west Arsi, Ethiopia from July to November 2022."
+}

@@ -1,0 +1,10 @@
+{
+  "pathogens": ["mycobacterium tuberculosis"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [],
+  "study_type": "other",
+  "countries": [],
+  "key_finding": "Knowledge of the emergence of drug resistance in Mycobacterium tuberculosis may allow for the prediction and pre-emption of future key traits from currently circulating strains."
+}

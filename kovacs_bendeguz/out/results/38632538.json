@@ -1,0 +1,20 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae",
+    "Klebsiella variicola subsp. variicola",
+    "Klebsiella quasipneumoniae subsp. similipneumoniae"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [
+    "hypervirulence"
+  ],
+  "countries": [
+    "Malaysia"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Most respiratory isolates from indigenous populations in Malaysia are hypervirulent Klebsiella pneumoniae, with low levels of antibiotic resistance.",
+  "dropped": {},
+  "sample_source": "patients"
+}

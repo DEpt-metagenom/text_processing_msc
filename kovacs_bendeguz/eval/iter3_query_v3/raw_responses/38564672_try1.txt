@@ -1,0 +1,10 @@
+{
+  "pathogens": ["Aeromonas veronii", "Aeromonas hydrophila", "Enterobacter cloacae", "Enterobacter soli", "Lelliottia amnigena", "Aeromonas caviae", "Escherichia coli", "Pseudomonas moraviensis", "Pseudomonas putida", "Kluyvera ascorbata"],
+  "antibiotics": ["carbapenems", "beta-lactams", "ampicillin", "ceftazidime", "ceftriaxone", "imipenem", "meropenem"],
+  "antibiotic_classes": ["carbapenems", "beta-lactams"],
+  "resistance_genes": [],
+  "mechanisms": ["extended-spectrum beta-lactamase", "AmpC enzyme", "carbapenemase production"],
+  "study_type": "clinical",
+  "countries": ["New Zealand"],
+  "key_finding": "Extended-surgical beta-lactamase, AmpC, and carbapenemase-producing bacteria were isolated from wastewater in Aotearoa New Zealand."
+}

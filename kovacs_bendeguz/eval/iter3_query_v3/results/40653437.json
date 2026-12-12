@@ -1,0 +1,28 @@
+{
+  "pathogens": [
+    "Escherichia coli",
+    "Klebsiella pneumoniae",
+    "Klebsiella oxytoca",
+    "Enterobacter cloacae complex",
+    "Citrobacter amalonaticus",
+    "Citrobacter farmeri",
+    "Citrobacter freundii",
+    "Providencia rettgeri",
+    "Pantoea calida"
+  ],
+  "antibiotics": [
+    "aztreonam-avibactam"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [
+    "PBP3 insertion in association with AmpC-type β-lactamase",
+    "ST361 isolates"
+  ],
+  "countries": [
+    "Singapore"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Aztreonam-avibactam resistance was detected in E. coli and Providencia spp., driven by PBP3 mutations in association with AmpC production, with higher resistance rates seen in NDM-OXA-48-like dual-carbapenemase-producing E. coli.",
+  "dropped": {}
+}

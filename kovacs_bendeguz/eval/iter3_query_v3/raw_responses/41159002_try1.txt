@@ -1,0 +1,10 @@
+{
+    "pathogens": ["Escherichia coli"],
+    "antibiotics": ["carbapenems", "sulfonamides", "aminoglycosides", "fosfomycin"],
+    "antibiotic_classes": ["carbapenems", "sulfa", "aminoglycosides", "fosfomycins"],
+    "resistance_genes": ["bla NDM-5", "bla NDM-13", "bla KPC-2", "fosA3"],
+    "mechanisms": ["carbapenemase production", "sulfonamide resistance", "aeroglycoside resistance", "fosfomycin resistance", "ESBL production"],
+    "study_type": "clinical",
+    "countries": ["China"],
+    "key_finding": "This study represents the first systematic investigation of CREc epidemiology in the Dabie Mountains region, China, and demonstrates a high prevalence of carbapenem resistance mediated primarily by bla NDM-5."
+}

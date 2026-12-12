@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "The results demonstrated tmexCD-toprJ was at a low prevalence in CRKP from patients (7/2031, 0.34 %)."
+}

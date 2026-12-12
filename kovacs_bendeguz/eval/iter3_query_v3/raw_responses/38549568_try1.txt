@@ -1,0 +1,10 @@
+{
+    "pathogens": ["Escherichia coli"],
+    "antibiotics": [],
+    "antibiotic_classes": [],
+    "resistance_genes": ["blaTEM"],
+    "mechanisms": [],
+    "study_type": "clinical",
+    "countries": ["Indonesia"],
+    "key_finding": "The discovery of the blaTEM gene in bat fecal samples indicates the potential for wild animals, especially bats, to spread ESBL resistance genes to the environment and to humans."
+}

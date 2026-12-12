@@ -1,0 +1,10 @@
+{
+  "pathogens": ["acinetobacter baumannii"],
+  "antibiotics": [],
+  "antibiotic_classes": [],
+  "resistance_genes": ["blaTEM", "new carbapenemase genes"],
+  "mechanisms": ["acquired by plasmids"],
+  "study_type": "clinical",
+  "countries": ["Iraq"],
+  "key_finding": "The study identified metabolic differences in the isolates and described the role of the plasmid in A. baumannii resistance development."
+}

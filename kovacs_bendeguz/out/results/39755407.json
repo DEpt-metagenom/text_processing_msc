@@ -1,0 +1,27 @@
+{
+  "pathogens": [],
+  "antibiotics": [
+    "meropenem-vaborbactam",
+    "ceftazidime-avibactam",
+    "imipenem-relebactam",
+    "ceftolozane-tazobactam"
+  ],
+  "antibiotic_classes": [],
+  "resistance_genes": [],
+  "mechanisms": [
+    "carbapenemases"
+  ],
+  "countries": [
+    "Brazil"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Carbapenemase-producing Enterobacteriales were identified in 4.7% of meropenem-susceptible isolates from a Brazilian hospital.",
+  "dropped": {
+    "pathogens": [
+      "Klebsiella pneumoniae",
+      "Acinetobacter baumannii",
+      "Escherichia coli"
+    ]
+  },
+  "sample_source": "patients"
+}

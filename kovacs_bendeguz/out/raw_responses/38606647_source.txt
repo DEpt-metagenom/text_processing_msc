@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "Rectal swabs of 104 patients who underwent abdominal surgery were screened for ESBL producers."
+}

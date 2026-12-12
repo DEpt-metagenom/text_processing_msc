@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "A total of 44 NDM-CPE and 11 NDM/OXA-48 dual-CPE isolates from 46 patients were included."
+}

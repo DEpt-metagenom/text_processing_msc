@@ -1,0 +1,47 @@
+{
+  "pathogens": [
+    "Aeromonas veronii",
+    "Aeromonas hydrophila",
+    "Enterobacter cloacae",
+    "Enterobacter soli",
+    "Lelliottia amnigena",
+    "Aeromonas caviae",
+    "Escherichia coli",
+    "Pseudomonas moraviensis",
+    "Pseudomonas putida",
+    "Kluyvera ascorbata"
+  ],
+  "antibiotics": [],
+  "antibiotic_classes": [
+    "beta-lactams",
+    "quinolones",
+    "polymyxins",
+    "carbapenems",
+    "penicillins"
+  ],
+  "resistance_genes": [],
+  "mechanisms": [
+    "extended-spectrum beta-lactamase",
+    "AmpC enzyme",
+    "carbapenemase"
+  ],
+  "countries": [
+    "New Zealand"
+  ],
+  "study_type": "environmental",
+  "key_finding": "Extended-spectrum beta-lactamase, AmpC, and carbapenemase-producing bacteria were isolated from various environmental sources in Aotearoa New Zealand.",
+  "dropped": {
+    "antibiotics": [
+      "carbenicillin",
+      "ceftazidime",
+      "cefoperazone",
+      "ciprofloxacin",
+      "daptomycin",
+      "ertapenem",
+      "imipenem",
+      "meropenem",
+      "piperacillin-tazobactam"
+    ]
+  },
+  "sample_source": "non_human"
+}

@@ -1,0 +1,4 @@
+{
+  "source": "patients",
+  "evidence": "We analyzed 257 isolates from patients hospitalized in a tertiary hospital in Brazil, from July 2022 to April 2023."
+}

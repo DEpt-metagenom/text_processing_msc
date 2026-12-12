@@ -1,0 +1,4 @@
+{
+  "source": "non_human",
+  "evidence": "During the BARNARDS study, hospital surfaces from neonatal wards were sampled to assess the degree of environmental surface and patient care equipment colonisation by Gram-negative bacteria (GNB) carrying antibiotic resistance genes (ARGs)."
+}

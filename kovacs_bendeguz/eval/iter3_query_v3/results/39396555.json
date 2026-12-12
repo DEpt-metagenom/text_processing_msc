@@ -1,0 +1,28 @@
+{
+  "pathogens": [
+    "Klebsiella pneumoniae"
+  ],
+  "antibiotics": [
+    "carbapenems",
+    "colistin"
+  ],
+  "antibiotic_classes": [
+    "carbapenems",
+    "colistins"
+  ],
+  "resistance_genes": [
+    "pmrB",
+    "phoP"
+  ],
+  "mechanisms": [
+    "point mutations in pmrB and phoP genes",
+    "multiple virulence genes",
+    "iucA, peg-344, rmpA, rmpC, and rmpD genes associated with increased virulence"
+  ],
+  "countries": [
+    "Ukraine"
+  ],
+  "study_type": "clinical",
+  "key_finding": "Pandrug-resistant Klebsiella pneumoniae in Ukraine are hypervirulent and retain their pathogenicity, highlighting the need to prevent disseminated spread.",
+  "dropped": {}
+}
