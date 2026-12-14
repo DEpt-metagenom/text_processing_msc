@@ -1,0 +1,1 @@
+{"study_type": "observational_cohort", "cardiac_conditions": ["myocarditis", "arrhythmia", "myocardial infarction", "ventricular arrhythmia", "heart failure"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A COVID-19-infektált betegek kockázatának növekedése a koronavírusokkal szembeni immunválaszokban mutatkozik."}

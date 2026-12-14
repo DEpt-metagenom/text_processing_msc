@@ -1,0 +1,1 @@
+{"study_type": "case_report", "cardiac_conditions": ["lymphocytic myocarditis"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A 30 éves fiatal féreg meggyőződésesen szenvedett lymphocytic myocarditis után a Covaxin adagolása után."}

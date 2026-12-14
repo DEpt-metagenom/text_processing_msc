@@ -1,0 +1,1 @@
+{"study_type": "case_report", "cardiac_conditions": ["myocarditis", "arrhythmia", "heart failure"], "sample_size": 3, "covid_impact": "increased_risk", "key_finding_hu": "A hosszú COVID-19 myokárditis és különböző szívhiányos jelenések esetén a betegekben a korábbi COVID-19-ban tapasztalt myokárditis a legveszélyesebb kórkedés lehet."}

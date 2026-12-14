@@ -1,0 +1,1 @@
+{"study_type": "observational_cohort", "cardiac_conditions": ["myocarditis", "arrhythmia", "heart failure"], "sample_size": 10, "covid_impact": "increased_risk", "key_finding_hu": "A COVID-19-Induced Myocarditis: A súlyos COVID-19-betegség kórképének vizsgálata a ACE2 és Toll-like Receptorok szerepénél"}

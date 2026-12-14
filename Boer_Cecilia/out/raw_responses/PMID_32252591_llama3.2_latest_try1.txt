@@ -1,0 +1,1 @@
+{"study_type": "review_meta_analysis", "cardiac_conditions": ["myocarditis", "arrhythmia"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A COVID-19-induktált szívelési károsodás a szénszindrómás betegekben kimutatható."}

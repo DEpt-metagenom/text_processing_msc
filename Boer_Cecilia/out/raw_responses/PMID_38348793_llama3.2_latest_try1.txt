@@ -1,0 +1,1 @@
+{"study_type": "observational_cohort", "cardiac_conditions": ["myocarditis", "pericarditis", "arrhythmia"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A hyperinflammatozis következtében a szív különböző klinikai jelenetekkel jelentkezhet, beleértve a szívgyulladást, a pericarditist, és az arritmiai tüneteket, amelyek magas halálozási arányúk."}

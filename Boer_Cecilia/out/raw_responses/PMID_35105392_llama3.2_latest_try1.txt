@@ -1,0 +1,1 @@
+{"study_type": "case_report", "cardiac_conditions": ["myocarditis"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A 17 éves fiatal gyermek súlyos mellkasi fájdalommal és szíveléselmélyt mutatott, amelyet a BNT162b2 mRNA-vakcínálás után diagnosztizáltak."}

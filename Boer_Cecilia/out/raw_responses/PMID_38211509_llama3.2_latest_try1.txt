@@ -1,0 +1,1 @@
+{"study_type": "case_report", "cardiac_conditions": [], "sample_size": null, "covid_impact": "no_significant_association", "key_finding_hu": "A számítógépes tomográfiai vizsgálatok nem mutattak ki semmilyen COVID-19-összefüggést a szív- és érrendszeri betegségekkel."}

@@ -1,0 +1,1 @@
+{"study_type": "observational_cohort", "cardiac_conditions": ["myocarditis", "pericarditis"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A COVID-19-megyvaccinálás kapcsán a pericarditis és a myocarditis incidenciája növekedett, a koronavírus 2019-es betegségével szembeni súlyos acute respiratory syndrome coronavirus 2-infekció esetén."}

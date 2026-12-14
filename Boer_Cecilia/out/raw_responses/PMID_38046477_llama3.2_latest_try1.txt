@@ -1,0 +1,1 @@
+{"study_type": "review_meta_analysis", "cardiac_conditions": ["myocarditis"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A meta-analízis kimondozatos áramlást mutatott a COVID-19 és a miokárditis között, és a vakcinázás és a miokárditis között sem nem mutatott kimondozatos kapcsolatot."}

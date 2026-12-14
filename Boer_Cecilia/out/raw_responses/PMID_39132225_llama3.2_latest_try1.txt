@@ -1,0 +1,1 @@
+{"study_type": "observational_cohort", "cardiac_conditions": ["arrhythmia"], "sample_size": 50, "covid_impact": "protective_or_neutral", "key_finding_hu": "A szokásosan gyenge és transzient myocarditis gyorsan és konservatív kezeléssel gyorsan gyógyul."}

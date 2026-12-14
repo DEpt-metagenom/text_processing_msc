@@ -1,0 +1,1 @@
+{"study_type": "clinical_trial", "cardiac_conditions": ["myocarditis"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A myocarditis es ritka, általánosan fiatal férfiakban fordul elő a második dózis után az mRNA-vakcínaként, de a vakcinálás általános előnyeit a kockázatokkal szemben súlyosabban sújtják."}

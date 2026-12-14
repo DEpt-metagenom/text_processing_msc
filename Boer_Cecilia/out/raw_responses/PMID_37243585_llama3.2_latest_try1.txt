@@ -1,0 +1,1 @@
+{"study_type": "review_meta_analysis", "cardiac_conditions": ["myocarditis"], "sample_size": null, "covid_impact": "unclear", "key_finding_hu": "A szív- és érrendszeri betegségek köré tekintve a COVID-19 és a SARS-CoV-2 fertőzés nem mutatta ki egyértelmű, szignifikáns hatást."}

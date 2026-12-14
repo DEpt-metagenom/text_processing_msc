@@ -1,0 +1,1 @@
+{"study_type": "observational_cohort", "cardiac_conditions": ["myocarditis", "arrhythmia", "heart failure"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A COVID-19-induktált szív- és érrendszeri károsodásokat okozó mechanizmusokat vizsgálják."}

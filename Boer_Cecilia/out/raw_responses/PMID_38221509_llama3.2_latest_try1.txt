@@ -1,0 +1,1 @@
+{"study_type": "clinical_trial", "cardiac_conditions": ["myocarditis"], "sample_size": 28, "covid_impact": "increased_risk", "key_finding_hu": "A magasabb átlagyaságban halt meg a COVID-19-vakcinálás következményeként érő myocarditis esetében."}

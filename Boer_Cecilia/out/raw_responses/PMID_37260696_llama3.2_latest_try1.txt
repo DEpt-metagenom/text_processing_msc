@@ -1,0 +1,1 @@
+{"study_type": "review_meta_analysis", "cardiac_conditions": ["myocarditis", "arrhythmia"], "sample_size": null, "covid_impact": "unclear", "key_finding_hu": "A kutatás az emlőgyulladás kezelésében a bél mikrobiom modulálásának előnyös hatékonyságát fedezte fel."}

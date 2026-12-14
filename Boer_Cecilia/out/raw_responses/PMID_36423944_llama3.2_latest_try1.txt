@@ -1,0 +1,1 @@
+{"study_type": "case_report", "cardiac_conditions": ["myocarditis"], "sample_size": null, "covid_impact": "unclear", "key_finding_hu": "A 50-es életű férfi esetét ismertettük, aki széves Plasmodium falciparum fertőzéstől szenvedett myocarditis-t."}

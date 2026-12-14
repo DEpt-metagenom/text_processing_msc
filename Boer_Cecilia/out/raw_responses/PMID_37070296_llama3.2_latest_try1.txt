@@ -1,0 +1,1 @@
+{"study_type": "observational_cohort", "cardiac_conditions": ["arrhythmia"], "sample_size": null, "covid_impact": "increased_risk", "key_finding_hu": "A szérvőesetekben a COVID-19 által okozott ritmuszavarok súlyos kimenetelhez vezető jelentős kockázatforrákként számítanak."}
